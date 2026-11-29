@@ -6,12 +6,14 @@
   <meta name="theme-color" content="#142b28">
   <meta name="description" content="Deine Fragen. Dein Tempo. Quizfragen lernen, Prüfungen üben und Fehler gezielt wiederholen.">
   <title>MSE Quizpository · Üben statt hoffen</title>
+  <script src="./theme.js"></script>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./themes.css">
   <script src="./app.js" type="module"></script>
 </head>
 <body>
-  <header class="site-header"><a class="brand" href="./" aria-label="Quizpository Startseite"><span class="brand-mark" aria-hidden="true">Q.</span><span>Quizpository<small>MSE · DEIN LERNRAUM</small></span></a><span class="header-note">Ein bisschen jeden Tag.</span></header>
+  <header class="site-header"><a class="brand" href="./" aria-label="Quizpository Startseite"><span class="brand-mark" aria-hidden="true">Q.</span><span>Quizpository<small>MSE · DEIN LERNRAUM</small></span></a><div class="theme-picker" role="group" aria-label="Farbschema"><button type="button" data-theme-choice="light" aria-pressed="true">Hell</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dunkel</button><button type="button" data-theme-choice="neon" aria-pressed="false">Neon</button></div></header>
   <main id="main">
     <section id="setup-view" class="setup-layout" aria-labelledby="welcome-title">
       <div class="intro"><span class="eyebrow">WISSEN BLEIBT, WENN DU ES ABRUFST.</span><h1 id="welcome-title">Weniger scrollen.<br><em>Mehr wissen.</em></h1><p class="lead">Ein kurzer Durchgang. Ein paar Aha-Momente. Und das gute Gefühl, vorbereitet zu sein.</p><div class="stat-strip"><div><strong id="total-count">…</strong><span>Fragen im Katalog</span></div><div><strong id="verified-count">…</strong><span>verifizierte Fragen</span></div><div><strong id="class-count">…</strong><span>Klassen entdecken</span></div></div><div class="study-tip"><span class="tip-icon" aria-hidden="true">✦</span><p><strong>Dein nächster guter Schritt</strong><br>Starte mit 10 Fragen. Wiederhole danach die Fehler. Kleine Runden schlagen die lange Nacht davor.</p></div><p class="privacy-note">Dein Lernstand bleibt in diesem Browser. Ohne Konto.</p></div>

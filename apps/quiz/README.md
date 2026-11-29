@@ -4,6 +4,7 @@ A static, mobile-friendly study app. No framework, backend, npm installation, ac
 
 ## Features
 
+- Light, dark, and neon themes with a browser-local preference.
 - Learning mode: feedback and available explanations after each answer.
 - Exam mode: all answers and results are revealed after submission.
 - Filters by course, class, and question provenance.
@@ -68,3 +69,7 @@ The build output is `apps/quiz/dist/`. It works at a domain root or a GitHub Pag
 **Azure DevOps:** `azure-pipelines.yml` tests, builds, and saves a website artifact on `main`. To deploy to an existing Azure Static Web App, configure `AZURE_STATIC_WEB_APPS_API_TOKEN` as a secret pipeline variable and run with `deploy: true`. Never commit that token. Your subscription must allow one of the regions supported by Static Web Apps.
 
 The website exposes its bundled practice questions and answer keys to visitors, as expected for a study app. The imported catalogue and personal progress remain browser-local. Fonts are loaded from Google Fonts with system-font fallbacks.
+
+## Future collaboration
+
+Additional classes are discovered from catalogue data automatically. Student question submissions and a shared approval process are outside this MVP. They can later use reviewed GitHub pull requests while the website stays on GitHub Pages; an in-app shared submission form would need an API or external service.
