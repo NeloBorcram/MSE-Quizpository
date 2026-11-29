@@ -2,6 +2,10 @@
 
 A shared archive of MSE quiz questions, a defined JSON format, and a lightweight practice web app.
 
+**P.E.A.T.A.L.E.** — Practice Exams And Tests Accelerate Learning Effectively
+
+*Practice · Explore · Assess · Track · Adapt · Learn · Excel*
+
 ## Structure
 
 ```text
