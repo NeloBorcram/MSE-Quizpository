@@ -1,0 +1,39 @@
+trigger:
+  - main
+
+parameters:
+  - name: deploy
+    displayName: Deploy to Azure Static Web Apps
+    type: boolean
+    default: false
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - task: NodeTool@0
+    inputs:
+      versionSpec: '22.x'
+    displayName: Use Node.js
+
+  - script: node --test apps/quiz/tests/quiz-core.test.mjs
+    displayName: Check quiz scoring and catalogues
+
+  - script: node apps/quiz/scripts/build.mjs
+    displayName: Build static quiz
+
+  - task: PublishPipelineArtifact@1
+    inputs:
+      targetPath: apps/quiz/dist
+      artifact: quiz-website
+    displayName: Save website files
+
+  - ${{ if eq(parameters.deploy, true) }}:
+    - task: AzureStaticWebApp@0
+      inputs:
+        app_location: apps/quiz/dist
+        output_location: ''
+        skip_app_build: true
+        skip_api_build: true
+        azure_static_web_apps_api_token: $(AZURE_STATIC_WEB_APPS_API_TOKEN)
+      displayName: Publish quiz to Azure

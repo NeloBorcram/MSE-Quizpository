@@ -1,0 +1,7 @@
+node_modules/
+apps/quiz/dist/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/

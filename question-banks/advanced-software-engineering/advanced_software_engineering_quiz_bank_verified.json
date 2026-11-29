@@ -1,0 +1,1806 @@
+{
+  "title": "Software Architecture Quiz Question Bank",
+  "schemaVersion": "1.2",
+  "course": "Advanced Software Engineering",
+  "source": {
+    "conversationTitle": "Slide Summary Architecture",
+    "conversationId": "6abe7c21-4af8-83eb-b7b4-fd2548ea8e23",
+    "material": [
+      "Class 1 - SE Principles.pdf",
+      "Class 2 - SA Foundation.pdf",
+      "SWE_Quiz1.pdf",
+      "Quiz_1.zip",
+      "Quiz_2.zip",
+      "Class 3 - Clean Code Code Quality.pdf",
+      "Class 4 - Testability of Software Systems.pdf",
+      "SWE_Quiz4.pdf",
+      "SWE_Quiz5.pdf",
+      "Class 5 - Software Design Modeling.pdf"
+    ],
+    "answerBasis": "Answer keys checked against the supplied Class 1 through Class 5 lecture PDFs. These are slide-based answers, not official quiz grading keys. pages denotes one-based PDF page numbers; slides denotes printed slide numbers where provided. Quiz screenshot selections are not authoritative grading keys. Qualified interpretations are recorded in individual answer notes.",
+    "scope": "Question bank supporting confirmed quiz questions and additional practice questions. Use questionStatus to filter by provenance. Repeated shuffled copies are excluded; distinct actual variants are retained."
+  },
+  "questions": [
+    {
+      "id": "sa-001",
+      "question": "Which layer in layered architecture handles domain rules?",
+      "type": "single_select",
+      "options": {
+        "A": "Business layer",
+        "B": "Data layer",
+        "C": "Framework layer",
+        "D": "Presentation layer"
+      },
+      "correctAnswer": "A",
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-002",
+      "question": "Which are components of Hexagonal Architecture?",
+      "type": "multi_select",
+      "options": {
+        "A": "Ports",
+        "B": "Adapters",
+        "C": "Global shared state",
+        "D": "Domain core"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-003",
+      "question": "Which qualities shape architecture?",
+      "type": "multi_select",
+      "options": {
+        "A": "Reliability",
+        "B": "Scalability",
+        "C": "Automatic UI styling",
+        "D": "Performance"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "additionalSources": [
+        "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-05.png"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-004",
+      "question": "What communication pattern is asynchronous?",
+      "type": "single_select",
+      "options": {
+        "A": "REST request/response",
+        "B": "Message queues / event streams",
+        "C": "Direct function calls",
+        "D": "Shared memory access"
+      },
+      "correctAnswer": "B",
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          21
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-005",
+      "question": "Which are data management challenges in microservices?",
+      "type": "multi_select",
+      "options": {
+        "A": "Eventual consistency",
+        "B": "API versioning",
+        "C": "Guaranteed ACID across services",
+        "D": "Distributed transactions"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          22
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-006",
+      "question": "Which are challenges of microservices?",
+      "type": "multi_select",
+      "options": {
+        "A": "Data consistency issues",
+        "B": "No need for monitoring",
+        "C": "Guaranteed faster performance",
+        "D": "Distributed complexity"
+      },
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          18
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-007",
+      "question": "What does CQRS separate?",
+      "type": "single_select",
+      "options": {
+        "A": "Commands and queries",
+        "B": "Entities and value objects",
+        "C": "UI and backend",
+        "D": "Database and cache"
+      },
+      "correctAnswer": "A",
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          27
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-008",
+      "question": "Which are communication patterns in distributed systems?",
+      "type": "multi_select",
+      "options": {
+        "A": "Shared global variables",
+        "B": "Event-driven publish/subscribe",
+        "C": "Manual file copying",
+        "D": "Synchronous request/response"
+      },
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "source": "Actual quiz question transcribed in the user's request",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          21
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-009",
+      "class": "Class 2",
+      "question": "Which are parts of Clean Architecture?",
+      "type": "multi_select",
+      "options": {
+        "A": "CSS modules",
+        "B": "Entities",
+        "C": "Use Cases",
+        "D": "Browser rendering engine"
+      },
+      "correctAnswers": [
+        "B",
+        "C"
+      ],
+      "source": "Actual Class 2 quiz; user transcription and referenced conversation",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "additionalSources": [
+        "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-23.png"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-010",
+      "class": "Class 2",
+      "question": "What is a defining trait of microservices?",
+      "type": "single_select",
+      "options": {
+        "A": "Shared global database",
+        "B": "Tight coupling between modules",
+        "C": "Independent deployment",
+        "D": "Single team ownership of all services"
+      },
+      "correctAnswer": "C",
+      "source": "Actual Class 2 quiz; user transcription and referenced conversation",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-011",
+      "class": "Class 2",
+      "question": "Which are DDD strategic elements?",
+      "type": "multi_select",
+      "options": {
+        "A": "Bounded contexts",
+        "B": "Strategic architecture",
+        "C": "Single universal domain model",
+        "D": "Ubiquitous language"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "Actual Class 2 quiz; user transcription and referenced conversation",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          33
+        ]
+      },
+      "answerNote": "Slide-based interpretation: PDF page 33 explicitly lists Bounded contexts, Ubiquitous language, and Strategic architecture under DDD. B is therefore included, correcting the earlier conversation answer; this is not an official quiz grading key.",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-012",
+      "class": "Class 2",
+      "question": "Which are Clean Architecture layers?",
+      "type": "multi_select",
+      "options": {
+        "A": "Entities",
+        "B": "Use Cases",
+        "C": "CSS styling layer",
+        "D": "Interface Adapters"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "Actual Class 2 quiz; user transcription and referenced conversation",
+      "classTitle": "Software Architecture Foundation",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-013",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "What is the primary goal of maintainability?",
+      "type": "single_select",
+      "options": {
+        "A": "To make modifications safe and efficient",
+        "B": "To increase coupling",
+        "C": "To eliminate all future changes",
+        "D": "To maximize code duplication"
+      },
+      "correctAnswer": "A",
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          26
+        ]
+      },
+      "additionalSources": [
+        "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-23.png"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-014",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "What are benefits of separation of concerns?",
+      "type": "multi_select",
+      "options": {
+        "A": "Increased ripple effects",
+        "B": "Mixed responsibilities across modules",
+        "C": "Clear boundaries",
+        "D": "Improved testability"
+      },
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        1,
+        2
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          20
+        ]
+      },
+      "sourceNote": "Repeated on page 2 with shuffled options. Page 1 option IDs are retained; the duplicate is not a separate question.",
+      "additionalSources": [
+        "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-06.png"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-015",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "What contributes to evolvability?",
+      "type": "multi_select",
+      "options": {
+        "A": "Architecture anticipating growth",
+        "B": "Low friction for change",
+        "C": "Frequent breaking changes",
+        "D": "Clear boundaries and low coupling"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          27
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-016",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "Which concepts define high cohesion and low coupling?",
+      "type": "multi_select",
+      "options": {
+        "A": "Responsibilities are scattered across unrelated modules",
+        "B": "Modules depend heavily on each other",
+        "C": "Modules interact through stable, minimal interfaces",
+        "D": "Responsibilities within a module fit tightly together"
+      },
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          11,
+          24
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-017",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "Which qualities define API stability?",
+      "type": "multi_select",
+      "options": {
+        "A": "Stable contracts",
+        "B": "Frequent breaking changes",
+        "C": "Safe internal evolution",
+        "D": "Hidden interfaces"
+      },
+      "correctAnswers": [
+        "A",
+        "C"
+      ],
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          30
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-018",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "What characterizes evolvable systems?",
+      "type": "multi_select",
+      "options": {
+        "A": "Clear boundaries",
+        "B": "Anticipated variation",
+        "C": "Rigid architecture",
+        "D": "High coupling"
+      },
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          27
+        ]
+      },
+      "additionalSources": [
+        "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-16.png"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-019",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "Which principle focuses on hiding unnecessary internal details?",
+      "type": "single_select",
+      "options": {
+        "A": "Abstraction",
+        "B": "Modularity",
+        "C": "Versioning",
+        "D": "Cohesion"
+      },
+      "correctAnswer": "A",
+      "source": "SWE_Quiz1.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          13,
+          22
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-020",
+      "class": "Class 1",
+      "classTitle": "SE Principles",
+      "question": "Which are examples of cross-cutting concerns?",
+      "type": "multi_select",
+      "options": {
+        "A": "Sorting algorithms",
+        "B": "Logging",
+        "C": "Security",
+        "D": "Error handling"
+      },
+      "correctAnswers": [
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-31.png",
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          21
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-021",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "question": "Which are DI advantages?",
+      "type": "multi_select",
+      "options": {
+        "A": "Reduced coupling",
+        "B": "Architectural flexibility",
+        "C": "Testability",
+        "D": "Mandatory runtime reflection"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "source": "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-33.png",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          47
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "sa-022",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "question": "What does software architecture primarily define",
+      "type": "single_select",
+      "options": {
+        "A": "Only coding style guidelines",
+        "B": "Only database schema",
+        "C": "Only the UI layout",
+        "D": "The system’s major structural components and their interactions"
+      },
+      "correctAnswer": "D",
+      "source": "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-14.png",
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q001",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Class Design",
+      "type": "multi_select",
+      "question": "Which practices strengthen class design?",
+      "options": {
+        "A": "Exposing internal state",
+        "B": "Encapsulation",
+        "C": "Mixing unrelated concerns",
+        "D": "Cohesive responsibilities"
+      },
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "source": "User-provided Class 3 question JSON",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          30
+        ],
+        "pages": [
+          31
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q002",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Maintainability",
+      "type": "multi_select",
+      "question": "Which qualities define maintainability?",
+      "options": {
+        "A": "Ease of modification",
+        "B": "Ease of fixing",
+        "C": "Frequent breaking changes",
+        "D": "Ease of extension"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "source": "User-provided Class 3 question JSON",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          2,
+          3,
+          27
+        ],
+        "pages": [
+          3,
+          4,
+          28
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers. Class 3 supports modification, fixing, and extension through its discussion of maintainability, debugging, and enhancement; the exact three-part definition also appears in Class 1, PDF page 26.",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q003",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Static Code Analysis",
+      "type": "multi_select",
+      "question": "Which are benefits of static code analysis?",
+      "options": {
+        "A": "Early defect detection",
+        "B": "Guarantees perfect architecture",
+        "C": "Eliminates need for testing",
+        "D": "Security scanning"
+      },
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "source": "User-provided Class 3 question JSON",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          38,
+          39,
+          41
+        ],
+        "pages": [
+          39,
+          40,
+          42
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q004",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Types of Static Analysis",
+      "type": "multi_select",
+      "question": "Which are types of static analysis?",
+      "options": {
+        "A": "Data-flow analysis",
+        "B": "UI rendering analysis",
+        "C": "Runtime profiling",
+        "D": "Control-flow analysis"
+      },
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "source": "User-provided Class 3 question JSON",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          39
+        ],
+        "pages": [
+          40
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q005",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Clean Code",
+      "type": "multi_select",
+      "question": "Which are benefits of clean code?",
+      "options": {
+        "A": "More complex abstractions",
+        "B": "Predictable behavior",
+        "C": "Increased duplication",
+        "D": "Lower cognitive load"
+      },
+      "source": "codex-clipboard-30f8418f-ae81-454f-a4cc-517f3e3a5c47.jpg",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          2
+        ],
+        "pages": [
+          3
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q006",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Interface Segregation Principle",
+      "type": "single_select",
+      "question": "What does ISP promote?",
+      "options": {
+        "A": "One interface for the entire system",
+        "B": "Large, general-purpose interfaces",
+        "C": "Clients depend only on interfaces they actually use",
+        "D": "Interfaces with unused methods"
+      },
+      "source": "codex-clipboard-4123d44d-f7c9-4037-b62f-be470fa3956c.jpg",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          18
+        ],
+        "pages": [
+          19
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "C",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q007",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Readability",
+      "type": "multi_select",
+      "question": "Which practices improve readability?",
+      "options": {
+        "A": "Intent-revealing names",
+        "B": "Small, focused functions",
+        "C": "Deeply nested logic",
+        "D": "Overly generic names"
+      },
+      "source": "codex-clipboard-5cc17e96-d194-4333-86e4-789021aaa3c3.jpg",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          28,
+          29,
+          34
+        ],
+        "pages": [
+          29,
+          30,
+          35
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C03-Q008",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "topic": "Code Reviews",
+      "type": "single_select",
+      "question": "What is the purpose of code reviews?",
+      "options": {
+        "A": "Increase complexity",
+        "B": "Add comments",
+        "C": "Remove tests",
+        "D": "Improve quality and share knowledge"
+      },
+      "source": "codex-clipboard-f0f0d12f-0c87-4531-b346-48e69551dd4a.jpg",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "slides": [
+          33
+        ],
+        "pages": [
+          34
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D",
+      "questionStatus": "verified"
+    },
+    {
+      "id": "SWE-C04-Q001",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which outcomes does TDD produce?",
+      "options": {
+        "A": "Small, composable units",
+        "B": "Clear boundaries",
+        "C": "Large, tightly coupled modules",
+        "D": "Living specification of behavior"
+      },
+      "source": "SWE_Quiz4.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          37,
+          43
+        ],
+        "slides": [
+          36,
+          42
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q002",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which qualities define testability?",
+      "options": {
+        "A": "Fast feedback",
+        "B": "Observability",
+        "C": "Hidden behavior",
+        "D": "Controllability"
+      },
+      "source": "SWE_Quiz4.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          6
+        ],
+        "slides": [
+          5
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q003",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What do mocks verify?",
+      "options": {
+        "A": "Network throughput",
+        "B": "UI layout",
+        "C": "Database schema correctness",
+        "D": "Interactions and expected calls"
+      },
+      "source": "SWE_Quiz4.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          12
+        ],
+        "slides": [
+          11
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D",
+      "additionalSources": [
+        "codex-clipboard-dd395439-9aa5-46ad-b44f-acb7fe952802.jpg"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q004",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are key testing categories?",
+      "options": {
+        "A": "Unit tests",
+        "B": "Compiler tests",
+        "C": "Acceptance tests",
+        "D": "Integration tests"
+      },
+      "source": "SWE_Quiz4.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          4
+        ],
+        "slides": [
+          3
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q005",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are goals of boundary testing?",
+      "options": {
+        "A": "Validate extremes",
+        "B": "Validate code comments",
+        "C": "Validate UI colors",
+        "D": "Validate transitions"
+      },
+      "source": "codex-clipboard-28fb9ea5-e17c-45c0-897b-67bc707ee5a2.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          24
+        ],
+        "slides": [
+          23
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "additionalSources": [
+        "codex-clipboard-75b47e84-1d52-4243-89b0-0a69070bab91.jpg"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q006",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are core dimensions of testing?",
+      "options": {
+        "A": "Code formatting",
+        "B": "Safety",
+        "C": "UI aesthetics",
+        "D": "Correctness"
+      },
+      "source": "codex-clipboard-3fcd22ef-ef6d-41d9-af06-9c36a13983e0.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          4
+        ],
+        "slides": [
+          3
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "additionalSources": [
+        "codex-clipboard-19fa2a0a-fbe6-4e2c-9279-677fea5c4247.jpg"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q007",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which challenges arise in integration testing?",
+      "options": {
+        "A": "Environment setup complexity",
+        "B": "Too many unit tests",
+        "C": "External dependency nondeterminism",
+        "D": "Excessive comments"
+      },
+      "source": "codex-clipboard-06aef5d8-d2bb-4f39-9c68-7bbc460a86d6.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          16
+        ],
+        "slides": [
+          15
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q008",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What is end-to-end testing best suited for?",
+      "options": {
+        "A": "Validating complete user workflows",
+        "B": "Testing isolated functions",
+        "C": "Checking code style",
+        "D": "Measuring memory usage"
+      },
+      "source": "codex-clipboard-cac7a910-611b-4010-afd3-4cfd7e805d5c.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          20
+        ],
+        "slides": [
+          19
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "A"
+    },
+    {
+      "id": "SWE-C04-Q009",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What do unit tests primarily validate?",
+      "options": {
+        "A": "UI rendering",
+        "B": "Network latency",
+        "C": "Full system workflows",
+        "D": "Small, isolated units of logic"
+      },
+      "source": "codex-clipboard-3ee6d8cb-d349-4ae6-a626-81742d2651f7.jpg",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          4
+        ],
+        "slides": [
+          3
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D"
+    },
+    {
+      "id": "SWE-C04-Q010",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are characteristics of good unit tests?",
+      "options": {
+        "A": "Fast",
+        "B": "Dependent on external systems",
+        "C": "Isolated",
+        "D": "Randomized behavior"
+      },
+      "source": "codex-clipboard-55fd7131-f03a-4f69-9e56-2a036271860a.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          11
+        ],
+        "slides": [
+          10
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "SWE-C04-Q011",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are types of test doubles?",
+      "options": {
+        "A": "Mocks",
+        "B": "Pipelines",
+        "C": "Containers",
+        "D": "Stubs"
+      },
+      "source": "codex-clipboard-04ece60b-8069-4cf5-863d-433db22b5a55.png",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          12
+        ],
+        "slides": [
+          11
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C03-Q009",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What does OCP encourage?",
+      "options": {
+        "A": "Using inheritance for all extensions",
+        "B": "Avoiding abstractions",
+        "C": "Extending behavior without modifying existing code",
+        "D": "Modifying stable code frequently"
+      },
+      "source": "codex-clipboard-6c09b560-7297-41dd-95bd-cc936ce4911f.png",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          17
+        ],
+        "slides": [
+          16
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "C"
+    },
+    {
+      "id": "SWE-C03-Q010",
+      "class": "Class 3",
+      "classTitle": "Clean Code Code Quality",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which SOLID principles reduce coupling?",
+      "options": {
+        "A": "SRP",
+        "B": "WET",
+        "C": "ISP",
+        "D": "DIP"
+      },
+      "source": "codex-clipboard-f81f12fb-1e12-47b8-92c8-bf23ff6cd50b.png",
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          15,
+          19,
+          21
+        ],
+        "slides": [
+          14,
+          18,
+          20
+        ]
+      },
+      "answerVerification": "slide_based_interpretation",
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "answerNote": "C and D are the intended answers inferred from the lecture emphasis and screenshot selections, not an official grading key. SRP can also reduce coupling indirectly, so the broad wording leaves A arguable. Quiz provenance is verified; the answer interpretation remains qualified."
+    },
+    {
+      "id": "SWE-C04-Q012",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What is the primary goal of integration testing?",
+      "options": {
+        "A": "Test UI responsiveness",
+        "B": "Measure CPU usage",
+        "C": "Replace unit tests",
+        "D": "Validate interactions between components"
+      },
+      "correctAnswer": "D",
+      "source": "codex-clipboard-6a142cb3-5d95-4d58-ada2-04e5688d972e.jpg",
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          4,
+          15
+        ],
+        "slides": [
+          3,
+          14
+        ]
+      },
+      "answerVerification": "verified_against_slides"
+    },
+    {
+      "id": "SWE-C05-Q001",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Which are creational design patterns?",
+      "type": "multi_select",
+      "options": {
+        "A": "Strategy",
+        "B": "Builder",
+        "C": "Observer",
+        "D": "Factory Method"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          28,
+          30
+        ],
+        "slides": [
+          25,
+          27
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q002",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Which are types of object relationships in UML?",
+      "type": "multi_select",
+      "options": {
+        "A": "Composition",
+        "B": "Threading",
+        "C": "Serialization",
+        "D": "Aggregation"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          13
+        ],
+        "slides": [
+          11
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q003",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Why does design matter in software systems?",
+      "type": "single_select",
+      "options": {
+        "A": "It increases inheritance usage",
+        "B": "It eliminates the need for testing",
+        "C": "It reduces complexity and enables long-term evolution",
+        "D": "It guarantees zero bugs"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          5
+        ],
+        "slides": [
+          3
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "C",
+      "additionalSources": [
+        "codex-clipboard-e6a2e4b5-76d3-48fc-be65-162e583eed48.png"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q004",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Which are core aspects of software design?",
+      "type": "multi_select",
+      "options": {
+        "A": "Collaboration",
+        "B": "Architecture",
+        "C": "Randomized code generation",
+        "D": "Translation of requirements"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          4
+        ],
+        "slides": [
+          2
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answerNote": "Screenshot selects A and B only. Class 5 PDF page 4 also identifies design as translation; D must be included."
+    },
+    {
+      "id": "SWE-C05-Q005",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "What is refactoring?",
+      "type": "single_select",
+      "options": {
+        "A": "Adding new features",
+        "B": "Rewriting the entire system",
+        "C": "Changing behavior intentionally",
+        "D": "Improving internal structure while preserving external behavior"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          38
+        ],
+        "slides": [
+          34
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D",
+      "additionalSources": [
+        "codex-clipboard-f4e1ba91-a295-448f-9f9c-d3bed8e0271e.png"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q006",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Which are key UML diagram types?",
+      "type": "multi_select",
+      "options": {
+        "A": "Sequence diagrams",
+        "B": "Component diagrams",
+        "C": "Pixel diagrams",
+        "D": "Class diagrams"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          8
+        ],
+        "slides": [
+          6
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q007",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "Which are refactoring fixes?",
+      "type": "multi_select",
+      "options": {
+        "A": "Add more inheritance",
+        "B": "Move Method",
+        "C": "Introduce Parameter Object",
+        "D": "Extract Method"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          43
+        ],
+        "slides": [
+          39
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q008",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "question": "What does software design primarily define?",
+      "type": "single_select",
+      "options": {
+        "A": "How code is formatted",
+        "B": "How UI colors are chosen",
+        "C": "How deployment pipelines run",
+        "D": "How system components collaborate to produce coherent behavior"
+      },
+      "source": "SWE_Quiz5.pdf",
+      "sourcePages": [
+        1
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          4
+        ],
+        "slides": [
+          2
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D"
+    },
+    {
+      "id": "SWE-C05-Q009",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What is the strongest dependency type?",
+      "options": {
+        "A": "Inheritance",
+        "B": "Aggregation",
+        "C": "Basic dependency",
+        "D": "Association"
+      },
+      "source": "codex-clipboard-9638009a-7acf-4f98-8234-a1b65365e0a3.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          13
+        ],
+        "slides": [
+          11
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "A"
+    },
+    {
+      "id": "SWE-C05-Q010",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are behavioral design patterns?",
+      "options": {
+        "A": "Singleton",
+        "B": "Facade",
+        "C": "Strategy",
+        "D": "Observer"
+      },
+      "source": "codex-clipboard-614fcf70-5c47-4b85-865a-3f0248d35864.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          28,
+          29,
+          30
+        ],
+        "slides": [
+          25,
+          26,
+          27
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q011",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are signals for refactoring?",
+      "options": {
+        "A": "Long methods",
+        "B": "Duplicate code",
+        "C": "Short, cohesive classes",
+        "D": "Clear naming"
+      },
+      "source": "codex-clipboard-9b6d8885-4573-4f79-8fb7-c04429fc21f8.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          41
+        ],
+        "slides": [
+          37
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q012",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are common code smells?",
+      "options": {
+        "A": "Long methods",
+        "B": "Clear abstractions",
+        "C": "Feature envy",
+        "D": "Primitive obsession"
+      },
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "source": "codex-clipboard-90dad4ae-5bb3-44b1-a4d1-22eb2c875a5b.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          41
+        ],
+        "slides": [
+          37
+        ]
+      },
+      "answerVerification": "verified_against_slides"
+    },
+    {
+      "id": "SWE-C05-Q013",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are key UML modeling categories?",
+      "options": {
+        "A": "Marketing modeling",
+        "B": "Financial modeling",
+        "C": "Behavioral modeling",
+        "D": "Structural modeling"
+      },
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "source": "codex-clipboard-2f08784d-f4fb-403a-8545-93418ebb7ab8.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          8
+        ],
+        "slides": [
+          6
+        ]
+      },
+      "answerVerification": "verified_against_slides"
+    },
+    {
+      "id": "SWE-C05-Q014",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are benefits of using design patterns?",
+      "options": {
+        "A": "Faster onboarding",
+        "B": "More global state",
+        "C": "Larger class hierarchies",
+        "D": "Predictable architecture"
+      },
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "source": "codex-clipboard-88065bfe-7af8-4de5-b831-96cc25d979b1.png",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          33
+        ],
+        "slides": [
+          30
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "additionalSources": [
+        "codex-clipboard-ac749d6f-726d-427d-b587-ea91f702ffaa.jpg"
+      ]
+    },
+    {
+      "id": "SWE-C05-Q015",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What does “favor composition over inheritance” promote?",
+      "options": {
+        "A": "Stronger dependency on parent classes",
+        "B": "More global state",
+        "C": "Deep class hierarchies",
+        "D": "Flexible, loosely coupled components"
+      },
+      "source": "codex-clipboard-f5102f4f-4e72-4e27-83cd-64088d1bce14.jpg",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          15
+        ],
+        "slides": [
+          13
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "D"
+    },
+    {
+      "id": "SWE-C05-Q016",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "What do structural design patterns focus on?",
+      "options": {
+        "A": "How UI is rendered",
+        "B": "How classes and objects are composed",
+        "C": "How objects are created",
+        "D": "How algorithms are selected"
+      },
+      "source": "codex-clipboard-9ca5221e-4508-4ada-a887-f97e15a497d3.jpg",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          29
+        ],
+        "slides": [
+          26
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswer": "B"
+    },
+    {
+      "id": "SWE-C05-Q017",
+      "class": "Class 5",
+      "classTitle": "Software Design & Modeling",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which are responsibilities introduced by AI in software engineering?",
+      "options": {
+        "A": "Removing all documentation",
+        "B": "Eliminating design principles",
+        "C": "Validating AI output",
+        "D": "Preventing hallucinations"
+      },
+      "source": "codex-clipboard-375d6ab3-509a-4953-b82a-6f4d1815e5ef.jpg",
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          46,
+          55
+        ],
+        "slides": [
+          41,
+          50
+        ]
+      },
+      "answerVerification": "verified_against_slides",
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "answerNote": "Preventing hallucinations is the lecture wording for the engineering responsibility to mitigate and detect them through review, tests, and constraints; it is not a guarantee that AI cannot hallucinate."
+    }
+  ],
+  "questionStatusDefinitions": {
+    "verified": "Confirmed by the user or source evidence to have appeared in an actual or example quiz. This status describes quiz provenance, not answer correctness.",
+    "autogenerated": "Generated by AI or another automated process for practice; not confirmed to have appeared in an actual or example quiz.",
+    "unverified": "Presented as an actual or example quiz question, but that provenance has not yet been confirmed.",
+    "unknown": "Origin has not been recorded or cannot be determined."
+  }
+}
