@@ -15,7 +15,7 @@ for (const name of banks) {
   await copyFile(source, path.join(output, 'data', name));
 }
 const combined = mergeCatalogues(normalized);
-for (const name of ['index.html', 'styles.css', 'themes.css', 'theme.js', 'app.js', 'quiz-core.mjs', 'favicon.svg', 'staticwebapp.config.json']) await copyFile(path.join(app, name), path.join(output, name));
+for (const name of ['index.html', 'styles.css', 'themes.css', 'theme.js', 'app.js', 'i18n.mjs', 'quiz-core.mjs', 'catalogue-template.json', 'favicon.svg', 'staticwebapp.config.json']) await copyFile(path.join(app, name), path.join(output, name));
 await writeFile(path.join(output, '.nojekyll'), '');
 await writeFile(path.join(output, 'data/catalogues.json'), JSON.stringify({ title: 'Advanced Software Engineering', catalogues: banks.map(file => ({ file })) }, null, 2));
 console.log(`Built ${combined.length} questions into ${output}`);

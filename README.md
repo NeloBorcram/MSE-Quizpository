@@ -52,3 +52,7 @@ See [the format guide](docs/question-bank-format.md) before contributing, and [t
 The working web app lives in `apps/quiz/`. It provides learning and exam modes, class/status filters, incorrect-answer practice, and browser-local progress. It also imports compatible JSON catalogues for other courses. See [the app guide](apps/quiz/README.md) for local usage and hosting.
 
 Run `node apps/quiz/scripts/build.mjs`, then `node apps/quiz/scripts/serve.mjs` to try it locally. GitHub Pages and Azure DevOps deployment workflows are included.
+
+## Creating a catalogue for another course
+
+Start with [the authoring workflow](docs/catalogue-authoring.md) and [the JSON contract](docs/question-bank-format.md). [AGENTS.md](AGENTS.md) guides independent agent sessions. The [study-support ADR](docs/adr/0001-static-study-support.md) records why hints and concept recaps are bundled, and the [generated-question review](docs/generated-question-review.md) records the current quality assessment.

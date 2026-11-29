@@ -1,6 +1,6 @@
 {
   "title": "Software Architecture Quiz Question Bank",
-  "schemaVersion": "1.2",
+  "schemaVersion": "1.3",
   "course": "Advanced Software Engineering",
   "source": {
     "conversationTitle": "Slide Summary Architecture",
@@ -18,7 +18,14 @@
       "Class 5 - Software Design Modeling.pdf"
     ],
     "answerBasis": "Answer keys checked against the supplied Class 1 through Class 5 lecture PDFs. These are slide-based answers, not official quiz grading keys. pages denotes one-based PDF page numbers; slides denotes printed slide numbers where provided. Quiz screenshot selections are not authoritative grading keys. Qualified interpretations are recorded in individual answer notes.",
-    "scope": "Question bank supporting confirmed quiz questions and additional practice questions. Use questionStatus to filter by provenance. Repeated shuffled copies are excluded; distinct actual variants are retained."
+    "scope": "Question bank supporting confirmed quiz questions and additional practice questions. Use questionStatus to filter by provenance. Repeated shuffled copies are excluded; distinct actual variants are retained.",
+    "studySupport": {
+      "reviewedOn": "2026-11-30",
+      "priorityBasis": "Editorial study order based on lecture fundamentals versus additional detail; not statistical exam probabilities.",
+      "hintBasis": "Short original excerpts extracted from the referenced lecture PDF pages, with whitespace normalized. A hint may reveal part of the answer.",
+      "language": "Question text, explanations, and lecture excerpts are in their source language (English). UI language is independent.",
+      "summaryBasis": "Short editorial paraphrases of the referenced lecture concepts, shown only after checking or submitting answers. Not quotations or newly verified exam questions."
+    }
   },
   "questions": [
     {
@@ -41,7 +48,31 @@
           7
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "The business layer contains domain logic, business rules, and workflows. Presentation handles interaction and the data layer handles persistence.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Business layer - contains domain logic, rules, and workflows that drive system behavior.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            7
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Layered architecture separates presentation, business logic and data access. Business rules belong in the business layer. Layers make responsibilities clear, but rigid dependency paths, shortcuts across layers and scaling whole layers together can make evolution harder.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            7,
+            10
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-002",
@@ -67,7 +98,31 @@
           11
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Hexagonal Architecture places the domain core at the center. Ports describe its interfaces and adapters connect infrastructure to those ports; shared global state is not a required component.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Hexagonal Architecture (Ports & Adapters) places the domain model at the center and treats everything else - databases, UIs, external services - as replaceable adapters connected through well - defined ports.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Hexagonal Architecture places the domain at the center. Ports describe the interactions the domain needs; adapters connect those ports to databases, UIs or external services. Replacing an adapter should preserve the port contract, so domain behavior can remain independent of infrastructure.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            11,
+            13
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-003",
@@ -96,7 +151,32 @@
       "additionalSources": [
         "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-05.png"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Reliability, scalability, and performance are non-functional qualities that influence architectural choices. Automatic UI styling does not define an architectural quality requirement.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Non - functional requirements shape architecture - performance, reliability, security, scalability, and evolvability define the constraints and trade - offs architects must navigate.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            6
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Architecture sets the major boundaries, interactions and constraints of a system. Quality requirements such as reliability, scalability and performance shape its trade-offs. Detailed design works within those choices to define how individual components fulfill their responsibilities.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            3,
+            5,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-004",
@@ -118,7 +198,30 @@
           21
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Queues and event streams decouple message production from consumption. A REST request/response, direct function call, or ordinary shared-memory access is not the asynchronous messaging pattern described here.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Asynchronous messaging - systems like Kafka and RabbitMQ decouple producers and consumers through message queues or streams.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Distributed systems can use synchronous request/response or asynchronous messaging. With synchronous calls, a caller waits for a reply. With queues or event streams, producers and consumers are decoupled in time; choosing between them affects coordination and failure handling.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-005",
@@ -144,7 +247,34 @@
           22
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Service-owned data creates eventual-consistency and distributed-transaction problems. Independently evolving APIs also need versioning; a guaranteed global ACID transaction is not a built-in microservice property.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Data Management Challenges in microservices arise because each service owns its data, communicates over the network, and evolves independently.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            22
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Microservices split a system into independently deployable services with business boundaries and service-owned data. Individual services can evolve and scale separately. That autonomy introduces distributed communication, coordination and consistency problems, so operational visibility and careful contracts remain essential.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            16,
+            17,
+            18,
+            20,
+            22
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-006",
@@ -169,7 +299,34 @@
           18
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Microservices introduce cross-service coordination and data-consistency difficulties. They still need monitoring, and distribution does not guarantee better performance.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "These challenges stem from the complexity of distributed communication, the need for deep visibility, and the difficulty of maintaining consistency across independently owned data.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            18
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Microservices split a system into independently deployable services with business boundaries and service-owned data. Individual services can evolve and scale separately. That autonomy introduces distributed communication, coordination and consistency problems, so operational visibility and careful contracts remain essential.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            16,
+            17,
+            18,
+            20,
+            22
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-007",
@@ -191,7 +348,30 @@
           27
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "CQRS separates commands that change state from queries that read it, allowing the write and read models to evolve and scale independently.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "CQRS (Command Query Responsibility Segregation) separates the write model (commands) from the read model (queries) so each can scale, evolve, and optimize independently.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "CQRS separates commands that change state from queries that read state. The write and read models can then be optimized, evolved and scaled independently. This separation addresses different access needs rather than requiring every operation to share one model.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-008",
@@ -216,7 +396,30 @@
           21
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Synchronous request/response and event-driven publish/subscribe are communication patterns discussed in the lecture. Shared globals and manual file copying are not the patterns being tested.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Synchronous communication - REST and gRPC provide request/response interactions where the caller waits for a reply.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Distributed systems can use synchronous request/response or asynchronous messaging. With synchronous calls, a caller waits for a reply. With queues or event streams, producers and consumers are decoupled in time; choosing between them affects coordination and failure handling.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-009",
@@ -244,7 +447,31 @@
       "additionalSources": [
         "Quiz_2.zip / Bildschirmfoto vom 2026-10-01 19-38-23.png"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Entities contain core business rules and Use Cases contain application-specific behavior. CSS modules and browser rendering are external UI concerns, not these inner Clean Architecture components.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Use Cases - application - specific business logic that orchestrates how the system behaves.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            14
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean Architecture separates entities, use cases, interface adapters and external details. Source-code dependencies point inward toward more stable business abstractions. Outer infrastructure implements interfaces defined for the inner application, keeping framework and database choices away from core rules.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            14,
+            53
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-010",
@@ -266,7 +493,34 @@
           16
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Microservices are independently deployable services with clear business boundaries. A shared global database, tight coupling, or one team owning every service is not their defining trait.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Independent deployment - each service can evolve, release, and scale on its own.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            16
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Microservices split a system into independently deployable services with business boundaries and service-owned data. Individual services can evolve and scale separately. That autonomy introduces distributed communication, coordination and consistency problems, so operational visibility and careful contracts remain essential.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            16,
+            17,
+            18,
+            20,
+            22
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-011",
@@ -293,7 +547,31 @@
         ]
       },
       "answerNote": "Slide-based interpretation: PDF page 33 explicitly lists Bounded contexts, Ubiquitous language, and Strategic architecture under DDD. B is therefore included, correcting the earlier conversation answer; this is not an official quiz grading key.",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "The lecture's DDD overview explicitly includes bounded contexts, ubiquitous language, and strategic architecture. A single universal model conflicts with having context-specific models. The broader answer interpretation is documented in the original answer note.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Strategic architecture - DDD guides where to invest complexity, ensuring architecture evolves with business needs.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            33
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Domain-Driven Design aligns software models with business meaning. A bounded context defines where a model and its language apply, so different contexts need not share one universal model. Strategic design helps teams choose boundaries and allocate complexity deliberately.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            33,
+            34
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-012",
@@ -319,7 +597,31 @@
           14
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Entities, Use Cases, and Interface Adapters are named Clean Architecture layers. A CSS styling layer is not one of the architectural layers listed in the lecture.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Clean Architecture organizes a system into concentric layers, each with a distinct purpose and strict dependency rules.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            14
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean Architecture separates entities, use cases, interface adapters and external details. Source-code dependencies point inward toward more stable business abstractions. Outer infrastructure implements interfaces defined for the inner application, keeping framework and database choices away from core rules.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            14,
+            53
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-013",
@@ -347,7 +649,30 @@
       "additionalSources": [
         "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-23.png"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Maintainability makes modification, defect fixing, and extension safe and efficient. Increasing coupling or duplication makes those activities harder rather than improving maintainability.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "A maintainable system has clear structure, predictable behavior, and well - defined boundaries that make changes safe and efficient.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            26
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Maintainability is the ability to fix, adapt and extend software with manageable effort and risk. Readable structure, predictable behavior and clear boundaries support it. It concerns the ongoing cost of change, rather than simply how quickly the first version is written.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            26
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-014",
@@ -380,7 +705,30 @@
       "additionalSources": [
         "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-06.png"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Separation of concerns gives responsibilities clear boundaries and makes individual concerns easier to test. Mixing responsibilities and increasing ripple effects work against that goal.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Clear boundaries — responsibilities are isolated so changes don’t leak across the system.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            20
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Separation of concerns gives distinct responsibilities clear boundaries. A component can focus on one concern rather than mixing presentation, persistence and business rules. This reduces ripple effects and makes each concern easier to understand and test.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            20
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-015",
@@ -409,7 +757,30 @@
           27
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Evolvability benefits from anticipating growth, reducing friction for change, and keeping boundaries clear with low coupling. Frequent breaking changes undermine safe evolution.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "An evolvable system has clear boundaries, low coupling, and flexible abstractions that make change safe and predictable.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Evolvability means accommodating new requirements without destabilizing the existing system. Low coupling, clear boundaries and flexible abstractions reduce friction when requirements change. Anticipating likely variation helps, while rigid structures and frequent breaking changes make evolution harder.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-016",
@@ -438,7 +809,31 @@
           24
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "High cohesion means a module's responsibilities belong together. Low coupling means modules interact through limited, stable interfaces rather than depending heavily on each other's internals.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "High cohesion means a module’s responsibilities fit tightly together, making its behavior clear and predictable.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Cohesion concerns how well the responsibilities inside one module belong together; coupling concerns dependencies between modules. Aim for focused responsibilities and small, expressive interfaces. Stable contracts let implementations evolve without forcing every caller to change.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            11,
+            24
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-017",
@@ -466,7 +861,31 @@
           30
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "API stability preserves external contracts while implementations evolve safely. Frequent breaking changes and hiding the usable interface do not provide stability for consumers.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Stable contracts — predictable interfaces prevent breaking changes for clients.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            30
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "An API is a contract with its consumers. Keep that contract stable while evolving its implementation. Semantic versioning communicates change through MAJOR.MINOR.PATCH: breaking public API changes normally increase MAJOR, compatible features MINOR, and compatible fixes PATCH.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            30,
+            31
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-018",
@@ -497,7 +916,30 @@
       "additionalSources": [
         "Quiz_1.zip / Bildschirmfoto vom 2026-09-24 19-35-16.png"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Clear boundaries and anticipated variation make systems easier to adapt. Rigid architecture and high coupling increase the cost and risk of change.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "An evolvable system has clear boundaries, low coupling, and flexible abstractions that make change safe and predictable.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Evolvability means accommodating new requirements without destabilizing the existing system. Low coupling, clear boundaries and flexible abstractions reduce friction when requirements change. Anticipating likely variation helps, while rigid structures and frequent breaking changes make evolution harder.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            27
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-019",
@@ -523,7 +965,32 @@
           22
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Abstraction hides unnecessary implementation details behind a simplified interface. It lets callers focus on essential behavior rather than internal mechanisms.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Abstraction — removes unnecessary details so developers focus on what matters.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            22
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Abstraction presents the essential operations while hiding how they are implemented. Encapsulation protects internal state by controlling access through operations. Both help callers use a component without relying on its internal representation, making implementation changes safer.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            13,
+            15,
+            22
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-020",
@@ -549,7 +1016,30 @@
           21
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Logging, security, and error handling apply across many features or modules, making them cross-cutting concerns. A sorting algorithm is an implementation task rather than a system-wide concern of this kind.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Error handling — consistent strategies prevent scattered, unpredictable failure behavior.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Cross-cutting concerns recur across many features: examples include logging, security and error handling. Treating them consistently avoids scattered, conflicting implementations. Their system-wide role distinguishes them from a single feature or algorithm.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            21
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-021",
@@ -575,7 +1065,33 @@
           47
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Dependency Injection supplies dependencies externally, reducing coupling and enabling substitution for flexibility and tests. Runtime reflection is not mandatory; constructor injection can be wired explicitly.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Architectural flexibility - swapping implementations (e.g., Stripe → PayPal) becomes trivial because construction happens outside the business logic.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            47
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Dependency Inversion makes high-level policy and low-level details depend on abstractions, with details implementing those abstractions. Dependency Injection supplies implementations from outside the consuming object. Together they support substitution and testing; hidden lookups or direct dependence on concrete details weaken those boundaries.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            41,
+            43,
+            47,
+            57
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "sa-022",
@@ -597,7 +1113,32 @@
           3
         ]
       },
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Architecture describes the system's major components, their interactions, and the constraints guiding their evolution. It is broader than UI layout, coding style, or a database schema alone.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Architecture as interaction - it defines how those components communicate, collaborate, and coordinate behavior.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Architecture sets the major boundaries, interactions and constraints of a system. Quality requirements such as reliability, scalability and performance shape its trade-offs. Detailed design works within those choices to define how individual components fulfill their responsibilities.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            3,
+            5,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q001",
@@ -628,7 +1169,38 @@
       },
       "answerVerification": "verified_against_slides",
       "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Encapsulation protects internal details and cohesive responsibilities keep a class focused. Exposing state and mixing unrelated concerns weaken that design.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Encapsulation — hiding internal details protects invariants and ensures the class exposes only what clients need.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            31
+          ],
+          "slides": [
+            30
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean code makes intent readable and behavior easier to change safely. Focused functions, cohesive classes, clear names and encapsulation reduce the effort of understanding a system. These qualities support debugging, refactoring and maintenance throughout its lifetime.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            3,
+            4,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q002",
@@ -664,7 +1236,38 @@
       },
       "answerVerification": "verified_against_slides",
       "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers. Class 3 supports modification, fixing, and extension through its discussion of maintainability, debugging, and enhancement; the exact three-part definition also appears in Class 1, PDF page 26.",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Maintainability concerns ease of modification, fixing, and extension. Readable code and stable abstractions make those changes safer; frequent breaking changes make them harder.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Maintainability — readable structure makes refactoring, debugging, and enhancement straightforward, reducing long - term complexity.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            28
+          ],
+          "slides": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean code makes intent readable and behavior easier to change safely. Focused functions, cohesive classes, clear names and encapsulation reduce the effort of understanding a system. These qualities support debugging, refactoring and maintenance throughout its lifetime.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            3,
+            4,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q003",
@@ -699,7 +1302,37 @@
       },
       "answerVerification": "verified_against_slides",
       "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Static analysis examines code before execution to find potential defects and insecure patterns. It complements testing and review rather than guaranteeing a perfect architecture or removing the need for tests.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Security - focused static analysis strengthens a system’s defensive posture by scanning code for patterns that commonly lead to vulnerabilities — all without executing the program.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            42
+          ],
+          "slides": [
+            41
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Static analysis inspects source code without running it, looking for defects, style issues, complexity and security risks. Quality gates can apply thresholds to duplication, complexity and findings. These checks complement runtime tests; they do not prove every execution correct.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            39,
+            40,
+            41,
+            42,
+            44
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q004",
@@ -730,7 +1363,37 @@
       },
       "answerVerification": "verified_against_slides",
       "answerNote": "Answer checked against the provided Class 3 lecture PDF. slides refers to printed slide numbers; pages refers to one-based PDF page numbers.",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Data-flow analysis follows definitions and uses of values; control-flow analysis examines paths, branches, and reachability. Runtime profiling executes the system and is therefore not static analysis.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Types of static analysis can be reformulated as a set of focused examination techniques, each targeting a different dimension of code correctness and quality.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            40
+          ],
+          "slides": [
+            39
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Static analysis inspects source code without running it, looking for defects, style issues, complexity and security risks. Quality gates can apply thresholds to duplication, complexity and findings. These checks complement runtime tests; they do not prove every execution correct.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            39,
+            40,
+            41,
+            42,
+            44
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q005",
@@ -760,7 +1423,38 @@
         "B",
         "D"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Clean code makes behavior predictable and intent easier to understand, reducing cognitive load. Unnecessary abstractions and duplication increase complexity instead.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Clean code is the engineering discipline of writing software that is easy to read, safe to change, and predictable in behavior.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            3
+          ],
+          "slides": [
+            2
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean code makes intent readable and behavior easier to change safely. Focused functions, cohesive classes, clear names and encapsulation reduce the effort of understanding a system. These qualities support debugging, refactoring and maintenance throughout its lifetime.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            3,
+            4,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q006",
@@ -787,7 +1481,31 @@
       },
       "answerVerification": "verified_against_slides",
       "correctAnswer": "C",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "ISP says clients should depend only on the interfaces they actually use. Small, client-specific interfaces avoid forcing consumers to rely on irrelevant methods.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "their printer software, states that clients should depend only on the interfaces they actually use. In",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            19
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Interface Segregation keeps clients dependent only on operations they need. Dependency Inversion directs policy and implementation toward abstractions instead of concrete dependencies. Both reduce unnecessary coupling, although they address different causes of it.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            19,
+            21
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q007",
@@ -821,7 +1539,39 @@
         "A",
         "B"
       ],
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Intent-revealing names communicate purpose and small, focused functions limit what readers must understand at once. Deep nesting and vague names increase cognitive effort.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "When functions are small, pure, and focused on doing one thing well, they become predictable building blocks that reduce cognitive load and make the entire codebase more resilient.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            29
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Clean code makes intent readable and behavior easier to change safely. Focused functions, cohesive classes, clear names and encapsulation reduce the effort of understanding a system. These qualities support debugging, refactoring and maintenance throughout its lifetime.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            3,
+            4,
+            28,
+            29,
+            30,
+            31,
+            35
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q008",
@@ -848,7 +1598,34 @@
       },
       "answerVerification": "verified_against_slides",
       "correctAnswer": "D",
-      "questionStatus": "verified"
+      "questionStatus": "verified",
+      "explanation": "Code reviews improve quality, identify problems early, and spread knowledge. Their purpose is not to increase complexity, remove tests, or add comments indiscriminately.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Code reviews are one of the most powerful collaborative practices in software development because they strengthen quality, spread knowledge, and prevent defects before they reach production.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            34
+          ],
+          "slides": [
+            33
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Code review checks correctness, maintainability and shared understanding before integration. A checklist can cover names, design, tests and error handling. Constructive review spreads knowledge and examines the change itself rather than relying on author status or personal preference.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            34,
+            35
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q001",
@@ -883,7 +1660,36 @@
         "A",
         "B",
         "D"
-      ]
+      ],
+      "explanation": "TDD shapes behavior through tests, encouraging small composable units, clear boundaries, and executable specifications. Large tightly coupled modules work against those outcomes.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Architectural Outcomes Small, composable units - behavior is isolated, encouraging cohesive modules with single responsibilities.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            43
+          ],
+          "slides": [
+            42
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "TDD repeats Red, Green and Refactor: write a failing test, implement the simplest passing behavior, then improve structure while tests stay green. Short cycles encourage small, composable units and rapid feedback. Refactoring is part of the cycle rather than a postponed cleanup phase.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            37,
+            40,
+            43,
+            47
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q002",
@@ -916,7 +1722,34 @@
         "A",
         "B",
         "D"
-      ]
+      ],
+      "explanation": "Testability relies on observable behavior, control over test conditions, and fast feedback. Hidden behavior makes verification more difficult.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Fast feedback → defects surface early, reducing cost.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            6
+          ],
+          "slides": [
+            5
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Testing builds confidence in correctness, safe failure and evolution; tests also communicate intent. Unit tests target isolated logic, integration tests check component interactions and system tests exercise complete workflows. Testability makes behavior observable, controllable and predictable, with fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q003",
@@ -948,7 +1781,33 @@
       "correctAnswer": "D",
       "additionalSources": [
         "codex-clipboard-dd395439-9aa5-46ad-b44f-acb7fe952802.jpg"
-      ]
+      ],
+      "explanation": "Mocks verify how a unit interacts with collaborators, including expected calls. They do not primarily measure throughput, inspect UI layout, or validate a database schema.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Mocks - verify interactions and expected calls.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            12
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Test doubles replace real collaborators so tests can control dependencies. Stubs supply predefined responses, mocks verify expected interactions and calls, and fakes provide lightweight working implementations. Choose the double for the behavior the test needs to observe.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            12
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q004",
@@ -981,7 +1840,34 @@
         "A",
         "C",
         "D"
-      ]
+      ],
+      "explanation": "Unit, integration, and acceptance tests are key categories in the lecture. Compiler tests are not one of the listed categories in this question.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Key testing categories Unit tests - Validate isolated logic; fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Testing builds confidence in correctness, safe failure and evolution; tests also communicate intent. Unit tests target isolated logic, integration tests check component interactions and system tests exercise complete workflows. Testability makes behavior observable, controllable and predictable, with fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q005",
@@ -1013,7 +1899,35 @@
       ],
       "additionalSources": [
         "codex-clipboard-75b47e84-1d52-4243-89b0-0a69070bab91.jpg"
-      ]
+      ],
+      "explanation": "Boundary testing checks limits, extremes, and transitions such as values just below, at, and above a threshold. Comments and UI colors are unrelated to those boundaries.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Boundary testing focuses on edge - case behavior, where systems are most likely to fail: limits, extremes, and transitions.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            24
+          ],
+          "slides": [
+            23
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "A useful test states a clear behavior, supplies controlled data and asserts the expected result. Include boundary values, extremes and transitions where defects often occur. Stable, realistic fixtures make failures repeatable and reduce noise from unrelated state.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            23,
+            24,
+            25
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q006",
@@ -1045,7 +1959,34 @@
       ],
       "additionalSources": [
         "codex-clipboard-19fa2a0a-fbe6-4e2c-9279-677fea5c4247.jpg"
-      ]
+      ],
+      "explanation": "Correctness asks whether behavior matches expectations; safety asks whether failures are predictable and recovery is controlled. Formatting and visual aesthetics are not these core testing dimensions.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Core dimensions of test: Correctness - Does the system behave as intended?",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Testing builds confidence in correctness, safe failure and evolution; tests also communicate intent. Unit tests target isolated logic, integration tests check component interactions and system tests exercise complete workflows. Testability makes behavior observable, controllable and predictable, with fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q007",
@@ -1074,7 +2015,34 @@
       "correctAnswers": [
         "A",
         "C"
-      ]
+      ],
+      "explanation": "Integration tests require coordinated environments and depend on services, networks, or APIs that can introduce nondeterminism. Comment volume and the number of unit tests are not the challenges listed here.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Integration testing exposes the real boundaries of a system, and its challenges stem from the fact that components behave differently when combined than when tested in isolation.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            16
+          ],
+          "slides": [
+            15
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Integration tests check whether components cooperate correctly across their real boundaries. They expose problems that isolated tests miss, including configuration and dependency behavior. Environment setup and nondeterministic external systems can make them slower and harder to stabilize.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            15,
+            16
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q008",
@@ -1100,7 +2068,33 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "End-to-end tests exercise complete user workflows across the system. Isolated functions belong primarily to unit tests; formatting and memory measurement are different concerns.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "End - to - end testing validates complete system behavior from the user’s perspective, ensuring that all components, services, and integrations work together to deliver the expected experience.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            20
+          ],
+          "slides": [
+            19
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "End-to-end tests exercise a complete workflow from the user perspective, including cooperating components and integrations. They provide confidence that a critical journey works as a whole. Their broader scope makes failures more expensive to diagnose than focused unit failures.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            20
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q009",
@@ -1126,7 +2120,34 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "D"
+      "correctAnswer": "D",
+      "explanation": "Unit tests verify small, isolated pieces of logic with fast feedback. Full workflows, network latency, and UI rendering are not their primary scope in this question.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Key testing categories Unit tests - Validate isolated logic; fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Testing builds confidence in correctness, safe failure and evolution; tests also communicate intent. Unit tests target isolated logic, integration tests check component interactions and system tests exercise complete workflows. Testability makes behavior observable, controllable and predictable, with fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4,
+            6
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q010",
@@ -1155,7 +2176,33 @@
       "correctAnswers": [
         "A",
         "C"
-      ]
+      ],
+      "explanation": "Good unit tests run quickly and isolate the behavior being checked. External-system dependencies and uncontrolled randomized behavior make results slower or less predictable.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Isolated - each test targets one unit with no external dependencies.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            11
+          ],
+          "slides": [
+            10
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Good unit tests are fast, isolated and repeatable, with clear intent and meaningful assertions. External dependencies should not determine their outcomes. A focused failure should help identify the behavior that broke.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            11
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q011",
@@ -1184,7 +2231,33 @@
       "correctAnswers": [
         "A",
         "D"
-      ]
+      ],
+      "explanation": "Mocks and stubs are test doubles that stand in for dependencies. Pipelines and containers can support test infrastructure, but they are not test-double types.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Test doubles are behavioral stand - ins that simulate real dependencies so a unit can be tested in isolation, allowing engineers to control interactions, eliminate side effects, and expose hidden coupling.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            12
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Test doubles replace real collaborators so tests can control dependencies. Stubs supply predefined responses, mocks verify expected interactions and calls, and fakes provide lightweight working implementations. Choose the double for the behavior the test needs to observe.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            12
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q009",
@@ -1210,7 +2283,33 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "C"
+      "correctAnswer": "C",
+      "explanation": "OCP favors extending behavior through appropriate abstractions and additional implementations while keeping stable existing code unchanged. It does not require inheritance for every extension.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "In practice, this means you can add new behavior without altering existing, stable code, preserving reliability while enabling growth.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            17
+          ],
+          "slides": [
+            16
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "The Open/Closed Principle supports adding behavior through extension while keeping stable code protected from repeated edits. Abstractions and replaceable implementations provide extension points. The goal is safe evolution, rather than requiring inheritance for every new feature.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            17
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C03-Q010",
@@ -1244,7 +2343,35 @@
         "C",
         "D"
       ],
-      "answerNote": "C and D are the intended answers inferred from the lecture emphasis and screenshot selections, not an official grading key. SRP can also reduce coupling indirectly, so the broad wording leaves A arguable. Quiz provenance is verified; the answer interpretation remains qualified."
+      "answerNote": "C and D are the intended answers inferred from the lecture emphasis and screenshot selections, not an official grading key. SRP can also reduce coupling indirectly, so the broad wording leaves A arguable. Quiz provenance is verified; the answer interpretation remains qualified.",
+      "explanation": "ISP reduces unnecessary interface dependencies and DIP makes dependencies point toward abstractions. These are the intended answers inferred from the slides. SRP can also reduce coupling indirectly, so the wording remains qualified in the original answer note.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Client - specific interfaces — smaller, focused interfaces improve clarity and reduce coupling.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            19
+          ],
+          "slides": [
+            18
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "The Single Responsibility Principle gives a module one cohesive reason to change. It focuses on responsibility and change drivers, rather than requiring exactly one method. Clear ownership of responsibilities limits unrelated changes within the same component.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            15,
+            19,
+            21
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C04-Q012",
@@ -1272,7 +2399,35 @@
           14
         ]
       },
-      "answerVerification": "verified_against_slides"
+      "answerVerification": "verified_against_slides",
+      "explanation": "Integration testing checks that components collaborate correctly across their real boundaries, including contracts, data flow, and configuration. It complements rather than replaces unit testing.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Integration tests - Validate interactions between components.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Testing builds confidence in correctness, safe failure and evolution; tests also communicate intent. Unit tests target isolated logic, integration tests check component interactions and system tests exercise complete workflows. Testability makes behavior observable, controllable and predictable, with fast feedback.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            4,
+            6,
+            15
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q001",
@@ -1306,7 +2461,34 @@
       "correctAnswers": [
         "B",
         "D"
-      ]
+      ],
+      "explanation": "Builder and Factory Method control object construction and are creational patterns. Strategy and Observer organize behavior and collaboration, so they are behavioral patterns.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "In advanced design, creational patterns are key to managing complexity in configuration, lifecycle, and resource usage.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            28
+          ],
+          "slides": [
+            25
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Creational patterns organize object creation. Builder assembles a complex object step by step; Factory Method lets subclasses choose concrete products; Abstract Factory creates related product families. Prototype copies existing objects, while Singleton controls access to one instance.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            28,
+            30
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q002",
@@ -1338,7 +2520,33 @@
       "correctAnswers": [
         "A",
         "D"
-      ]
+      ],
+      "explanation": "Composition and aggregation describe whole-part relationships. Composition expresses strong lifecycle ownership; aggregation allows parts to exist independently. Threading and serialization are not relationship types here.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Aggregation - a whole–part relationship with shared lifecycles; child objects can exist independently of the parent.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            13
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "UML relationships express different kinds of connection. Association connects objects; aggregation models a whole with independently existing parts; composition models stronger lifecycle ownership. Inheritance is an is-a relationship in which a subtype relies on the base contract and behavior, creating strong coupling.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            13
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q003",
@@ -1370,7 +2578,34 @@
       "correctAnswer": "C",
       "additionalSources": [
         "codex-clipboard-e6a2e4b5-76d3-48fc-be65-162e583eed48.png"
-      ]
+      ],
+      "explanation": "Design organizes responsibilities and interactions to reduce complexity and support long-term evolution. It neither guarantees zero bugs nor removes the need for testing.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Reduces complexity - design organizes responsibilities and interactions so the system remains comprehensible even as features expand.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            5
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Software design allocates responsibilities and defines how components collaborate to produce coherent behavior. Clear structure and interactions reduce complexity and support long-term evolution. Good design helps manage change; it does not remove the need for testing or guarantee zero defects.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4,
+            5
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q004",
@@ -1404,7 +2639,34 @@
         "B",
         "D"
       ],
-      "answerNote": "Screenshot selects A and B only. Class 5 PDF page 4 also identifies design as translation; D must be included."
+      "answerNote": "Screenshot selects A and B only. Class 5 PDF page 4 also identifies design as translation; D must be included.",
+      "explanation": "The lecture identifies design as architecture, collaboration, and translation of requirements into implementable abstractions. Randomized code generation is not one of those core aspects.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Design as Collaboration - models how modules communicate, coordinate responsibilities, and manage data flow.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            2
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Software design allocates responsibilities and defines how components collaborate to produce coherent behavior. Clear structure and interactions reduce complexity and support long-term evolution. Good design helps manage change; it does not remove the need for testing or guarantee zero defects.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4,
+            5
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q005",
@@ -1436,7 +2698,35 @@
       "correctAnswer": "D",
       "additionalSources": [
         "codex-clipboard-f4e1ba91-a295-448f-9f9c-d3bed8e0271e.png"
-      ]
+      ],
+      "explanation": "Refactoring improves internal structure while preserving externally observable behavior. Deliberately changing behavior, adding features, or rewriting an entire system is not the defining purpose of refactoring.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Refactoring is the disciplined improvement of a system’s internal structure while preserving its external behavior.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            38
+          ],
+          "slides": [
+            34
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Refactoring improves internal structure while preserving externally observable behavior. Smells such as long methods, duplicate code, feature envy and primitive obsession suggest places to investigate. Techniques such as Extract Method, Move Method and Introduce Parameter Object address particular structural problems.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            38,
+            41,
+            43
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q006",
@@ -1469,7 +2759,35 @@
         "A",
         "B",
         "D"
-      ]
+      ],
+      "explanation": "Class and component diagrams describe structure; sequence diagrams describe interactions over time. Pixel diagrams are not a UML diagram type.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Standardized notation - UML defines a common vocabulary of diagrams that teams can use consistently.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            8
+          ],
+          "slides": [
+            6
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "UML provides complementary views of a system. Structural diagrams show elements and relationships; behavioral diagrams show interactions or change over time. Sequence diagrams emphasize ordered messages, while component diagrams show modules, interfaces and dependencies.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            8,
+            16,
+            18
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q007",
@@ -1502,7 +2820,35 @@
         "B",
         "C",
         "D"
-      ]
+      ],
+      "explanation": "Extract Method breaks down long methods, Move Method places behavior with the relevant responsibility, and Introduce Parameter Object groups related parameters. Adding more inheritance is not a general refactoring fix.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Primitive obsession → Introduce Parameter Object - replace scattered primitives with meaningful domain objects that carry validation and intent.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            43
+          ],
+          "slides": [
+            39
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Refactoring improves internal structure while preserving externally observable behavior. Smells such as long methods, duplicate code, feature envy and primitive obsession suggest places to investigate. Techniques such as Extract Method, Move Method and Introduce Parameter Object address particular structural problems.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            38,
+            41,
+            43
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q008",
@@ -1531,7 +2877,34 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "D"
+      "correctAnswer": "D",
+      "explanation": "Software design describes how components collaborate to produce coherent behavior, translating requirements into a concrete structure and interactions. Formatting, colors, and deployment pipelines alone do not capture that role.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Software design defines how a system’s components collaborate to produce coherent behavior, shaping both structure and interaction.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4
+          ],
+          "slides": [
+            2
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Software design allocates responsibilities and defines how components collaborate to produce coherent behavior. Clear structure and interactions reduce complexity and support long-term evolution. Good design helps manage change; it does not remove the need for testing or guarantee zero defects.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4,
+            5
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q009",
@@ -1557,7 +2930,33 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "A"
+      "correctAnswer": "A",
+      "explanation": "The lecture describes inheritance as the strongest listed dependency because a subclass relies on its parent's structure and behavior. Merely using or referencing another object creates a different, generally less intrusive dependency in this model.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Inheritance - an is - a relationship and the strongest dependency; the subclass fully relies on the parent’s structure and behavior.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            13
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "UML relationships express different kinds of connection. Association connects objects; aggregation models a whole with independently existing parts; composition models stronger lifecycle ownership. Inheritance is an is-a relationship in which a subtype relies on the base contract and behavior, creating strong coupling.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            13
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q010",
@@ -1590,7 +2989,34 @@
       "correctAnswers": [
         "C",
         "D"
-      ]
+      ],
+      "explanation": "Strategy encapsulates interchangeable algorithms and Observer notifies dependent objects about changes. Singleton is creational and Facade is structural.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Strategy - encapsulates algorithms behind interchangeable interfaces, allowing behavior to vary at",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            30
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Behavioral patterns organize responsibilities and communication between objects. Strategy makes algorithms interchangeable behind an interface. Observer notifies interested subscribers when a source changes, allowing one source to coordinate reactions without hard-coding each dependent behavior.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q011",
@@ -1619,7 +3045,35 @@
       "correctAnswers": [
         "A",
         "B"
-      ]
+      ],
+      "explanation": "Long methods and duplicated code are code smells that can indicate refactoring opportunities. Short cohesive classes and clear naming are desirable design qualities.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Long methods - too much responsibility in one place; obscures intent and blocks reuse.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            41
+          ],
+          "slides": [
+            37
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Refactoring improves internal structure while preserving externally observable behavior. Smells such as long methods, duplicate code, feature envy and primitive obsession suggest places to investigate. Techniques such as Extract Method, Move Method and Introduce Parameter Object address particular structural problems.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            38,
+            41,
+            43
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q012",
@@ -1649,7 +3103,35 @@
           37
         ]
       },
-      "answerVerification": "verified_against_slides"
+      "answerVerification": "verified_against_slides",
+      "explanation": "Long methods obscure responsibilities, feature envy puts behavior away from its data, and primitive obsession overuses raw values instead of meaningful concepts. Clear abstractions are not a smell.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Feature envy - methods that rely more on another object’s data than their own, signaling misplaced behavior.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            41
+          ],
+          "slides": [
+            37
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Refactoring improves internal structure while preserving externally observable behavior. Smells such as long methods, duplicate code, feature envy and primitive obsession suggest places to investigate. Techniques such as Extract Method, Move Method and Introduce Parameter Object address particular structural problems.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            38,
+            41,
+            43
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q013",
@@ -1678,7 +3160,35 @@
           6
         ]
       },
-      "answerVerification": "verified_against_slides"
+      "answerVerification": "verified_against_slides",
+      "explanation": "Structural modeling describes static elements and relationships; behavioral modeling describes interactions and change over time. Marketing and financial modeling are not the UML categories in this question.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Structural modeling - class, component, and deployment diagrams capture the static architecture of a system.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            8
+          ],
+          "slides": [
+            6
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "UML provides complementary views of a system. Structural diagrams show elements and relationships; behavioral diagrams show interactions or change over time. Sequence diagrams emphasize ordered messages, while component diagrams show modules, interfaces and dependencies.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            8,
+            16,
+            18
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q014",
@@ -1710,7 +3220,33 @@
       "answerVerification": "verified_against_slides",
       "additionalSources": [
         "codex-clipboard-ac749d6f-726d-427d-b587-ea91f702ffaa.jpg"
-      ]
+      ],
+      "explanation": "Recognizable patterns provide shared vocabulary and predictable structures, helping newcomers understand systems faster. More global state and larger inheritance hierarchies are not automatic benefits.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Predictable architecture - patterns impose consistent structures, making systems easier to navigate and reason about.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            33
+          ],
+          "slides": [
+            30
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Design patterns supply shared names and recognizable structures for recurring problems. They can make a codebase more predictable and help new developers orient themselves. Use a pattern when its intent fits the problem, rather than adding structure only to use a familiar name.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            33
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q015",
@@ -1736,7 +3272,33 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "D"
+      "correctAnswer": "D",
+      "explanation": "Favoring composition builds behavior from replaceable collaborators instead of deeply coupling subclasses to parent implementations. This supports flexibility and looser coupling.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "“Favor composition over inheritance” is one of the most influential design guidelines in modern software engineering, strongly advocated by Joshua Bloch.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            15
+          ],
+          "slides": [
+            13
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Favoring composition means building behavior by collaborating with other objects rather than extending a deep inheritance hierarchy. Delegation and replaceable collaborators can reduce dependence on parent implementation details. This promotes flexibility when responsibilities or implementations change.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            15
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q016",
@@ -1762,7 +3324,33 @@
         ]
       },
       "answerVerification": "verified_against_slides",
-      "correctAnswer": "B"
+      "correctAnswer": "B",
+      "explanation": "Structural patterns organize how classes and objects are combined. Object creation belongs to creational patterns, while algorithm selection is a behavioral concern.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "Structural patterns focus on how classes and objects are composed, shaping the architecture by defining relationships, wrappers, and collaboration structures.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            29
+          ],
+          "slides": [
+            26
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Structural patterns organize how classes and objects fit together. Adapter translates an interface so existing components can cooperate. Facade offers simpler access to a complex subsystem; these patterns concern composition and access rather than creating objects or selecting algorithms.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            29
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     },
     {
       "id": "SWE-C05-Q017",
@@ -1794,7 +3382,40 @@
         "C",
         "D"
       ],
-      "answerNote": "Preventing hallucinations is the lecture wording for the engineering responsibility to mitigate and detect them through review, tests, and constraints; it is not a guarantee that AI cannot hallucinate."
+      "answerNote": "Preventing hallucinations is the lecture wording for the engineering responsibility to mitigate and detect them through review, tests, and constraints; it is not a guarantee that AI cannot hallucinate.",
+      "explanation": "AI-assisted engineering still requires engineers to validate outputs and mitigate hallucinations through review, constraints, and tests. It does not eliminate design principles or documentation. Prevention here is an engineering responsibility, not a guarantee that a model cannot hallucinate.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+      "hint": {
+        "text": "New responsibilities - engineers must validate AI output, prevent hallucinations, enforce security, and maintain architectural integrity.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            46
+          ],
+          "slides": [
+            41
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "AI can accelerate implementation, but generated code still needs engineering validation. Check domain assumptions, edge cases, security, architectural fit and potential provenance issues. Reviews, behavioral tests and static analysis provide complementary evidence; plausible output or successful compilation is insufficient.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            46,
+            54,
+            55,
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        "kind": "lecture_summary"
+      }
     }
   ],
   "questionStatusDefinitions": {
@@ -1802,5 +3423,10 @@
     "autogenerated": "Generated by AI or another automated process for practice; not confirmed to have appeared in an actual or example quiz.",
     "unverified": "Presented as an actual or example quiz question, but that provenance has not yet been confirmed.",
     "unknown": "Origin has not been recorded or cannot be determined."
+  },
+  "studyPriorityDefinitions": {
+    "core": "Foundational concepts to study first. An editorial priority, not a prediction of exam inclusion.",
+    "depth": "Detailed mechanisms, tooling, comparisons, or follow-up concepts for deeper study.",
+    "unassigned": "No editorial study priority supplied; included when all topics are selected."
   }
 }

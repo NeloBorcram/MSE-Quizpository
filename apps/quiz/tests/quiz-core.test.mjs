@@ -23,12 +23,12 @@ test('array options with explicit IDs work', () => {
   assert.equal(isCorrect(q, ['yes']), true);
 });
 test('invalid answer references and duplicate IDs are rejected with useful errors', () => {
-  const invalid = structuredClone(raw); invalid.questions[0].correctAnswers = ['Z']; assert.throws(() => normalizeCatalogue(invalid), /Antwortschlüssel/);
-  const duplicate = structuredClone(raw); duplicate.questions.push(duplicate.questions[0]); assert.throws(() => normalizeCatalogue(duplicate), /doppelte ID/);
+  const invalid = structuredClone(raw); invalid.questions[0].correctAnswers = ['Z']; assert.throws(() => normalizeCatalogue(invalid), /answer key/);
+  const duplicate = structuredClone(raw); duplicate.questions.push(duplicate.questions[0]); assert.throws(() => normalizeCatalogue(duplicate), /duplicate ID/);
 });
 test('conflicting shared IDs cannot silently overwrite answers', () => {
   const first = sample(), second = sample(); second[0].correctAnswers = ['B'];
-  assert.throws(() => mergeCatalogues([first, second]), /Widersprüchliche/);
+  assert.throws(() => mergeCatalogues([first, second]), /Conflicting/);
   assert.equal(mergeCatalogues([first, sample()]).length, 1);
 });
 test('filters combine provenance, class, course and unresolved mistakes', () => {
@@ -58,4 +58,37 @@ test('all shipped catalogues normalize to exactly the comprehensive union', asyn
   assert.equal(union.length, verified.length + generated.length);
   assert.equal(comprehensive.length, union.length);
   assert.equal(mergeCatalogues([union, comprehensive]).length, union.length);
+});
+
+
+test('study focus combines with provenance and legacy questions remain unassigned', () => {
+  const data = structuredClone(raw); data.questions[0].studyPriority = 'depth';
+  const depth = normalizeCatalogue(data)[0], plain = sample()[0];
+  assert.equal(plain.studyPriority, 'unassigned');
+  assert.equal(filterQuestions([depth, plain], { priority: 'depth', statuses: ['verified'] }).length, 1);
+  assert.equal(filterQuestions([depth], { priority: 'core' }).length, 0);
+});
+test('chapter aliases and optional source-backed learning content survive import', () => {
+  const data = structuredClone(raw), row = data.questions[0];
+  row.chapter = 7; row.chapterTitle = 'New subject'; row.hint = { text: 'A hint', source: { file: 'lecture.pdf', pages: [2] } };
+  row.conceptSummary = { text: 'A concept recap', source: { file: 'lecture.pdf', pages: [3] } };
+  const q = normalizeCatalogue(data)[0];
+  assert.equal(q.class, 'Class 7'); assert.equal(q.classTitle, 'New subject');
+  assert.equal(q.hint.source.pages[0], 2); assert.equal(q.conceptSummary.text, 'A concept recap');
+});
+test('every shipped question has explanations, hints, concept recaps and valid references', async () => {
+  const url = new URL('../../../question-banks/advanced-software-engineering/advanced_software_engineering_quiz_bank_comprehensive.json', import.meta.url);
+  const bank = JSON.parse(await readFile(url, 'utf8'));
+  for (const q of bank.questions) {
+    assert.ok(q.explanation?.trim(), q.id);
+    assert.ok(['core', 'depth'].includes(q.studyPriority), q.id);
+    for (const support of [q.hint, q.conceptSummary]) {
+      assert.ok(support?.text?.trim(), q.id); assert.ok(support.source.file, q.id);
+      assert.ok(support.source.pages.every(p => Number.isInteger(p) && p > 0), q.id);
+    }
+  }
+});
+test('downloadable template is a valid independent catalogue with both answer types', async () => {
+  const sample = normalizeCatalogue(JSON.parse(await readFile(new URL('../catalogue-template.json', import.meta.url), 'utf8')));
+  assert.equal(sample.length, 2); assert.deepEqual(new Set(sample.map(q => q.type)), new Set(['single_select', 'multi_select']));
 });

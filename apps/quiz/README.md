@@ -4,16 +4,16 @@ A static, mobile-friendly study app. No framework, backend, npm installation, ac
 
 ## Features
 
-- Light, dark, and neon themes with a browser-local preference.
+- Neon by default; explicit Light, Dark and Neon choices are saved locally. English by default; German is used only after an explicit saved choice.
 - Learning mode: feedback and available explanations after each answer.
 - Exam mode: all answers and results are revealed after submission.
-- Filters by course, class, and question provenance.
+- Filters by course, chapter, question provenance and editorial study focus (All topics / Core concepts / In-depth).
 - 10, 20, 30, or all matching questions per round.
 - Random question order and randomized option order; scoring uses original stable IDs.
 - One point for an exactly correct answer set, no partial credit.
 - Retry incorrect questions and filter for unresolved mistakes.
 - Browser-local progress. No cross-device synchronization; clearing browser storage removes it.
-- JSON import through **Eigenen Katalog laden**. Files remain in the browser and replace the current selection; they are not uploaded to a server.
+- JSON import through **Load your own catalogue**. Files remain in the browser and replace the current selection; they are not uploaded to a server.
 - Import multiple source banks, or one comprehensive bank. Identical IDs are deduplicated, conflicting shared IDs are rejected.
 
 ## Run locally
@@ -40,7 +40,7 @@ Alternatively, import any compatible JSON file in the browser. This does not req
 {
   "title": "My course",
   "course": "My course",
-  "schemaVersion": "1.2",
+  "schemaVersion": "1.3",
   "questions": [
     {
       "id": "course-001",
@@ -73,3 +73,11 @@ The website exposes its bundled practice questions and answer keys to visitors, 
 ## Future collaboration
 
 Additional classes are discovered from catalogue data automatically. Student question submissions and a shared approval process are outside this MVP. They can later use reviewed GitHub pull requests while the website stays on GitHub Pages; an in-app shared submission form would need an API or external service.
+
+## Learning support and reusable authoring
+
+All shipped questions include a concise explanation, a source-backed practice hint and an optional collapsed Learn the concept recap after checking. Exam mode withholds these until appropriate: hints remain hidden throughout the exam, recaps appear in submitted review. These fields are precomputed from lecture sources; the app does not query an AI service or fetch PDFs.
+
+Download template beside the import action downloads two compatible examples. Replace their sample content and placeholder references. Third-party questions without learning metadata still import, but the app cannot invent missing explanations or source content.
+
+See the repository's AGENTS.md, docs/catalogue-authoring.md and docs/adr/0001-static-study-support.md to create a complete catalogue for another subject. The stored class field remains compatible while the interface labels subdivisions Chapter/Kapitel.
