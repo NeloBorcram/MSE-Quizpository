@@ -8,3 +8,6 @@ html,body{background:var(--page);color:var(--text)}body{transition:background-co
 @media(max-width:380px){.theme-picker{margin-left:auto}.theme-picker button{min-height:36px;padding:6px 8px}.brand small{display:none}.intro h1{font-size:2rem}.setup-card{padding:18px}.theme-picker{padding:3px}}
 @media(max-width:760px){.brand small{display:none}}
 .footer-identity{display:flex;flex-direction:column;gap:5px;max-width:38rem}.footer-identity strong{color:var(--ink);font-size:.875rem;letter-spacing:.08em}.footer-motto{color:var(--muted)}
+
+.intro>.eyebrow{display:inline-block}.intro .expanded-title{font-size:clamp(1.85rem,3.3vw,2.9rem);line-height:1.22;max-width:520px;overflow-wrap:normal}
+@media(max-width:760px){.intro .expanded-title{font-size:clamp(1.7rem,6.8vw,2.1rem);margin:12px 0}.intro>.eyebrow{font-size:.75rem}}
