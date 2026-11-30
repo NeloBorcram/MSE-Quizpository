@@ -15,9 +15,11 @@
       "Class 4 - Testability of Software Systems.pdf",
       "SWE_Quiz4.pdf",
       "SWE_Quiz5.pdf",
-      "Class 5 - Software Design Modeling.pdf"
+      "Class 5 - Software Design Modeling.pdf",
+      "SWE-Exam_theory.pdf",
+      "Class 6 - Professional Development Pracitces.pdf"
     ],
-    "answerBasis": "Answer keys checked against the supplied Class 1 through Class 5 lecture PDFs. These are slide-based answers, not official quiz grading keys. pages denotes one-based PDF page numbers; slides denotes printed slide numbers where provided. Quiz screenshot selections are not authoritative grading keys. Qualified interpretations are recorded in individual answer notes.",
+    "answerBasis": "Original entries retain their answer keys and notes. Added exam questions were reviewed against lecture PDFs and, where recorded, supplementary technical sources. Verified means observed provenance, not an official answer key. Git rebasing remains qualified; see its answerNote.",
     "scope": "Question bank supporting confirmed quiz questions and additional practice questions. Use questionStatus to filter by provenance. Repeated shuffled copies are excluded; distinct actual variants are retained.",
     "studySupport": {
       "reviewedOn": "2026-11-30",
@@ -25,6 +27,17 @@
       "hintBasis": "Short original excerpts extracted from the referenced lecture PDF pages, with whitespace normalized. A hint may reveal part of the answer.",
       "language": "Question text, explanations, and lecture excerpts are in their source language (English). UI language is independent.",
       "summaryBasis": "Short editorial paraphrases of the referenced lecture concepts, shown only after checking or submitting answers. Not quotations or newly verified exam questions."
+    },
+    "examUpdate": {
+      "date": "2026-11-30",
+      "examOccurrences": 20,
+      "uniqueQuestionsAdded": 19,
+      "retiredGeneratedQuestions": 11,
+      "sourceEvidence": "Set A: user-attested complete transcription; Set B: two-page original PDF visually checked. No official keys supplied.",
+      "qualifiedQuestionIds": [
+        "SWE-EXAM-20261130-B03"
+      ],
+      "reviewDocument": "docs/exam-update-2026-11-30.md"
     }
   },
   "questions": [
@@ -3415,6 +3428,1998 @@
           ]
         },
         "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A01",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "topic": "Saga Pattern",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A distributed workflow fails halfway. Which Saga mechanism restores consistency?",
+      "options": {
+        "A": "Compensating actions",
+        "B": "Global ACID rollback",
+        "C": "Cache invalidation",
+        "D": "UI refresh"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 1,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          29
+        ],
+        "slides": [
+          27
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Compensating actions address completed local transactions after a later Saga step fails. A Saga does not rely on one global ACID rollback; cache invalidation and UI refresh do not compensate business operations.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Instead of locking resources across services, a saga breaks the workflow into a sequence of local transactions, each followed by a compensating action if something goes wrong.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            29
+          ],
+          "slides": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "A Saga divides a distributed workflow into local transactions. If a later step fails, compensating actions address earlier completed steps to restore business consistency. This is business-level recovery rather than one atomic rollback across every service. Orchestration and choreography describe how the steps are coordinated.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            29
+          ],
+          "slides": [
+            27
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Compensating actions semantically undo previously completed local transactions to restore business consistency."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Sagas avoid relying on a global ACID transaction spanning all participating services."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Cache invalidation addresses stale cached information, not distributed transaction compensation."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Refreshing the user interface does not restore distributed business consistency."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A02",
+      "class": "Class 3",
+      "classTitle": "Clean Code & Code Quality",
+      "topic": "Distributed Observability",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "A distributed microservice system shows intermittent slowdowns after deployment. Which observability techniques help pinpoint subtle cross-service regressions?",
+      "options": {
+        "A": "Distributed tracing",
+        "B": "Correlated log streams",
+        "C": "Hidden alerts",
+        "D": "Single-metric dashboards"
+      },
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 2,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          53,
+          56
+        ],
+        "slides": [
+          52,
+          55
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Distributed tracing follows requests across services; correlated logs connect events belonging to the same execution. Hidden alerts reduce visibility. A single metric can signal a problem, but does not by itself reconstruct a subtle cross-service regression.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Distributed tracing reveals how a single request moves through multiple services, making complex systems easier to understand and debug.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            56
+          ],
+          "slides": [
+            55
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Logs, metrics and traces provide complementary views of a system. Distributed tracing connects spans along a request path and exposes latency hotspots. Structured logs with propagated correlation identifiers let engineers relate events across services. Diagnose regressions by combining that context instead of relying on one isolated measurement.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            53,
+            56
+          ],
+          "slides": [
+            52,
+            55
+          ]
+        },
+        "kind": "lecture_summary",
+        "additionalSources": [
+          {
+            "file": "Class 6 - Professional Development Pracitces.pdf",
+            "pages": [
+              73
+            ],
+            "slides": [
+              67
+            ]
+          }
+        ]
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Distributed tracing follows requests across service boundaries and identifies latency bottlenecks."
+        },
+        "B": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Correlated log streams associate events across services and help reconstruct distributed execution flows."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Hidden alerts reduce operational visibility."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect as the intended answer. Single-metric dashboards lack the broader context needed to reliably diagnose subtle cross-service regressions."
+        }
+      },
+      "answerNote": "Single-metric dashboards can help detect a symptom; A/B are the intended answers for pinpointing cross-service behavior, not a claim that metrics have no value.",
+      "additionalSources": [
+        {
+          "file": "Class 6 - Professional Development Pracitces.pdf",
+          "pages": [
+            73
+          ],
+          "slides": [
+            67
+          ]
+        }
+      ],
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A03",
+      "class": "Class 3",
+      "classTitle": "Clean Code & Code Quality",
+      "topic": "Purity and Single Responsibility",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "A function has hidden side effects and mixes multiple responsibilities. Which principles are violated?",
+      "options": {
+        "A": "DRY",
+        "B": "OCP",
+        "C": "Purity",
+        "D": "Single responsibility"
+      },
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 3,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          30
+        ],
+        "slides": [
+          29
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Hidden side effects violate purity, and mixing unrelated responsibilities violates single responsibility. The scenario establishes neither duplicated knowledge (DRY) nor a problem with extension versus modification (OCP).",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Purity — pure functions avoid side effects and depend only on their inputs, making behavior predictable and simplifying debugging.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            29
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "A pure function depends on its inputs and avoids side effects, making its result easier to reason about and test. A focused function also has one coherent responsibility. These are separate properties: a function can have one responsibility while causing effects, or avoid effects while mixing unrelated calculations. Clear intent and narrow scope make change safer.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            29
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. DRY (Don't Repeat Yourself) concerns duplicated knowledge or logic. No duplication is described."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. OCP (Open/Closed Principle) concerns extension without modification. The scenario does not establish an OCP violation."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Hidden side effects violate function purity."
+        },
+        "D": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Mixing multiple responsibilities violates the Single Responsibility Principle."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A04",
+      "class": "Class 3",
+      "classTitle": "Clean Code & Code Quality",
+      "topic": "Static Security Analysis",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A static analyzer flags unsafe deserialization and weak cryptography. What type of analysis is this?",
+      "options": {
+        "A": "Data-flow",
+        "B": "Syntax",
+        "C": "Semantic",
+        "D": "Security analysis"
+      },
+      "correctAnswer": "D",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 4,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        },
+        {
+          "set": "B",
+          "question": 4,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot",
+          "options": {
+            "A": "Semantic",
+            "B": "Security analysis",
+            "C": "Data-flow",
+            "D": "Syntax"
+          },
+          "recommendedCorrectAnswers": [
+            "B"
+          ],
+          "canonicalCorrectAnswers": [
+            "D"
+          ],
+          "answerMappingBasis": "Security analysis is B in this occurrence, D in the canonical A04 options."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          40,
+          42
+        ],
+        "slides": [
+          39,
+          41
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Unsafe deserialization and weak cryptography are security findings, so Security analysis is the most specific intended category. Data-flow or semantic analysis may be techniques used by a security analyzer; the scenario does not identify either technique specifically.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Security - focused static analysis strengthens a system’s defensive posture by scanning code for patterns that commonly lead to vulnerabilities — all without executing the program.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            42
+          ],
+          "slides": [
+            41
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Static analysis inspects code without executing it. Syntax checks grammar, semantic analysis examines meaning and types, and data-flow analysis follows how values move through code. Security-focused analysis looks for vulnerabilities such as unsafe deserialization or weak cryptography, sometimes using those other techniques internally. Distinguish the security objective from an underlying analysis method.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            40,
+            42
+          ],
+          "slides": [
+            39,
+            41
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Not the intended answer. Data-flow analysis can support vulnerability detection but describes an underlying technique rather than the security objective."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Syntactically valid code may still contain security vulnerabilities."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Not the intended answer. Semantic analysis examines program meaning and may contribute to security analysis but is not the most specific classification."
+        },
+        "D": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Unsafe deserialization and weak cryptography are security vulnerabilities identified by security analysis."
+        }
+      },
+      "answerNote": "Security, semantic and data-flow analysis are not mutually exclusive. Security analysis is the most specific recommended classification here; no official grading key is available.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A05",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "topic": "Consumer-Driven Contracts",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A distributed system evolves independently across teams. Which testing strategy ensures safe evolution?",
+      "options": {
+        "A": "Randomized test data",
+        "B": "More end-to-end tests",
+        "C": "Consumer-driven contracts",
+        "D": "Manual regression testing"
+      },
+      "correctAnswer": "C",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 5,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          57,
+          76,
+          77
+        ],
+        "slides": [
+          56,
+          75,
+          76
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Consumer-driven contracts make consumer expectations executable and verify providers against them. They directly support compatibility when teams release independently. Random data, manual regression work and simply adding end-to-end tests do not provide that specific agreement.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "CDC shines in environments where services evolve independently and interactions must remain predictable despite rapid change.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            76
+          ],
+          "slides": [
+            75
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "In consumer-driven contract testing, consumers describe the interactions they depend on and providers verify that they still satisfy them. Versioned contracts support independent releases and compatibility checks. CDC is particularly useful with multiple consumers and frequently changing APIs. It complements other tests rather than guaranteeing every distributed behavior.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            57,
+            76,
+            77
+          ],
+          "slides": [
+            56,
+            75,
+            76
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Randomized test data does not establish compatibility between independently evolving services."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Not the intended answer. End-to-end tests can detect integration regressions but do not specifically establish consumer-provider contract compatibility."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Consumer-driven contracts capture consumer expectations and verify provider compatibility, supporting independent service evolution."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Manual regression testing does not provide scalable automated contract verification."
+        }
+      },
+      "answerNote": "The stem says “ensures”; contract tests support compatibility but do not guarantee all system correctness or replace every end-to-end test.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A06",
+      "class": "Class 1",
+      "classTitle": "Software Engineering Principles",
+      "topic": "Low Coupling and High Cohesion",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which benefits arise from low coupling and high cohesion?",
+      "options": {
+        "A": "Clear, predictable module behavior",
+        "B": "Easier testing and refactoring",
+        "C": "Increased cross-module dependencies",
+        "D": "More complex interfaces"
+      },
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 6,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          11
+        ],
+        "slides": [
+          9
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Focused responsibilities make module behavior clear, while fewer external dependencies simplify testing and refactoring. Increasing cross-module dependencies or interface complexity works against these benefits.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "High cohesion and low coupling create systems where each module is focused, independent, and easy to evolve.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            11
+          ],
+          "slides": [
+            9
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Cohesion describes how closely the responsibilities inside a module belong together. Coupling describes how much modules depend on one another. Focused modules with minimal, stable dependencies are easier to understand, test and refactor because changes are less likely to ripple across unrelated parts of the system.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            11
+          ],
+          "slides": [
+            9
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. High cohesion gives modules focused responsibilities, while low coupling reduces interference from external modules."
+        },
+        "B": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Reduced dependencies and focused responsibilities facilitate isolated testing and localized refactoring."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Low coupling reduces rather than increases cross-module dependencies."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. More complex interfaces are not an inherent benefit of low coupling or high cohesion."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A07",
+      "class": "Class 5",
+      "classTitle": "Software Design Modeling",
+      "topic": "UML Component Diagram",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A team wants to model high-level building blocks and their dependencies. Which UML diagram applies?",
+      "options": {
+        "A": "Component diagram",
+        "B": "Sequence diagram",
+        "C": "State diagram",
+        "D": "Activity diagram"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 7,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          8,
+          16,
+          18
+        ],
+        "slides": [
+          6,
+          14,
+          16
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Component diagrams show high-level structural units, interfaces and dependencies. Sequence diagrams show messages over time, state diagrams show states and transitions, and activity diagrams show workflows.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "UML component diagrams represent the high - level building blocks of a system and the dependencies that connect them.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            18
+          ],
+          "slides": [
+            16
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Choose a UML diagram for the view you need. Component diagrams describe modules, services, exposed interfaces and dependencies. Sequence diagrams show ordered interactions, state diagrams describe state changes, and activity diagrams describe workflows. A component diagram answers how architectural building blocks are connected rather than when individual messages occur.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            8,
+            16,
+            18
+          ],
+          "slides": [
+            6,
+            14,
+            16
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Component diagrams model structural software components, interfaces and dependencies."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Sequence diagrams model interactions between participants over time."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. State diagrams model states and transitions."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Activity diagrams model workflows and control flow."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A08",
+      "class": "Class 5",
+      "classTitle": "Software Design Modeling",
+      "topic": "Long-Term Software Evolution",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which aspects of software design help systems evolve safely over long lifecycles?",
+      "options": {
+        "A": "Deep inheritance chains",
+        "B": "Predictable interaction patterns",
+        "C": "Global mutable state",
+        "D": "Clear component boundaries"
+      },
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 8,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          4,
+          5,
+          15
+        ],
+        "slides": [
+          2,
+          3,
+          13
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Predictable interactions and clear component boundaries support safe change. Deep inheritance chains and global mutable state tend to create stronger or hidden dependencies, making the effects of change harder to control.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Improves maintainability - clear boundaries and predictable behavior make change safer and cheaper.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            5
+          ],
+          "slides": [
+            3
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Long-lived software benefits from boundaries that isolate responsibilities and interactions that developers can understand. That structure keeps changes local and makes their effects more predictable. Composition can provide replaceable collaborators, whereas deep inheritance and global mutable state can spread coupling. Design supports evolution by making change easier to reason about.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            4,
+            5,
+            15
+          ],
+          "slides": [
+            2,
+            3,
+            13
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Deep inheritance chains often introduce tight coupling and make behavioral changes harder to predict."
+        },
+        "B": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Predictable interactions improve understandability and support controlled changes."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Global mutable state introduces hidden dependencies and unpredictable interactions."
+        },
+        "D": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Clear component boundaries isolate responsibilities and reduce the propagation of changes."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A09",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "topic": "Constructor Injection",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A team wants to swap Stripe → PayPal without touching business logic. Which DI type ensures required, immutable dependencies?",
+      "options": {
+        "A": "Reflection injection",
+        "B": "Setter injection",
+        "C": "Field injection",
+        "D": "Constructor injection"
+      },
+      "correctAnswer": "D",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 9,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          47,
+          48,
+          49
+        ],
+        "slides": [
+          44,
+          45,
+          46
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Constructor injection makes required dependencies explicit when an object is created and supports storing them in final or readonly fields. Setter injection allows later reconfiguration; field injection hides dependencies. Immutability still depends on how the receiving fields are implemented.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Constructor Injection - the safest and most explicit form of DI; dependencies are required, immutable, and guaranteed to exist, making object graphs stable and predictable.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            48
+          ],
+          "slides": [
+            45
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Dependency Injection supplies collaborators from outside the consuming object, allowing a payment provider to be replaced behind an abstraction. Constructor injection makes required collaborators visible at creation time. Store their references in final or readonly fields when reassignment must be prevented. Constructor injection alone does not make the collaborator object itself immutable.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            47,
+            48,
+            49
+          ],
+          "slides": [
+            44,
+            45,
+            46
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Reflection injection is not the dependency injection type identified in the lecture for required, immutable dependencies."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Setter injection supports optional or reconfigurable dependencies and can permit partially initialized objects."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Field injection hides dependencies and does not inherently guarantee constructor-time initialization."
+        },
+        "D": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Constructor injection makes required dependencies explicit and allows them to be stored in immutable or readonly fields."
+        }
+      },
+      "answerNote": "Constructor injection supports required dependencies and immutable references when fields are final/readonly; it does not automatically make every object immutable.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-A10",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "topic": "Dependency Injection and Test Doubles",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A test suite is slow and brittle because tests depend on real databases. Which practice improves testability?",
+      "options": {
+        "A": "Dependency injection with test doubles",
+        "B": "More global state",
+        "C": "Larger integration tests",
+        "D": "More comments"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: user-attested Set A transcription. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "A",
+          "question": 10,
+          "evidence": "user_supplied_exam_transcription",
+          "source": "Anonymous exam Set A; user-supplied transcription. Original screenshots were not supplied in this update."
+        }
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          12,
+          14
+        ],
+        "slides": [
+          11,
+          13
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Dependency injection lets the test replace a real database collaborator with a suitable test double. That removes infrastructure from the unit test and enables faster, repeatable checks. More global state, larger integration tests or comments do not achieve that isolation.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Dependency Injection enhances testability by decoupling construction from behavior, allowing engineers to substitute real dependencies with controlled test doubles that expose system seams.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            14
+          ],
+          "slides": [
+            13
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Separate constructing a dependency from using its behavior. Tests can then supply a controlled double rather than access a real database. Stubs return prepared responses, mocks verify interactions and fakes provide lightweight implementations. Isolated unit tests need not replace integration tests, which still check the real infrastructure boundary.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            12,
+            14
+          ],
+          "slides": [
+            11,
+            13
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Dependency injection allows real database dependencies to be replaced with suitable test doubles, enabling fast, isolated and deterministic tests."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Global state reduces test isolation."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect as a solution to the described problem. Larger integration tests do not remove the slow infrastructure dependency."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Comments do not remove infrastructure dependencies or improve test isolation."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B01",
+      "class": "Class 3",
+      "classTitle": "Clean Code & Code Quality",
+      "topic": "DRY versus Coupling",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A team centralizes shared logic into a “common” module to satisfy DRY, but coupling increases. What trade-off is this?",
+      "options": {
+        "A": "Duplication vs coupling tension",
+        "B": "More testability",
+        "C": "Guaranteed maintainability",
+        "D": "Better readability"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 1,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 3 - Clean Code Code Quality.pdf",
+        "pages": [
+          9
+        ],
+        "slides": [
+          8
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Centralizing logic removes duplication but can couple otherwise independent modules to a shared abstraction. This is the duplication-versus-coupling trade-off; improved readability, testability and maintainability are not automatic consequences.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "But DRY has tradeoffs — eliminating duplication by centralizing logic can introduce coupling, especially when shared libraries (e.g., common.dll) become dumping grounds for unrelated abstractions.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            9
+          ],
+          "slides": [
+            8
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "DRY seeks one authoritative representation of knowledge rather than eliminating every repeated line at any cost. A shared module can reduce duplicate logic while introducing dependencies between its consumers. Choose the abstraction deliberately: a little intentional duplication can be preferable to centralizing unrelated concepts into one tightly coupled common module.",
+        "source": {
+          "file": "Class 3 - Clean Code Code Quality.pdf",
+          "pages": [
+            9
+          ],
+          "slides": [
+            8
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Removing duplication through shared abstractions can introduce dependencies between otherwise independent modules. This creates a trade-off between duplication and coupling."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Increased coupling can make isolated testing more difficult."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Centralizing shared logic does not guarantee maintainability."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Improved readability is not guaranteed and does not describe the stated trade-off."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B02",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "topic": "Aggregate Root",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A domain operation must enforce invariants across multiple entities. What should encapsulate them?",
+      "options": {
+        "A": "Aggregate root",
+        "B": "Repository",
+        "C": "Adapter",
+        "D": "Value objects"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 2,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          36
+        ],
+        "slides": [
+          34
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "An aggregate root controls modifications and enforces invariants within its aggregate. A repository provides persistence access, an adapter connects interfaces or infrastructure, and a value object does not coordinate invariants across several entities.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Aggregates define the consistency boundaries inside a domain model - the smallest unit within which all business rules must remain consistent.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            36
+          ],
+          "slides": [
+            34
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "A DDD aggregate groups related entities within one consistency boundary. Its root is the controlled entry point for changes and protects rules that must hold across those members. This does not mean one root governs every entity in the system: invariants spanning separate aggregates may need a different coordination design.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            36
+          ],
+          "slides": [
+            34
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. In Domain-Driven Design, an aggregate defines a consistency boundary, and its aggregate root controls access and enforces invariants across the entities within that aggregate."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. A repository provides access to persisted domain objects or aggregates. It is not the primary owner of domain invariants."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. An adapter translates between interfaces or connects the application to external infrastructure. It should not own core domain invariants."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Value objects represent domain values and may enforce their own invariants, but they are not responsible for coordinating invariants across multiple entities."
+        }
+      },
+      "answerNote": "The aggregate-root answer assumes the entities share an aggregate boundary. Invariants across independent aggregates can require separate coordination.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B03",
+      "class": "Class 6",
+      "classTitle": "Professional Development Practices",
+      "topic": "Git Practices and Integration Friction",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Multiple teams contribute to the same service. Merge conflicts and integration failures are increasing. Which Git practices reduce friction?",
+      "options": {
+        "A": "Frequent rebasing",
+        "B": "Trunk-based development",
+        "C": "Small, intention-revealing commits",
+        "D": "Long-lived feature branches"
+      },
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 3,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 6 - Professional Development Pracitces.pdf",
+        "pages": [
+          14,
+          16,
+          17
+        ],
+        "slides": [
+          11,
+          13,
+          14
+        ]
+      },
+      "answerVerification": "qualified_lecture_and_technical_review",
+      "explanation": "Trunk-based development and small, intention-revealing commits reduce accumulated integration work. Frequent rebasing can also keep a short-lived, privately owned branch current. The A/B/C key is a conditional recommendation: rewriting shared history can instead create friction, and the lecture PDFs do not explicitly confirm option A.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Trunk - Based Development (TBD) is a high - velocity branching discipline where engineers commit small, frequent, production - ready changes directly to main , minimizing integration friction and maximizing architectural flow.",
+        "source": {
+          "file": "Class 6 - Professional Development Pracitces.pdf",
+          "pages": [
+            14
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Frequent integration and small, coherent commits limit branch divergence and make conflicts easier to understand. Trunk-based development uses a mainline and short-lived work; feature flags can keep incomplete behavior hidden. Rebasing replays commits on a newer base and can help on a private branch, but rewriting history that collaborators depend on causes coordination problems. Agree on a team policy rather than treating rebasing as universally beneficial.",
+        "source": {
+          "file": "Class 6 - Professional Development Pracitces.pdf",
+          "pages": [
+            14,
+            16,
+            17
+          ],
+          "slides": [
+            11,
+            13,
+            14
+          ]
+        },
+        "kind": "lecture_summary",
+        "additionalSources": [
+          {
+            "title": "Pro Git: Rebasing",
+            "url": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+            "scope": "Supplementary technical context only. Not a lecture citation or official grading key."
+          }
+        ]
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Conditionally recommended: rebasing a private branch can bring it up to date; rebasing commits others depend on rewrites shared history. No explicit lecture confirmation of this option was found."
+        },
+        "B": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Trunk-based development promotes frequent integration and minimizes long-lived branch divergence."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Small, intention-revealing commits simplify review, conflict resolution, troubleshooting and integration."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Long-lived feature branches accumulate divergence and increase integration risk."
+        }
+      },
+      "answerNote": "Qualified key: A/B/C is recommended only when frequent rebasing means updating short-lived, privately owned branches. B and C are supported by the lecture; A is not explicitly found in any supplied lecture PDF and is not officially confirmed. Do not rewrite shared history merely to follow this answer. The reported exam score does not establish its grading key.",
+      "additionalSources": [
+        {
+          "title": "Pro Git: Rebasing",
+          "url": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing",
+          "scope": "Supplementary technical context only. Not a lecture citation or official grading key."
+        }
+      ],
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "A is conditional and supported only by supplementary Git documentation."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B05",
+      "class": "Class 1",
+      "classTitle": "Software Engineering Principles",
+      "topic": "Software Craftsmanship",
+      "questionStatus": "verified",
+      "type": "multi_select",
+      "question": "Which craftsmanship practices reinforce long-term software quality?",
+      "options": {
+        "A": "Prioritizing speed over clarity",
+        "B": "Avoiding code reviews",
+        "C": "Test-Driven Development (TDD)",
+        "D": "Continuous integration with automated checks"
+      },
+      "correctAnswers": [
+        "C",
+        "D"
+      ],
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 5,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 1 - SE Principles.pdf",
+        "pages": [
+          47
+        ],
+        "slides": [
+          44
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "TDD and continuous integration with automated checks provide regular quality feedback. Avoiding review and consistently favoring speed over clarity undermine sustainable quality rather than reinforce it.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "The practices of Software Craftsmen are the day - to - day disciplines that turn craftsmanship values into concrete engineering behavior.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            47
+          ],
+          "slides": [
+            44
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Software Craftsmanship turns quality values into everyday practice. TDD clarifies behavior and protects it with tests; continuous integration checks changes frequently. Pair programming, code review and continuous refactoring also support shared understanding and maintainability. These practices sustain useful delivery rather than treating clarity and testing as expendable overhead.",
+        "source": {
+          "file": "Class 1 - SE Principles.pdf",
+          "pages": [
+            47
+          ],
+          "slides": [
+            44
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Consistently prioritizing speed over clarity can accumulate technical debt and reduce maintainability."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Code reviews help detect defects, share knowledge and improve code quality."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Test-Driven Development encourages incremental development, regression protection and testable design."
+        },
+        "D": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Continuous integration with automated checks provides rapid feedback and helps prevent integration regressions."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B06",
+      "class": "Class 2",
+      "classTitle": "Software Architecture Foundation",
+      "topic": "Hexagonal Architecture",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "You must replace a legacy SOAP service without touching core business logic. Which architecture supports this best?",
+      "options": {
+        "A": "Hexagonal Architecture",
+        "B": "Layered Architecture",
+        "C": "CQRS",
+        "D": "Monolithic Architecture"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 6,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            1
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 2 - SA Foundation.pdf",
+        "pages": [
+          11,
+          13
+        ],
+        "slides": [
+          9,
+          11
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Hexagonal Architecture isolates the domain behind ports and connects SOAP or other infrastructure through adapters. Replacing the integration can therefore be localized. CQRS separates reads and writes; being layered or monolithic alone does not establish this boundary.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Easy replacement of external systems - adapters allow you to swap databases, UIs, or integrations without touching core logic.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            13
+          ],
+          "slides": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Hexagonal Architecture keeps business behavior independent of external technologies. Ports express the interactions the domain needs, and adapters implement connections to infrastructure or external services. A SOAP adapter can be replaced while its port contract remains stable. Layered and monolithic applications can also apply good boundaries, but ports and adapters make this intent explicit.",
+        "source": {
+          "file": "Class 2 - SA Foundation.pdf",
+          "pages": [
+            11,
+            13
+          ],
+          "slides": [
+            9,
+            11
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Hexagonal Architecture isolates core business logic from external systems through ports and adapters. Replacing a SOAP integration can be localized to an adapter."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Not the best answer. Layered Architecture can separate concerns, but it does not inherently provide the same explicit ports-and-adapters boundary."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. CQRS (Command Query Responsibility Segregation) separates read and write responsibilities. It does not directly address replacement of external service integrations."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Monolithic Architecture describes a deployment or application structure and does not inherently isolate external service dependencies."
+        }
+      },
+      "answerNote": "A well-designed layered or monolithic application can also isolate infrastructure. Hexagonal Architecture is the most directly applicable named pattern in these options.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B07",
+      "class": "Class 5",
+      "classTitle": "Software Design Modeling",
+      "topic": "Strategy Pattern",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A system needs interchangeable algorithms that vary at runtime. Which pattern applies?",
+      "options": {
+        "A": "Proxy",
+        "B": "Composite",
+        "C": "Strategy",
+        "D": "Singleton"
+      },
+      "correctAnswer": "C",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 7,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            2
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          28,
+          29,
+          30,
+          31
+        ],
+        "slides": [
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Strategy encapsulates interchangeable algorithms behind an interface so behavior can vary at runtime. Proxy controls access, Composite organizes part-whole structures, and Singleton controls instantiation.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Strategy - encapsulates algorithms behind interchangeable interfaces, allowing behavior to vary at runtime.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            27
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Strategy separates a behavior from the object that chooses or uses it. Different algorithms implement a common interface, allowing the client to select or replace the behavior without encoding every variation in one conditional block. It is a behavioral pattern, unlike structural patterns that organize object relationships or creational patterns that manage instantiation.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "slides": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Proxy controls or mediates access to another object."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Composite represents hierarchical part-whole structures and enables uniform treatment of individual objects and compositions."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Strategy encapsulates interchangeable algorithms behind a common abstraction and enables selection or replacement at runtime."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Singleton restricts a class to a single instance and provides an access mechanism."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B08",
+      "class": "Class 5",
+      "classTitle": "Software Design Modeling",
+      "topic": "AI-Assisted Software Design",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "AI proposes a design that looks plausible but may hide incorrect assumptions. What must engineers do?",
+      "options": {
+        "A": "Accept AI output automatically",
+        "B": "Remove all human oversight",
+        "C": "Validate assumptions and maintain architectural judgment",
+        "D": "Replace UML with AI-generated diagrams only"
+      },
+      "correctAnswer": "C",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 8,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            2
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 5 - Software Design Modeling.pdf",
+        "pages": [
+          54,
+          59,
+          61,
+          81
+        ],
+        "slides": [
+          49,
+          54,
+          56,
+          76
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Engineers must check AI assumptions against the domain and retain architectural judgment. Plausible output and generated diagrams do not remove the need for review, testing or human responsibility.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Human oversight - engineers validate AI output, confirm correctness, and ensure alignment with system constraints and organizational goals.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            81
+          ],
+          "slides": [
+            76
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "AI-generated designs may look convincing while relying on incorrect domain assumptions or unsuitable boundaries. Engineers need to compare a proposal with real requirements, constraints and architectural goals. Reviews, behavioral tests and structural assessment provide complementary evidence. Human oversight remains responsible for the decision and its consequences.",
+        "source": {
+          "file": "Class 5 - Software Design Modeling.pdf",
+          "pages": [
+            54,
+            59,
+            61,
+            81
+          ],
+          "slides": [
+            49,
+            54,
+            56,
+            76
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Plausible AI-generated output may contain incorrect assumptions or unsuitable design decisions."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Human oversight remains necessary to evaluate requirements, constraints and architectural trade-offs."
+        },
+        "C": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Engineers must validate assumptions and retain responsibility for architectural judgment."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. AI-generated diagrams do not eliminate the need for appropriate modelling techniques or architectural reasoning."
+        }
+      },
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      }
+    },
+    {
+      "id": "SWE-EXAM-20261130-B09",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "topic": "Mutation Testing",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A test suite passes but fails to catch subtle behavioral changes. What does mutation testing reveal?",
+      "options": {
+        "A": "Weak behavioral guarantees",
+        "B": "UI defects",
+        "C": "Perfect coverage",
+        "D": "Strong assertions"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 9,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            2
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          22
+        ],
+        "slides": [
+          21
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Tests that miss behavior-changing mutations provide weak behavioral guarantees, often because assertions or cases are missing. Mutation testing does not prove perfect coverage. Equivalent mutants need separate interpretation because they do not change observable behavior.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Mutation testing evaluates the strength and precision of a test suite by introducing small, intentional changes-mutations-into the code and checking whether the tests detect them.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            22
+          ],
+          "slides": [
+            21
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Mutation testing introduces small code changes and checks whether tests notice changed behavior. Tests that only execute code may pass despite a regression, so mutation results can reveal gaps that line coverage misses. Investigate surviving mutants for missing cases or weak assertions. A surviving mutant is not automatically a test defect if it is behaviorally equivalent.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            22
+          ],
+          "slides": [
+            21
+          ]
+        },
+        "kind": "lecture_summary",
+        "additionalSources": [
+          {
+            "title": "Stryker: Equivalent mutants",
+            "url": "https://stryker-mutator.io/docs/mutation-testing-elements/equivalent-mutants/",
+            "scope": "Supplementary technical nuance about equivalent mutants, beyond the lecture explanation."
+          }
+        ]
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Mutation testing introduces controlled changes into production code. Surviving non-equivalent mutants can reveal insufficient test assertions or missing behavioral coverage."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Mutation testing is not specifically intended to identify user interface defects."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Mutation testing does not establish perfect coverage. Even high line coverage may coexist with weak behavioral verification."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect in the described scenario. Failure to detect behavioral changes indicates weaknesses rather than strong assertions."
+        }
+      },
+      "answerNote": "A surviving non-equivalent mutant may expose missing behavioral checks; an equivalent mutant may survive without indicating inadequate tests.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
+      },
+      "additionalSources": [
+        {
+          "title": "Stryker: Equivalent mutants",
+          "url": "https://stryker-mutator.io/docs/mutation-testing-elements/equivalent-mutants/",
+          "scope": "Supplementary technical nuance about equivalent mutants, beyond the lecture explanation."
+        }
+      ]
+    },
+    {
+      "id": "SWE-EXAM-20261130-B10",
+      "class": "Class 4",
+      "classTitle": "Testability of Software Systems",
+      "topic": "Machine Learning Model Drift",
+      "questionStatus": "verified",
+      "type": "single_select",
+      "question": "A team wants to validate ML model reliability as data evolves. Which testing dimension applies?",
+      "options": {
+        "A": "Drift detection",
+        "B": "UI consistency",
+        "C": "Naming conventions",
+        "D": "Code formatting"
+      },
+      "correctAnswer": "A",
+      "source": "Observed examination question: Set B PDF screenshot, visually checked. No official answer key is available.",
+      "sourceOccurrences": [
+        {
+          "set": "B",
+          "question": 10,
+          "file": "SWE-Exam_theory.pdf",
+          "pages": [
+            2
+          ],
+          "evidence": "visually_checked_pdf_screenshot"
+        }
+      ],
+      "answerSource": {
+        "file": "Class 4 - Testability of Software Systems.pdf",
+        "pages": [
+          30
+        ],
+        "slides": [
+          29
+        ]
+      },
+      "answerVerification": "reviewed_against_lecture_not_official",
+      "explanation": "Drift detection tracks changes in data or model behavior over time. UI consistency, names and formatting do not evaluate that changing statistical context. Detecting drift signals a potential reliability risk rather than independently proving performance remains acceptable.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "An observed examination scenario testing a central lecture concept. Editorial study order, not a prediction of future exam inclusion.",
+      "hint": {
+        "text": "Robust ML testing evaluates accuracy, monitors drift, checks fairness across groups, and probes robustness against noisy, adversarial, or unexpected inputs.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            29
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "An ML model is evaluated in a changing data environment. Drift monitoring detects shifts in input data or model behavior that may affect reliability. Accuracy checks, fairness evaluation and robustness tests address other dimensions of ML quality. A drift signal should prompt investigation alongside performance evidence rather than be treated as a complete reliability verdict.",
+        "source": {
+          "file": "Class 4 - Testability of Software Systems.pdf",
+          "pages": [
+            30
+          ],
+          "slides": [
+            29
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "optionAnalysis": {
+        "A": {
+          "recommendedCorrect": true,
+          "analysis": "Correct. Drift detection identifies changes in data distributions or relationships that may affect machine learning model reliability over time."
+        },
+        "B": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. UI consistency concerns the presentation and interaction layer, not changing model input distributions."
+        },
+        "C": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Naming conventions improve code consistency but do not detect model drift."
+        },
+        "D": {
+          "recommendedCorrect": false,
+          "analysis": "Incorrect. Code formatting does not evaluate model reliability as data evolves."
+        }
+      },
+      "answerNote": "Drift detection does not by itself prove acceptable model performance; interpretation and performance monitoring remain necessary.",
+      "answerReview": {
+        "reviewedOn": "2026-11-30",
+        "officialKeyAvailable": false,
+        "allOptionsReviewed": true,
+        "lectureSupportedOptions": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "qualification": "Technical nuances are recorded in answerNote where needed."
       }
     }
   ],

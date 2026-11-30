@@ -74,3 +74,11 @@ Support objects may also contain printed `slides` inside `source`. All `pages` a
 The downloadable `apps/quiz/catalogue-template.json` intentionally contains two examples, with placeholder references clearly marked REPLACE_WITH_YOUR_LECTURE.pdf. Replace sample text and references with real evidence. The second minimal example demonstrates that partial external catalogues still import; release-ready banks must satisfy the stricter authoring guide.
 
 See [catalogue-authoring.md](catalogue-authoring.md) for the complete workflow and [the study-support ADR](adr/0001-static-study-support.md) for implementation decisions.
+
+## Authentic exam updates
+
+`sourceOccurrences` retains separate observed variants, including shuffled option-to-key mappings. `optionAnalysis` records the review of every alternative. `answerReview` separates official-key availability from lecture support; `answerVerification: qualified_lecture_and_technical_review` identifies an unresolved interpretation, explained visibly in `answerNote`.
+
+`additionalSources` may contain lecture references (`file`, `pages`, `slides`) or supplementary technical references (`title`, `url`, `scope`). It is supported at question level and inside hint/conceptSummary objects; the app displays these as text. Supplemental documentation is never labeled an actual lecture page or official exam key.
+
+Superseded generated items retain their original IDs and complete content under `archive/`. They are excluded from active source banks, app defaults and comprehensive union. See exam-update-2026-11-30.md for all replacements and comparisons.

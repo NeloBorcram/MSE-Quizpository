@@ -81,3 +81,5 @@ All shipped questions include a concise explanation, a source-backed practice hi
 Download template beside the import action downloads two compatible examples. Replace their sample content and placeholder references. Third-party questions without learning metadata still import, but the app cannot invent missing explanations or source content.
 
 See the repository's AGENTS.md, docs/catalogue-authoring.md and docs/adr/0001-static-study-support.md to create a complete catalogue for another subject. The stored class field remains compatible while the interface labels subdivisions Chapter/Kapitel.
+
+Hide answer type uses checkboxes and Select all that apply for every question without changing the answer key or exact-set scoring. It defaults on for a mixed single/multiple-answer catalogue and off for a single-answer-only catalogue. The choice is captured at session start, survives interface-language changes, and resets to the appropriate automatic default when loading a different catalogue.

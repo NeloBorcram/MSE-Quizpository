@@ -21,3 +21,7 @@ No runtime PDF extraction, AI endpoint, database or account is required. New mat
 Runtime retrieval and generation could automate updates but would require a service, secrets, cost controls and a source-quality workflow. Shared submissions and database-backed editing remain outside this MVP.
 
 See ../catalogue-authoring.md for the repeatable workflow.
+
+## Answer presentation option (2026-11-30)
+
+Hide answer type presents every question using checkboxes and the same Select all that apply instruction. Default on for mixed catalogues, off for single-answer-only catalogues; an explicit session choice can override it. The canonical answer type and exact-set scoring remain unchanged. Reloading a catalogue recalculates the default; changing UI language preserves the choice. This avoids revealing answer count through the control type.

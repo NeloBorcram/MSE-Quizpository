@@ -5,7 +5,7 @@ export const getLanguage = () => language;
 export function setLanguage(value) { language = value === 'de' ? 'de' : 'en'; try { localStorage.setItem(LANGUAGE_KEY, language); } catch {} }
 const messages = {
   en: {
-    downloadTemplate: 'Download template', learnConcept: 'Learn the concept', home: 'Quizpository home', theme: 'Theme', language: 'Interface language', light: 'Light', dark: 'Dark', neon: 'Neon',
+    hideAnswerType: 'Hide answer type', hideAnswerTypeHelp: 'When enabled, single-choice questions also use checkboxes and Select all that apply. The interface no longer reveals whether one or several answers are correct. Scoring stays the same.', peaTale: 'Once upon a time, a little pea learned a big idea. Then it rePEATed the TALE.', downloadTemplate: 'Download template', learnConcept: 'Learn the concept', home: 'Quizpository home', theme: 'Theme', language: 'Interface language', light: 'Light', dark: 'Dark', neon: 'Neon',
     intro: 'Choose your material. Practise at your own pace.', totalQuestions: 'questions in the catalogue', verifiedQuestions: 'verified questions', chapters: 'chapters to explore', privacy: 'Your progress stays in this browser. No account needed.',
     nextRound: 'YOUR NEXT ROUND', setupLabel: 'Set up a study session', modeLabel: 'Mode', practice: 'Learn', practiceDescription: 'Feedback after each answer', exam: 'Exam', examDescription: 'Results at the end', lecture: 'Course', chapter: 'Chapter', allLectures: 'All courses', allChapters: 'All chapters', noChapter: 'No chapter',
     whichQuestions: 'Which questions?', verifiedLabel: 'Verified quiz questions', verifiedDescription: 'Seen in real or example quizzes', generatedLabel: 'Generated practice questions', generatedDescription: 'Extra practice based on the lectures', otherLabel: 'Other questions', otherDescription: 'Unconfirmed or unknown origin',
@@ -17,7 +17,7 @@ const messages = {
     completed: 'SESSION COMPLETE', resultTitle: 'See what you know.', resultFraction: '{correct} of {total} correct', resultPerfect: 'All correct. Ready for another round?', resultMore: 'Review your mistakes, then practise them again.', retry: 'Retry mistakes', newRound: 'New session', reviewTitle: 'Your answers at a glance', reviewCorrect: 'Correct', reviewWrong: 'Review', selected: 'Your answer: {answers}', unanswered: 'No answer', note: 'Note: {note}', footer: 'Verified describes question provenance, not a guarantee of exam inclusion.', noscript: 'Enable JavaScript to load questions and practise.'
   },
   de: {
-    downloadTemplate: 'Vorlage herunterladen', learnConcept: 'Konzept nachlesen', home: 'Quizpository Startseite', theme: 'Farbschema', language: 'Oberflächensprache', light: 'Hell', dark: 'Dunkel', neon: 'Neon',
+    hideAnswerType: 'Antworttyp verbergen', hideAnswerTypeHelp: 'Wenn aktiviert, erscheinen auch Single-Choice-Fragen mit Checkboxen und Alle zutreffenden Antworten auswählen. Am Antwortfeld ist nicht mehr erkennbar, ob eine oder mehrere Antworten richtig sind. Die Bewertung bleibt gleich.', peaTale: 'Es war einmal eine kleine Erbse mit einer großen Idee. Und weil Übung hilft: rePEAT the TALE.', downloadTemplate: 'Vorlage herunterladen', learnConcept: 'Konzept nachlesen', home: 'Quizpository Startseite', theme: 'Farbschema', language: 'Oberflächensprache', light: 'Hell', dark: 'Dunkel', neon: 'Neon',
     intro: 'Wähle deinen Stoff. Übe in deinem Tempo.', totalQuestions: 'Fragen im Katalog', verifiedQuestions: 'verifizierte Fragen', chapters: 'Kapitel entdecken', privacy: 'Dein Lernstand bleibt in diesem Browser. Ohne Konto.',
     nextRound: 'DEINE NÄCHSTE RUNDE', setupLabel: 'Lernrunde einstellen', modeLabel: 'Modus', practice: 'Lernen', practiceDescription: 'Feedback nach jeder Antwort', exam: 'Prüfung', examDescription: 'Ergebnis erst am Ende', lecture: 'Kurs', chapter: 'Kapitel', allLectures: 'Alle Kurse', allChapters: 'Alle Kapitel', noChapter: 'Ohne Kapitel',
     whichQuestions: 'Welche Fragen?', verifiedLabel: 'Verifizierte Quizfragen', verifiedDescription: 'Aus echten oder Beispielquizzen', generatedLabel: 'Generierte Übungsfragen', generatedDescription: 'Ergänzende Fragen zum Vorlesungsstoff', otherLabel: 'Weitere Fragen', otherDescription: 'Herkunft unbestätigt oder unbekannt',
@@ -35,5 +35,6 @@ export function translateDocument() {
   document.documentElement.lang = language;
   document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = t(element.dataset.i18n); });
   document.querySelectorAll('[data-i18n-aria]').forEach(element => { element.setAttribute('aria-label', t(element.dataset.i18nAria)); });
+  document.querySelectorAll('[data-i18n-title]').forEach(element => { element.title = t(element.dataset.i18nTitle); });
   const picker = document.getElementById('language-select'); if (picker) picker.value = language;
 }

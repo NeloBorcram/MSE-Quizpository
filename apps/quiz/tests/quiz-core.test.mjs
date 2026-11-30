@@ -92,3 +92,46 @@ test('downloadable template is a valid independent catalogue with both answer ty
   const sample = normalizeCatalogue(JSON.parse(await readFile(new URL('../catalogue-template.json', import.meta.url), 'utf8')));
   assert.equal(sample.length, 2); assert.deepEqual(new Set(sample.map(q => q.type)), new Set(['single_select', 'multi_select']));
 });
+
+test('authentic exam import has 19 canonical questions and preserves shuffled security evidence', async () => {
+  const folder = new URL('../../../question-banks/advanced-software-engineering/', import.meta.url);
+  const bank = JSON.parse(await readFile(new URL('advanced_software_engineering_quiz_bank_verified.json', folder), 'utf8'));
+  const exam = bank.questions.filter(q => q.id.startsWith('SWE-EXAM-20261130-'));
+  assert.equal(exam.length, 19);
+  assert.equal(exam.flatMap(q => q.sourceOccurrences).length, 20);
+  for (const q of exam) {
+    assert.deepEqual(Object.keys(q.optionAnalysis).sort(), ['A', 'B', 'C', 'D']);
+    const key = q.correctAnswers ?? [q.correctAnswer];
+    assert.deepEqual(Object.entries(q.optionAnalysis).filter(([, v]) => v.recommendedCorrect).map(([k]) => k).sort(), [...key].sort());
+    assert.equal(q.answerReview.officialKeyAvailable, false);
+  }
+  const security = exam.find(q => q.id.endsWith('-A04'));
+  assert.equal(security.options[security.correctAnswer], 'Security analysis');
+  const variant = security.sourceOccurrences.find(s => s.set === 'B');
+  assert.equal(variant.options[variant.recommendedCorrectAnswers[0]], 'Security analysis');
+  assert.equal(exam.find(q => q.id.endsWith('-B03')).answerVerification, 'qualified_lecture_and_technical_review');
+  assert.match(exam.find(q => q.id.endsWith('-B03')).answerNote, /not explicitly found/);
+});
+
+test('retired generated substitutes are archived, excluded from active union, and mapped to real replacements', async () => {
+  const folder = new URL('../../../question-banks/advanced-software-engineering/', import.meta.url);
+  const active = JSON.parse(await readFile(new URL('advanced_software_engineering_quiz_bank_comprehensive.json', folder), 'utf8'));
+  const archive = JSON.parse(await readFile(new URL('archive/generated_replaced_by_exam_2026-11-30.json', folder), 'utf8'));
+  const ids = new Set(active.questions.map(q => q.id));
+  assert.equal(archive.questions.length, 11);
+  for (const replacement of archive.replacements) {
+    assert.equal(ids.has(replacement.retiredId), false);
+    assert.equal(ids.has(replacement.replacedBy), true);
+    assert.ok(archive.questions.find(q => q.id === replacement.retiredId));
+  }
+});
+
+test('supplementary lecture and technical references survive normalization', () => {
+  const data = structuredClone(raw);
+  const additional = [{ file: 'Other lecture.pdf', pages: [4] }, { title: 'Technical context', url: 'https://example.com' }];
+  data.questions[0].additionalSources = additional;
+  data.questions[0].conceptSummary = { text: 'Learn it', source: { file: 'lecture.pdf', pages: [1] }, additionalSources: additional };
+  const q = normalizeCatalogue(data)[0];
+  assert.deepEqual(q.additionalSources, additional);
+  assert.deepEqual(q.conceptSummary.additionalSources, additional);
+});
