@@ -1,5 +1,7 @@
 # Quizpository architecture evolution
 
+[Repository](../../README.md)
+
 Two model baselines describe the same software at two stages. **v01 is the MVP**: anonymous studying, local catalogue import, browser-local progress, and maintainer-operated static publication. **v02 adds reviewed public contributions**, keeping the study experience lightweight.
 
 | Version | Scope | Implementation evidence | Models |
@@ -21,17 +23,17 @@ These are **retrospectively reconstructed models**, not a claim that the origina
 
 | View | v01 / MVP | v02 |
 | --- | --- | --- |
-| Use cases | Study, private import, maintainer publication | Adds contributor and review goals |
-| Context | Student, maintainer, GitHub hosting | Adds public contribution/review exchanges |
-| Data flow | Catalogue delivery, local import/progress, static build | Adds safe delta preparation, issue/PR stores and approval flow |
-| Domain classes | Course as a title, question, option, sources, session, attempts | Adds registry chapter definitions; shared study concepts retained |
-| Interface classes | Manifest, catalogue, local progress | Contribution envelope, correction hash, export baseline/history |
-| Components | Study UI, pure scoring rules, static build, browser APIs | Adds separate contribution UI/core, planning and platform adapters |
-| Study activity | Practice/exam behaviour | Same study behaviour retained |
-| Second activity | Private catalogue import | Contribution preparation/review/publication |
-| State machine | Study session states | Contribution/revision/deployment states |
-| Sequence | Answering in practice | Successful contribution submission |
-| Deployment | Browser + manually dispatched static publication | Adds contribution modules and trusted submission/review jobs |
+| Use cases | [Study, private import, maintainer publication](v01/diagrams/01-use-cases.svg) | [Adds contributor and review goals](v02/diagrams/01-use-cases.svg) |
+| Context | [Student, maintainer, GitHub hosting](v01/diagrams/02-context.svg) | [Adds public contribution/review exchanges](v02/diagrams/02-context.svg) |
+| Data flow | [Catalogue delivery, local import/progress, static build](v01/diagrams/03-data-flow.svg) | [Adds safe delta preparation, issue/PR stores and approval flow](v02/diagrams/03-data-flow.svg) |
+| Domain classes | [Course as a title, question, option, sources, session, attempts](v01/diagrams/04-domain.svg) | [Adds registry chapter definitions; shared study concepts retained](v02/diagrams/04-domain.svg) |
+| Interface classes | [Manifest, catalogue, local progress](v01/diagrams/05-catalogue-contract.svg) | [Contribution envelope, correction hash, export baseline/history](v02/diagrams/05-contribution-contract.svg) |
+| Components | [Study UI, pure scoring rules, static build, browser APIs](v01/diagrams/06-components.svg) | [Adds separate contribution UI/core, planning and platform adapters](v02/diagrams/06-components.svg) |
+| Study activity | [Practice/exam behaviour](v01/diagrams/07-study-activity.svg) | [Same study behaviour retained](v02/diagrams/07-study-activity.svg) |
+| Second activity | [Private catalogue import](v01/diagrams/08-import-activity.svg) | [Contribution preparation/review/publication](v02/diagrams/08-contribution-activity.svg) |
+| State machine | [Study session states](v01/diagrams/09-study-states.svg) | [Contribution/revision/deployment states](v02/diagrams/09-contribution-states.svg) |
+| Sequence | [Answering in practice](v01/diagrams/10-study-sequence.svg) | [Successful contribution submission](v02/diagrams/10-submission-sequence.svg) |
+| Deployment | [Browser + manually dispatched static publication](v01/diagrams/11-deployment.svg) | [Adds contribution modules and trusted submission/review jobs](v02/diagrams/11-deployment.svg) |
 
 The second activity, state machine and sequence focus on the important use case for each version; a contribution lifecycle is not invented for the MVP. v01 models remain available when reviewing retained study behaviour in v02.
 

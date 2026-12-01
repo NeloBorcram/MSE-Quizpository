@@ -1,5 +1,7 @@
 # Model integration method
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
+
 This is the project's recipe for using models, based on the six homework prompts in *Model Integration*, PDF pages 37-38. The diagrams are current-state models; the generation extension at the end is a proposed next increment.
 
 ## 1. Which diagrams, and why?

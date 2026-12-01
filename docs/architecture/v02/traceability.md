@@ -1,5 +1,7 @@
 # Traceability and verification
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
+
 Code references are repository-relative and point to the current-state baseline; symbol names are more stable than line numbers. These links provide concrete evidence, not a claim that every possible path is covered.
 
 | Requirement | Model views | Implementation evidence | Verification evidence |

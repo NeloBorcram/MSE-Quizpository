@@ -1,5 +1,7 @@
 # Goals, scenarios and acceptance rules
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
+
 The small use case diagram is a navigation map. This list holds the scenarios and constraints the ellipses cannot express.
 
 | ID | Role / goal | Main scenario | Relevant alternatives |

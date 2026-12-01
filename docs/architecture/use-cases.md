@@ -1,5 +1,7 @@
 # Use case register
 
+[Repository](../../README.md) · [Architecture](README.md)
+
 **v01 = MVP.** v02 extends it with public contributions. IDs are stable across versions; the small diagram may group UC001/UC002 and UC005/UC006 into one overview ellipse each. The tables hold distinctions/scenarios; ellipses do not encode order.
 
 | ID | Use case | Primary role | v01 / MVP | v02 | Main result |

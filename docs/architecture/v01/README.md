@@ -1,5 +1,7 @@
 # Quizpository v01 — MVP
 
+[Repository](../../../README.md) · [Architecture](../README.md)
+
 Reconstructed from the last pre-contribution app baseline: `a46264382bc62746e51668def80bde75c28f5000` (*Use a natural fairy-tale line for the pea mascot*). This is a historical model of actual implemented behaviour, not a claim that the models existed at that commit.
 
 The MVP already had practice/exam modes, filters, hints, post-answer concept recaps, local JSON import, answer-type hiding, themes/language choice and browser-local progress. “Minimal” means no shared contribution subsystem; it does not remove study features that already existed.

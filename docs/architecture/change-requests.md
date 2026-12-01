@@ -1,5 +1,7 @@
 # Change request register
 
+[Repository](../../README.md) · [Architecture](README.md)
+
 Starting point: **v01 / MVP**. The completed requests below define the design/implementation scope of **v02**. “Completed” means present in the implementation and associated checks, not personally accepted by every user or fully exercised on live teaching data.
 
 | ID | Change request / acceptance criteria | Use cases | Target | Status | Main affected models / implementation |

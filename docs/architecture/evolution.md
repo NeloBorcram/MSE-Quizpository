@@ -1,5 +1,7 @@
 # Home exercise: evolving MVP v01 into v02
 
+[Repository](../../README.md) · [Architecture](README.md)
+
 This is a teaching reconstruction grounded in actual Git history. Describe the sequence as **the model-driven development approach we propose/demonstrate**, rather than claiming the production feature was originally generated from these models.
 
 ## Demonstration sequence

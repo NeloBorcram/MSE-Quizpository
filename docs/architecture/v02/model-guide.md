@@ -1,5 +1,7 @@
 # Model interpretation and notation
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
+
 ## Scope and model packages
 
 There are three logical concerns: **Study**, **Catalogue**, and **Contribution/Publication**. A concept has one definition and can appear in several views; diagrams are views of these shared concepts rather than independent specifications. The package is a current-state abstraction, not a complete formal UML repository.

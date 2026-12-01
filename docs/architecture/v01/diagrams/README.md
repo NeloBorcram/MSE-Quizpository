@@ -1,5 +1,7 @@
 # Editable diagrams and previews
 
+[Repository](../../../../README.md) · [Architecture](../../README.md) · [v01](../README.md)
+
 Each numbered `.drawio` file is one editable, uncompressed diagrams.net document. The sibling `.svg` is a generated preview embedded or linked from the architecture READMEs. Check in both so readers can see diagrams on GitHub without running an editor, while contributors can edit native shapes and connectors.
 
 ## Editing

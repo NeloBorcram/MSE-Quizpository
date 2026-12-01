@@ -1,5 +1,7 @@
 # MVP requirements
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v01](README.md)
+
 Use cases: UC001 practice, UC002 exam, UC003 private catalogue import, UC004 maintainer publication, UC009 template download. See the [root register](../use-cases.md).
 
 | ID | MVP rule |

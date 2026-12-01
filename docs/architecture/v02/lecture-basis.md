@@ -1,5 +1,7 @@
 # Lecture basis and diagram choices
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
+
 Source material supplied for the Advanced Modeling homework, read on 2026-12-01. Page references below are **one-based PDF pages**, not necessarily printed slide numbers. The PDFs remain outside the repository. The learner's pasted notes were used as context, not as authoritative UML definitions.
 
 | Source | Relevant PDF pages | Application here |

@@ -1,5 +1,7 @@
 # MVP model guide
 
+[Repository](../../../README.md) · [Architecture](../README.md) · [v01](README.md)
+
 Use the [shared notation conventions](../v02/model-guide.md) for UML/DFD shapes. Version-specific interpretation:
 
 - The system boundary includes the static study app and its build/publication workflow. GitHub platform and browser APIs provide infrastructure; a student is not authenticated by the application.

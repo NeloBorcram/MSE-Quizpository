@@ -1,5 +1,7 @@
 # Quizpository architecture and model integration
 
+[Repository](../../../README.md) · [Architecture](../README.md)
+
 **v02 — reviewed contributions.** Reconstructed current-state baseline: application commit `bca4f91`, inspected 2026-12-01. This package describes the deployed static study app and GitHub-only contribution route. It does not introduce a database, custom login, new review rules or a new course catalogue.
 
 The system boundary includes Quizpository's browser modules and repository-owned workflow code. GitHub's platform APIs, authentication, persistence and hosting are external services. Therefore **GitHub platform** is a supporting actor in the small use case view; an owned Actions workflow is an internal component, not another user. Student, Contributor and Maintainer are roles; the same person can perform several roles.
