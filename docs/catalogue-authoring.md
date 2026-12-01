@@ -42,6 +42,44 @@ Cite the actual pages supporting each layer. Reusing `answerSource` is appropria
 
 If evidence is insufficient, report the gap and omit the unsupported item from a release-ready bank. Do not automatically convert general model knowledge into purported PDF content. The app tolerates incomplete third-party imports; the repository's shipped banks have stricter authoring requirements.
 
+## Concept recap quality review
+
+Write the recap as a small lesson that makes sense without seeing the question,
+options or explanation. Usually 3–5 short sentences are enough; useful teaching
+matters more than a word count. Include a plain-language definition, how or why
+the concept works, and a concrete example or important contrast when supported.
+Expand unfamiliar abbreviations on first use. Avoid generic filler and phrases
+such as “the correct answer is”.
+
+The explanation answers this question; the recap teaches a transferable concept.
+Do not paste the recap into the explanation or merely paraphrase the correct
+option. Reusing a good concept recap for questions about the same concept is
+acceptable; meaningless per-question variation is not a quality goal.
+
+Illustrative writing example (not a sourced catalogue entry):
+
+- Too thin: “A mental model arises from experience and conventions.”
+- Better: “A mental model is a person's expectation of how a system works.
+  People form these expectations from previous experience and familiar
+  conventions. For example, an icon that looks like a bin suggests deletion.
+  When a system behaves differently from that expectation, users may make
+  mistakes even if the implementation works as designed.”
+
+Before using an example like this in a bank, verify that the cited source pages
+support the claims; illustrative examples must not be presented as lecture
+quotes. If materials are too thin, document the gap and request supporting
+material or an explicitly approved supplementary source. Never pad recaps or
+invent source support to meet a length target.
+
+Review every recap for source fidelity, standalone clarity, explanatory value,
+and useful application or distinction. Flag exact/near duplication with the
+answer explanation for editorial review; a matching phrase is a warning, not
+proof of a defective entry. Record findings by permanent question ID, review a
+representative sample across all chapters, and revise before declaring the bank
+release-ready. JSON validity and non-empty support fields do not establish
+teaching quality. Preserve IDs, provenance, keys and observed wording during
+recap-only corrections.
+
 ## Validation and delivery
 
 - Validate UTF-8 JSON, unique permanent IDs, declared answer type, four distinct options, valid answer IDs, explicit provenance, explanations, study priorities and support references.
