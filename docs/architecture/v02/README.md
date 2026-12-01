@@ -22,22 +22,47 @@ The system boundary includes Quizpository's browser modules and repository-owned
 | [10 Submission sequence](diagrams/10-submission-sequence.svg) | Which participant sends which message on the successful path? | [draw.io](diagrams/10-submission-sequence.drawio) |
 | [11 Deployment](diagrams/11-deployment.svg) | Where do code, files and stored data run/live? | [draw.io](diagrams/11-deployment.drawio) |
 
-![Small use case overview](diagrams/01-use-cases.svg)
+## Diagram previews
 
-The use case diagram deliberately stays small: study, propose additions, propose corrections, and review/publish. It is not a happy-path flowchart; the successful scenario is the sequence diagram. Detailed conditions and alternatives belong in the activities and state machine.
+Select a diagram to open the full-size preview. Editable draw.io sources are linked in the table above.
 
-![Context and external information flows](diagrams/02-context.svg)
+### Use cases
 
-![Domain concepts and multiplicities](diagrams/04-domain.svg)
+[![Use cases](diagrams/01-use-cases.svg)](diagrams/01-use-cases.svg)
 
-![Contribution activity with responsibility partitions](diagrams/08-contribution-activity.svg)
+### System context
+
+[![System context](diagrams/02-context.svg)](diagrams/02-context.svg)
+
+### Data flow
+
+[![Data flow](diagrams/03-data-flow.svg)](diagrams/03-data-flow.svg)
+
+### Domain class diagram
+
+[![Domain class diagram](diagrams/04-domain.svg)](diagrams/04-domain.svg)
+
+### Contribution interface classes
+
+[![Contribution interface classes](diagrams/05-contribution-contract.svg)](diagrams/05-contribution-contract.svg)
+
+### Component diagram
+
+[![Component diagram](diagrams/06-components.svg)](diagrams/06-components.svg)
+
+### Activity: studying
+
+[![Activity: studying](diagrams/07-study-activity.svg)](diagrams/07-study-activity.svg)
+
+### Activity: contributions
+
+[![Activity: contributions](diagrams/08-contribution-activity.svg)](diagrams/08-contribution-activity.svg)
 
 ## Documentation map
 
-- [Lecture basis and diagram selection](lecture-basis.md): what the PDFs support, with exact PDF page numbers.
 - [Notation, boundaries and interpretation](model-guide.md): metamodel conventions and deliberate simplifications.
 - [Use cases and requirements](requirements.md): scenarios, acceptance rules and quality concerns.
-- [Creation, update, consistency and generation method](model-integration.md): answers to the six homework questions.
+- [Creation, update, consistency and generation method](model-integration.md): maintaining models alongside requirements, code and tests.
 - [Traceability to code and tests](traceability.md): model-to-implementation links and QA limits.
 - [Generated acceptance cases](generated/acceptance-cases.md): an actual model-to-artifact example.
 - [Diagram editing instructions](diagrams/README.md): editable files, regeneration and review.
@@ -59,4 +84,4 @@ The generator reads native uncompressed `.drawio` XML and emits SVGs plus accept
 
 This is the v02 extension of [v01 / MVP](../v01/README.md). [UC001 register](../use-cases.md) and [CR001 register](../change-requests.md) identify retained behaviour, completed changes and unimplemented future candidates. The component view deliberately repeats interface classifiers to avoid long crossed connectors; repeated boxes are not separate runtime services.
 
-The state model also produces `generated/model.generated.test.mjs`, using typed JSON input and Boolean expected-result properties. Run it with the v01 generated tests as described in the [evolution exercise](../evolution.md).
+The state model also produces `generated/model.generated.test.mjs`, using typed JSON input and Boolean expected-result properties. Run it with the v01 generated tests using the commands in the [architecture overview](../README.md).

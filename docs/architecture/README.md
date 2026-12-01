@@ -9,14 +9,12 @@ Two model baselines describe the same software at two stages. **v01 is the MVP**
 | v01 / MVP | Minimal static learning application before public contributions | Git commit `a46264382bc62746e51668def80bde75c28f5000` | [v01 package](v01/README.md) |
 | v02 | Current application with contribution preparation, safe deltas, GitHub intake/review and publication | App baseline `bca4f91`; contribution introduced in `50e5554` | [v02 package](v02/README.md) |
 
-These are **retrospectively reconstructed models**, not a claim that the original implementation was generated from them. For the exercise, use v01 as the starting point and the completed v02 change requests as the design brief. Generation performed now is real: the diagrams produce previews, acceptance specifications and executable test source. The existing production code remains handwritten.
+The models describe the code at the referenced implementation baselines. The generator produces diagram previews, acceptance specifications and executable test source; production application code is maintained separately.
 
-## Registers and exercise narrative
+## Architecture registers and maintenance
 
 - [Use case register](use-cases.md): stable UC001 identifiers, roles, MVP and v02 coverage.
 - [Change request register](change-requests.md): CR001 identifiers, completed v02 changes and explicitly unimplemented future ideas.
-- [v01 → v02 development exercise](evolution.md): creation/update order, consistency, code impacts and the genuine generation demonstration.
-- [Lecture evidence and page references](v02/lecture-basis.md).
 - [Detailed model-integration method](v02/model-integration.md).
 
 ## Matching diagram types

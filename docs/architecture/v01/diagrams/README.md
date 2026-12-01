@@ -24,6 +24,6 @@ These are complete model instances, rather than empty generic templates. Copy a 
 
 ## Versioned generation and layout
 
-Run the generator from the repository root; it handles both v01 and v02 by default. Use `--version v01` or `--version v02` to check one baseline. Transition custom properties also include `modelTestKind`, JSON `testInput` and `testExpectedBoolean`; these generate executable checks using fixed scoring/approval imports, not arbitrary model-supplied code. See the [evolution guide](../../evolution.md).
+Run the generator from the repository root; it handles both v01 and v02 by default. Use `--version v01` or `--version v02` to check one baseline. Transition custom properties also include `modelTestKind`, JSON `testInput` and `testExpectedBoolean`; these generate executable checks using fixed scoring/approval imports, not arbitrary model-supplied code. See the [model integration method](../../v02/model-integration.md).
 
 Prefer orthogonal routes, distinct parallel channels and consistent alignment. Keep connectors out of unrelated node interiors; move labels away from bends and arrowheads. Repeated interface classifiers are explicitly labelled as the same interface. In sequence diagrams, a message crossing another participant's lifeline is normal UML notation, not a routing junction.

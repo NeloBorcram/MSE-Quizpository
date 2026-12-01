@@ -22,11 +22,37 @@ The static build hardcoded the two ASE source-bank filenames and produced a mani
 | Practice sequence | [Preview](diagrams/10-study-sequence.svg) | [draw.io](diagrams/10-study-sequence.drawio) |
 | Deployment | [Preview](diagrams/11-deployment.svg) | [draw.io](diagrams/11-deployment.drawio) |
 
-![MVP use cases](diagrams/01-use-cases.svg)
+## Diagram previews
 
-![MVP components](diagrams/06-components.svg)
+Select a diagram to open the full-size preview. Editable draw.io sources are linked in the table above.
 
-![MVP study activity](diagrams/07-study-activity.svg)
+### Use cases
+
+[![Use cases](diagrams/01-use-cases.svg)](diagrams/01-use-cases.svg)
+
+### Data flow
+
+[![Data flow](diagrams/03-data-flow.svg)](diagrams/03-data-flow.svg)
+
+### Domain class diagram
+
+[![Domain class diagram](diagrams/04-domain.svg)](diagrams/04-domain.svg)
+
+### Catalogue interface classes
+
+[![Catalogue interface classes](diagrams/05-catalogue-contract.svg)](diagrams/05-catalogue-contract.svg)
+
+### Component diagram
+
+[![Component diagram](diagrams/06-components.svg)](diagrams/06-components.svg)
+
+### Activity: studying
+
+[![Activity: studying](diagrams/07-study-activity.svg)](diagrams/07-study-activity.svg)
+
+### Activity: private import
+
+[![Activity: private import](diagrams/08-import-activity.svg)](diagrams/08-import-activity.svg)
 
 Use the [shared use case register](../use-cases.md), [MVP requirements](requirements.md), [traceability](traceability.md) and [notation guide](model-guide.md). [Completed v02 change requests](../change-requests.md) explain the next increment. [v02](../v02/README.md) is the implemented contribution extension, not a replacement of private study.
 

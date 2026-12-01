@@ -2,7 +2,7 @@
 
 [Repository](../../../README.md) · [Architecture](../README.md) · [v02](README.md)
 
-This is the project's recipe for using models, based on the six homework prompts in *Model Integration*, PDF pages 37-38. The diagrams are current-state models; the generation extension at the end is a proposed next increment.
+This method keeps architecture models consistent with requirements, implementation and tests. The diagrams describe the implementation baselines; the final section identifies proposed extensions to model-based test generation.
 
 ## 1. Which diagrams, and why?
 
@@ -81,4 +81,4 @@ The model contains the scenario semantics; the generator contains the formatting
 5. Run those generated tests alongside existing tests; deliberately mutate one policy condition in a temporary local experiment to confirm a scenario catches the regression, then restore it.
 6. Review model + generated diff + test results together before changing any publication behaviour.
 
-This is a plan to expand the two existing model-generated checks, without changing product behaviour. It gives the homework a small, meaningful generation demonstration without inventing a database or rewriting working code merely to fit a diagram.
+This is a plan to expand the two existing model-generated checks, without changing product behaviour. It extends model-based verification while keeping generated artifacts separate from handwritten implementation code.

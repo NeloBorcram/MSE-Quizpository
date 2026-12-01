@@ -67,4 +67,4 @@ The first release uses GitHub sign-in on an attachment form. A bot prepares the 
 
 ## Architecture and modeling
 
-See [the architecture documentation](docs/architecture/README.md) for the current system, editable draw.io diagrams, model-to-code traceability and the Advanced Modeling homework integration method. The native models are checked in with SVG previews; `python scripts/architecture.py --check` verifies generated artifacts.
+See [the architecture documentation](docs/architecture/README.md) for the current system, editable draw.io diagrams, model-to-code traceability and the model maintenance method. The native models are checked in with SVG previews; `python scripts/architecture.py --check` verifies generated artifacts.
