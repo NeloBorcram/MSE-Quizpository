@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="01-use-cases" name="Quizpository v02 | use cases">
+    <mxGraphModel dx="1250" dy="720" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1250" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Quizpository v02 | use cases" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Small goal overview. Associations show participation, not ordering or data flow." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="260" y="125" width="690" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="label1" value="Quizpository: web app + owned automation" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=18;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="320" y="135" width="570" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="student" value="Student" style="shape=umlActor;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="80" y="215" width="65" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="contributor" value="Contributor" style="shape=umlActor;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="80" y="455" width="65" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="Maintainer" style="shape=umlActor;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="440" width="65" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="github" value="«external system»&#10;GitHub platform" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#f3f5f8;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="190" width="210" height="90" as="geometry" />
+        </mxCell>
+        <object id="study" label="UC001 / UC002&#10;Practise / take an exam" requirement="study">
+          <mxCell style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+            <mxGeometry x="420" y="205" width="390" height="75" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="propose" label="UC005 / UC006&#10;Propose a course or questions" requirement="propose">
+          <mxCell style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+            <mxGeometry x="420" y="350" width="390" height="75" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="correct" label="UC007&#10;Propose a correction" requirement="correct">
+          <mxCell style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+            <mxGeometry x="420" y="465" width="390" height="75" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="review" label="UC008&#10;Review and publish catalogue" requirement="review">
+          <mxCell style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+            <mxGeometry x="420" y="575" width="390" height="75" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="edge2" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="student" target="study">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="260" />
+              <mxPoint x="300" y="242.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=1;exitY=0.2;entryX=0;entryY=0.5;" edge="1" parent="1" source="contributor" target="propose">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="473" />
+              <mxPoint x="250" y="387.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=1;exitY=0.7;entryX=0;entryY=0.5;" edge="1" parent="1" source="contributor" target="correct">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="518" />
+              <mxPoint x="300" y="502.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=0;exitY=0.7;entryX=1;entryY=0.8;" edge="1" parent="1" source="owner" target="review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="503" />
+              <mxPoint x="1005" y="632" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=0;exitY=0.3;entryX=1;entryY=0.5;" edge="1" parent="1" source="github" target="propose">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="217" />
+              <mxPoint x="900" y="387.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=0;exitY=0.6;entryX=1;entryY=0.5;" edge="1" parent="1" source="github" target="correct">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="244" />
+              <mxPoint x="930" y="502.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="" style="rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="github" target="review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1115" y="300" />
+              <mxPoint x="970" y="300" />
+              <mxPoint x="970" y="612.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

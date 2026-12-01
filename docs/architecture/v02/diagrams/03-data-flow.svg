@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1000" viewBox="0 0 1480 1000" role="img" aria-labelledby="title desc">
+<title id="title">03-data-flow</title><desc id="desc">Architecture diagram. Editable source: 03-data-flow.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255,151 359.656,165.574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="369.238,229.801 255,186" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="530,375 510,375 510,285 535.138,259.815" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="389.541,243.765 320,285 320,310 395,310 395,330" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="185,330 185,290 300,290 300,199.75 350.67,199.714" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="255,567.5 359.656,595.574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="369.238,659.801 255,613" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="530,419 510,419 510,520 535.138,555.185" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="620,622.5 760,622.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1185,581 1020.34,595.574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="990,419 1050,419 1050,510 949,510 945.138,555.185" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="964.457,684.668 976,760 990,760 990,833 1020,833" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1005.6,664.076 1185,623" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1185,137.5 1120,137.5 1120,173.5 1020.34,175.574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1010.76,239.801 1090,246 1090,176 1185,176" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1398,820 1398,785 1465,785 1465,110 895,110 895,130" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="895,275 898,355" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1030,202.5 1450,202.5 1450,574 1405,574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="740.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v02 | data flow, level 1</text>
+</g>
+<g id="subtitle">
+<text x="740.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Decomposition of process 0. Numbered processes are responsibilities, not a timeline.</text>
+</g>
+<g id="student">
+<rect x="35.0" y="130.0" width="220.0" height="70.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="145.0" y="171.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Student</text>
+</g>
+<g id="contributor">
+<rect x="35.0" y="550.0" width="220.0" height="70.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="145.0" y="591.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Contributor</text>
+</g>
+<g id="owner">
+<rect x="1185.0" y="120.0" width="220.0" height="70.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="1295.0" y="161.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Maintainer</text>
+</g>
+<g id="github">
+<rect x="1185.0" y="560.0" width="220.0" height="70.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="1295.0" y="601.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">GitHub platform</text>
+</g>
+<g id="study">
+<ellipse cx="485.0" cy="192.5" rx="135.0" ry="72.5" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="485.0" y="188.25" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">1</text>
+<text x="485.0" y="209.5" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Study and score</text>
+</g>
+<g id="prepare">
+<ellipse cx="485.0" cy="622.5" rx="135.0" ry="72.5" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="485.0" y="618.25" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">2</text>
+<text x="485.0" y="639.5" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Prepare explicit delta</text>
+</g>
+<g id="validate">
+<ellipse cx="895.0" cy="622.5" rx="135.0" ry="72.5" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="895.0" y="618.25" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">3</text>
+<text x="895.0" y="639.5" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Validate and propose</text>
+</g>
+<g id="publish">
+<ellipse cx="895.0" cy="202.5" rx="135.0" ry="72.5" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="895.0" y="198.25" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">4</text>
+<text x="895.0" y="219.5" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Review gate and publish</text>
+</g>
+<g id="banks">
+<rect x="530.0" y="355.0" width="460.0" height="80.0" fill="#fff5dc"/><path d="M530.0 355.0 H990.0 M530.0 435.0 H990.0" fill="none" stroke="#40536b" stroke-width="2"/>
+<text x="760.0" y="390.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">D1  Git registry + source banks</text>
+<text x="760.0" y="412.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Comprehensive = derived union</text>
+</g>
+<g id="progress">
+<rect x="45.0" y="330.0" width="350.0" height="60.0" fill="#fff5dc"/><path d="M45.0 330.0 H395.0 M45.0 390.0 H395.0" fill="none" stroke="#40536b" stroke-width="2"/>
+<text x="220.0" y="366.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">D2  Browser-local progress</text>
+</g>
+<g id="proposals">
+<rect x="1020.0" y="820.0" width="420.0" height="65.0" fill="#fff5dc"/><path d="M1020.0 820.0 H1440.0 M1020.0 885.0 H1440.0" fill="none" stroke="#40536b" stroke-width="2"/>
+<text x="1230.0" y="858.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">D3  GitHub issues + PRs + reviews</text>
+</g>
+<g id="label2">
+<text x="385.0" y="115.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Filters / answers / local JSON</text>
+</g>
+<g id="label4">
+<text x="355.0" y="225.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Questions / results</text>
+</g>
+<g id="label6">
+<text x="470.0" y="310.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Published catalogue</text>
+</g>
+<g id="label8">
+<text x="300.0" y="315.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Attempt records</text>
+</g>
+<g id="label10">
+<text x="145.0" y="275.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Mistake history</text>
+</g>
+<g id="label12">
+<text x="350.0" y="547.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Bank / correction</text>
+</g>
+<g id="label14">
+<text x="350.0" y="672.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Preview / prepared file</text>
+</g>
+<g id="label16">
+<text x="445.0" y="485.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Current bank + baseline</text>
+</g>
+<g id="label18">
+<text x="687.5" y="596.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Delta via issue</text>
+<text x="687.5" y="614.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">attachment</text>
+</g>
+<g id="label20">
+<text x="1125.0" y="547.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Issue event / attachment</text>
+</g>
+<g id="label22">
+<text x="1120.0" y="475.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Latest main data</text>
+</g>
+<g id="label24">
+<text x="840.0" y="765.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">PR diff / check status</text>
+</g>
+<g id="label26">
+<text x="1120.0" y="707.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Proposal link / errors</text>
+</g>
+<g id="label28">
+<text x="1100.0" y="159.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Current-SHA</text>
+<text x="1100.0" y="176.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">review</text>
+</g>
+<g id="label30">
+<text x="1155.0" y="265.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Diff / evidence / checks</text>
+</g>
+<g id="label32">
+<text x="1270.0" y="772.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Current head / owner review</text>
+</g>
+<g id="label34">
+<text x="920.0" y="312.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Merged data + history</text>
+</g>
+<g id="label36">
+<text x="1305.0" y="457.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Deployment artifact</text>
+</g>
+<g id="label37">
+<text x="735.0" y="952.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">D1 and D3 are physically hosted by GitHub; drawn separately as logical stores. Hosting delivery is the GitHub-platform boundary flow.</text>
+</g>
+</svg>

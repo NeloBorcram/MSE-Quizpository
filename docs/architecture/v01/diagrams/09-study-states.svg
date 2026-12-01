@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1120" viewBox="0 0 1450 1120" role="img" aria-labelledby="title desc">
+<title id="title">09-study-states</title><desc id="desc">Architecture diagram. Editable source: 09-study-states.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="92,159 102,200" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="390,227 550,227" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="230,290 230,645 550,645" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="900,245 1040,245" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1040,272 980,272 980,385 812.5,385 812.5,290" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1215,290 1215,600" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="900,645 1040,645" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1215,690 1215,895 40,895 40,263 70,263" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | study session states</text>
+</g>
+<g id="subtitle">
+<text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Derived UI states from mode, current-question checked flag and submitted flag. No persisted state enum is introduced.</text>
+</g>
+<g id="setup">
+<rect x="70.0" y="200.0" width="320.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="230.0" y="251.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Setup</text>
+</g>
+<g id="practice">
+<rect x="550.0" y="200.0" width="350.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="725.0" y="251.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Practice: answering</text>
+</g>
+<g id="feedback">
+<rect x="1040.0" y="200.0" width="350.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1215.0" y="251.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Practice: feedback</text>
+</g>
+<g id="exam">
+<rect x="550.0" y="600.0" width="350.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="725.0" y="651.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Exam: answering</text>
+</g>
+<g id="results">
+<rect x="1040.0" y="600.0" width="350.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1215.0" y="651.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Results</text>
+</g>
+<g id="initial">
+<ellipse cx="92.0" cy="147.0" rx="12.0" ry="12.0" fill="#243247" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="label3">
+<text x="550.0" y="155.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">start [practice; non-empty pool]</text>
+</g>
+<g id="label5">
+<text x="395.0" y="505.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">start [exam; non-empty pool]</text>
+</g>
+<g id="label7">
+<text x="1060.0" y="154.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Check [selection non-empty]</text>
+<text x="1060.0" y="171.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">/ score + record local attempt</text>
+</g>
+<g id="label9">
+<text x="1065.0" y="407.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Next [more unchecked questions]</text>
+</g>
+<g id="label11">
+<text x="1325.0" y="445.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Finish [last question]</text>
+</g>
+<g id="label13">
+<text x="1070.0" y="577.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Finish / score all + save attempts</text>
+</g>
+<g id="label15">
+<text x="705.0" y="925.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">New round / clear in-memory session</text>
+</g>
+<g id="label16">
+<text x="725.0" y="1037.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Exam Next/Previous keeps answers in memory without revealing the key. Practice back navigation may return to already checked feedback. Confirmed Leave returns to Setup.</text>
+</g>
+</svg>

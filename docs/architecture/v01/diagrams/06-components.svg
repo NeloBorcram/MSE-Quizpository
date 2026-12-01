@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="930" viewBox="0 0 1450 930" role="img" aria-labelledby="title desc">
+<title id="title">06-components</title><desc id="desc">Architecture diagram. Editable source: 06-components.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="400,235 520,235" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="725,380 725,290" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="230,290 230,380" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="230,610 230,490" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="520,665 400,665" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="230,180 230,130 1225,130 1225,180" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="1225,380 1225,290" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<g id="title">
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | components and interfaces</text>
+</g>
+<g id="subtitle">
+<text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">The browser studies locally. A maintainer-operated build produces the static site; there is no contribution subsystem.</text>
+</g>
+<g id="ui">
+<rect x="60.0" y="180.0" width="340.0" height="110.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="230.0" y="231.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Study UI</text>
+<text x="230.0" y="251.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">app.js + index.html</text>
+</g>
+<g id="rules">
+<rect x="520.0" y="180.0" width="410.0" height="110.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="725.0" y="221.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» IQuizRules</text>
+<text x="725.0" y="241.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">normalizeCatalogue / isCorrect</text>
+<text x="725.0" y="261.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">filterQuestions / scoreSession</text>
+</g>
+<g id="core">
+<rect x="520.0" y="380.0" width="410.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="725.0" y="426.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Quiz Core</text>
+<text x="725.0" y="446.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">quiz-core.mjs</text>
+</g>
+<g id="static">
+<rect x="60.0" y="380.0" width="340.0" height="110.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="230.0" y="431.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» IStaticCatalogue</text>
+<text x="230.0" y="451.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">data/catalogues.json + bank files</text>
+</g>
+<g id="pages">
+<rect x="60.0" y="610.0" width="340.0" height="110.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="230.0" y="661.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«external component» GitHub Pages</text>
+<text x="230.0" y="681.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">Static asset hosting</text>
+</g>
+<g id="build">
+<rect x="520.0" y="610.0" width="410.0" height="110.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="725.0" y="661.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Static Build</text>
+<text x="725.0" y="681.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">build.mjs + manual pages.yml</text>
+</g>
+<g id="local">
+<rect x="1050.0" y="180.0" width="350.0" height="110.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1225.0" y="231.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» Browser file / storage APIs</text>
+<text x="1225.0" y="251.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">Private import + localStorage</text>
+</g>
+<g id="browser">
+<rect x="1050.0" y="380.0" width="350.0" height="100.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="1225.0" y="436.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«external component» Browser runtime</text>
+</g>
+<g id="label6">
+<text x="580.0" y="767.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">generate / deploy artifact</text>
+</g>
+<g id="label9">
+<text x="725.0" y="857.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">The build hardcodes two ASE source-bank filenames. The browser supports other compatible catalogues through local import; that does not register or publish them.</text>
+</g>
+</svg>

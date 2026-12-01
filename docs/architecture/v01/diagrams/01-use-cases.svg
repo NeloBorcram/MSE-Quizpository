@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="720" viewBox="0 0 1250 720" role="img" aria-labelledby="title desc">
+<title id="title">01-use-cases</title><desc id="desc">Architecture diagram. Editable source: 01-use-cases.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g id="boundary">
+<rect x="290.0" y="125.0" width="650.0" height="540.0" rx="0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<polyline points="145,267 250,267 250,260 420,260" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="145,303 250,303 250,430 420,430" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="1080,515 980,515 980,595 810,595" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="1000,235 900,235 900,580 782.211,574.42" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<g id="title">
+<text x="625.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | use cases</text>
+</g>
+<g id="subtitle">
+<text x="625.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Historical minimal app: anonymous learning, private local imports and maintainer-operated static publication.</text>
+</g>
+<g id="label1">
+<text x="615.0" y="161.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="18.0" fill="#172c46">Quizpository: study app + static build</text>
+</g>
+<g id="student">
+<circle cx="112.5" cy="252.0" r="12" fill="white" stroke="#40536b" stroke-width="2"/><path d="M112.5 264.0 V297.0 M86.0 277.0 H139.0 M112.5 297.0 L88.0 330.0 M112.5 297.0 L137.0 330.0" fill="none" stroke="#40536b" stroke-width="2"/>
+<text x="112.5" y="363.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Student</text>
+</g>
+<g id="maintainer">
+<circle cx="1112.5" cy="482.0" r="12" fill="white" stroke="#40536b" stroke-width="2"/><path d="M1112.5 494.0 V527.0 M1086.0 507.0 H1139.0 M1112.5 527.0 L1088.0 560.0 M1112.5 527.0 L1137.0 560.0" fill="none" stroke="#40536b" stroke-width="2"/>
+<text x="1112.5" y="593.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Maintainer</text>
+</g>
+<g id="github">
+<rect x="1000.0" y="190.0" width="220.0" height="90.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="1110.0" y="220.125" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«external system»</text>
+<text x="1110.0" y="241.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">GitHub platform /</text>
+<text x="1110.0" y="262.625" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Pages</text>
+</g>
+<g id="study">
+<ellipse cx="615.0" cy="260.0" rx="195.0" ry="40.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="615.0" y="255.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">UC001 / UC002</text>
+<text x="615.0" y="277.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Practise / take an exam</text>
+</g>
+<g id="import">
+<ellipse cx="615.0" cy="430.0" rx="195.0" ry="40.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="615.0" y="425.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">UC003</text>
+<text x="615.0" y="447.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Load a private question catalogue</text>
+</g>
+<g id="publish">
+<ellipse cx="615.0" cy="595.0" rx="195.0" ry="40.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="615.0" y="590.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">UC004</text>
+<text x="615.0" y="612.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Maintain and publish static catalogue</text>
+</g>
+</svg>

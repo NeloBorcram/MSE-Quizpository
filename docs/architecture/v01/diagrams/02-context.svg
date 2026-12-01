@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="800" viewBox="0 0 1350 800" role="img" aria-labelledby="title desc">
+<title id="title">02-context</title><desc id="desc">Architecture diagram. Editable source: 02-context.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="260,197 340,197 340,330 518.475,333.57" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="503.398,407.553 300,408 300,256 260,256.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="260,578.5 380,578 380,465 531.634,450.948" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="551.256,466.317 450,530 450,646 260,646.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="837.483,342.29 930,339 930,372 1020,372.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1020,433 965,433 965,465 825.061,444.167" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="675.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | context diagram</text>
+</g>
+<g id="subtitle">
+<text x="675.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">DFD level 0. No public submissions, contribution service, owner-approval bot or central student database.</text>
+</g>
+<g id="app">
+<ellipse cx="675.0" cy="385.0" rx="175.0" ry="115.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="675.0" y="370.125" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">0</text>
+<text x="675.0" y="391.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Quizpository</text>
+<text x="675.0" y="412.625" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">study app + static build</text>
+</g>
+<g id="student">
+<rect x="50.0" y="180.0" width="210.0" height="85.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="155.0" y="228.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Student</text>
+</g>
+<g id="maintainer">
+<rect x="50.0" y="570.0" width="210.0" height="85.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="155.0" y="618.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Maintainer</text>
+</g>
+<g id="github">
+<rect x="1020.0" y="345.0" width="280.0" height="110.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="1160.0" y="395.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">GitHub platform</text>
+<text x="1160.0" y="417.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Repository / Actions / Pages</text>
+</g>
+<g id="label2">
+<text x="382.5" y="166.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Filters, answers,</text>
+<text x="382.5" y="184.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">optional local JSON</text>
+</g>
+<g id="label4">
+<text x="392.5" y="286.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Questions, hints, feedback,</text>
+<text x="392.5" y="304.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">results, template</text>
+</g>
+<g id="label6">
+<text x="395.0" y="531.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Curated source-bank JSON,</text>
+<text x="395.0" y="549.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">manual publication request</text>
+</g>
+<g id="label8">
+<text x="435.0" y="700.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Build/test/deployment outcome</text>
+</g>
+<g id="label10">
+<text x="1055.0" y="285.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Built static publication artifact</text>
+</g>
+<g id="label12">
+<text x="1082.5" y="529.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Repository input / workflow request;</text>
+<text x="1082.5" y="546.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">published app and catalogue files</text>
+</g>
+<g id="label13">
+<text x="675.0" y="762.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Browser-local progress remains on the student device. A private import changes the in-memory study catalogue; it does not publish to the repository.</text>
+</g>
+</svg>

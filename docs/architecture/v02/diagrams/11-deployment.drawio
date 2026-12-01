@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="11-deployment" name="Quizpository v02 | deployment">
+    <mxGraphModel dx="1450" dy="920" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1450" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Quizpository v02 | deployment" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1390" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="UML deployment overview. All application hosting is static; contributions use GitHub-hosted workflows, not an always-on API." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1390" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="browsernode" value="«device» Student / contributor device" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="140" width="520" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="ghnode" value="«execution environment» GitHub platform" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="650" y="140" width="760" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" value="«execution environment» Browser&#10;Study UI / Contribution UI" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="220" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" value="«artifact» localStorage&#10;Progress + preferences&#10;scoped to browser origin" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="540" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="localfile" value="«artifact» Local JSON / prepared .txt&#10;imports and downloads" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="375" width="420" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="pages" value="«execution environment» GitHub Pages&#10;Static HTML / JS / CSS / data JSON" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="720" y="220" width="610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" value="«artifact» Git repository&#10;Registry / source banks / workflows / docs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="720" y="385" width="610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="runner" value="«execution environment» Actions runner&#10;Trusted main code + ephemeral GITHUB_TOKEN&#10;Prepare / approval / build / deploy jobs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="720" y="580" width="610" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.55;" edge="1" parent="1" source="browser" target="pages">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label2" value="HTTPS: app + JSON" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="515" y="230" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0;exitY=0.6;entryX=0;entryY=0.5;dashed=1;" edge="1" parent="1" source="browser" target="storage">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="65" y="286" />
+              <mxPoint x="65" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=1;" edge="1" parent="1" source="browser" target="localfile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.4;exitY=0;entryX=0.4;entryY=1;" edge="1" parent="1" source="runner" target="repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label6" value="Checkout / GitHub REST" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="760" y="515" width="280" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=1;exitY=0.3;entryX=1;entryY=0.5;" edge="1" parent="1" source="runner" target="pages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="622" />
+              <mxPoint x="1370" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label8" value="Deploy static artifact" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="520" width="285" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="label9" value="GitHub Issues / PR UI handles sign-in, attachments and review. GitHub platform persistence holds proposals, reviews and repository history." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="65" y="815" width="1320" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="label10" value="No database, PDF-serving backend or student authentication service. Hosting origin matters: HTTP and HTTPS do not share localStorage." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="65" y="865" width="1320" height="35" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

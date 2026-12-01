@@ -21,4 +21,6 @@ To start a new independent agent session, give it this repository, the new lectu
 
 ## Architecture models
 
-Current-state diagrams and the modeling method live in `docs/architecture/README.md`. For changes to goals, data contracts, approval behaviour or system boundaries, follow `docs/architecture/model-integration.md` and update the affected native `.drawio` models. Regenerate SVG previews and model-based acceptance specifications with `python scripts/architecture.py`; verify freshness with `python scripts/architecture.py --check`. Generated artifacts are separate from handwritten app code. Do not copy private lecture PDFs into the repository.
+Current-state diagrams and the modeling method live in `docs/architecture/README.md`. For changes to goals, data contracts, approval behaviour or system boundaries, follow `docs/architecture/v02/model-integration.md` and update the affected native `.drawio` models. Regenerate SVG previews and model-based acceptance specifications with `python scripts/architecture.py`; verify freshness with `python scripts/architecture.py --check`. Generated artifacts are separate from handwritten app code. Do not copy private lecture PDFs into the repository.
+
+Architecture versions: v01 is the reconstructed MVP baseline; v02 is the implemented contribution extension. Keep stable UC/CR registers at the architecture root and do not rewrite historical v01 with later features. Distinguish retrospective reconstruction, actual generated test code and handwritten production code.

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1150" viewBox="0 0 1200 1150" role="img" aria-labelledby="title desc">
+<title id="title">08-import-activity</title><desc id="desc">Architecture diagram. Editable source: 08-import-activity.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g id="userlane">
+<rect x="25.0" y="125.0" width="360.0" height="920.0" rx="0" fill="#f7fafc" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="applane">
+<rect x="385.0" y="125.0" width="790.0" height="920.0" rx="0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<polyline points="202,229 202.5,290" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="340,330 465,330 465,450 610,450" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="775,490 775,560" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="775,640 775,710" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="800,735 995,735 995,835" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="750,735 565,735 565,835" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="995,925 995,995 800,995" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="565,925 565,995 750,995" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="775,1020 775,1025" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="600.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | activity: private import</text>
+</g>
+<g id="subtitle">
+<text x="600.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">UC003. Local import does not send question data to a server and cannot change the published catalogue.</text>
+</g>
+<g id="label1">
+<text x="205.0" y="159.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="19.0" fill="#172c46">Student</text>
+</g>
+<g id="label2">
+<text x="770.0" y="159.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="19.0" fill="#172c46">Study UI + Quiz Core</text>
+</g>
+<g id="start">
+<ellipse cx="202.0" cy="217.0" rx="12.0" ry="12.0" fill="#243247" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="select">
+<rect x="65.0" y="290.0" width="275.0" height="80.0" rx="12" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="202.5" y="325.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Choose one or more JSON</text>
+<text x="202.5" y="347.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">files</text>
+</g>
+<g id="parse">
+<rect x="610.0" y="410.0" width="330.0" height="80.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="775.0" y="445.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Check per-file size (10 MB);</text>
+<text x="775.0" y="467.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">read and parse JSON</text>
+</g>
+<g id="normalize">
+<rect x="610.0" y="560.0" width="330.0" height="80.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="775.0" y="595.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Normalize each catalogue;</text>
+<text x="775.0" y="617.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">merge and reject conflicts</text>
+</g>
+<g id="decision">
+<polygon points="775.0,710.0 800.0,735.0 775.0,760.0 750.0,735.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="apply">
+<rect x="850.0" y="835.0" width="290.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="995.0" y="875.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Apply imported catalogue;</text>
+<text x="995.0" y="897.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">rebuild filters and counts</text>
+</g>
+<g id="error">
+<rect x="420.0" y="835.0" width="290.0" height="90.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="565.0" y="875.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Display import error;</text>
+<text x="565.0" y="897.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">keep previous catalogue</text>
+</g>
+<g id="merge">
+<polygon points="775.0,970.0 800.0,995.0 775.0,1020.0 750.0,995.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="end">
+<ellipse cx="775.0" cy="1040.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>
+<ellipse cx="775.0" cy="1040.0" rx="10.0" ry="10.0" fill="#243247"/>
+</g>
+<g id="label8">
+<text x="910.0" y="722.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">[valid]</text>
+</g>
+<g id="label10">
+<text x="567.5" y="722.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">[error / conflicting IDs]</text>
+</g>
+<g id="label14">
+<text x="600.0" y="1099.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Failures in parse/normalize are represented by the single error outcome. Choosing no file leaves the current catalogue unchanged (outside the selected</text>
+<text x="600.0" y="1116.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">path).</text>
+</g>
+</svg>

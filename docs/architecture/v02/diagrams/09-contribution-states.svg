@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1150" viewBox="0 0 1450 1150" role="img" aria-labelledby="title desc">
+<title id="title">09-contribution-states</title><desc id="desc">Architecture diagram. Editable source: 09-contribution-states.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="62,149 60,170" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="360,212.5 540,212.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="860,212.5 1050,212.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1210,255 1210,325 812,325 812,255" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="700,255 700,440" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="860,482.5 1050,482.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1210,525 1210,610 812,610 812,525" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="700,525 700,730" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="540,772.5 210,772.5 210,940" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="860,772.5 1210,772.5 1210,940" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1210,1025 1210,1085 210,1085 210,1025" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v02 | derived contribution lifecycle</text>
+</g>
+<g id="subtitle">
+<text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">UML state machine. States summarize browser + issue + PR + deployment facts; there is no persisted status field with these names.</text>
+</g>
+<g id="draft">
+<rect x="60.0" y="170.0" width="300.0" height="85.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="210.0" y="218.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Prepared locally</text>
+</g>
+<g id="submitted">
+<rect x="540.0" y="170.0" width="320.0" height="85.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="700.0" y="218.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Issue submitted</text>
+</g>
+<g id="invalid">
+<rect x="1050.0" y="170.0" width="320.0" height="85.0" rx="12" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1210.0" y="218.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Needs correction</text>
+</g>
+<g id="review">
+<rect x="540.0" y="440.0" width="320.0" height="85.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="700.0" y="488.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Awaiting owner review</text>
+</g>
+<g id="blocked">
+<rect x="1050.0" y="440.0" width="320.0" height="85.0" rx="12" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1210.0" y="488.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Review not sufficient</text>
+</g>
+<g id="merged">
+<rect x="540.0" y="730.0" width="320.0" height="85.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="700.0" y="778.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Merged</text>
+</g>
+<g id="published">
+<rect x="60.0" y="940.0" width="300.0" height="85.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="210.0" y="988.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Published</text>
+</g>
+<g id="deployfail">
+<rect x="1050.0" y="940.0" width="320.0" height="85.0" rx="12" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1210.0" y="988.875" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Deployment failed</text>
+</g>
+<g id="initial">
+<ellipse cx="62.0" cy="137.0" rx="12.0" ry="12.0" fill="#243247" stroke="#40536b" stroke-width="1.6"/>
+</g>
+<g id="label3">
+<text x="477.5" y="147.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">issue opened with prepared file</text>
+</g>
+<g id="label5">
+<text x="1040.0" y="147.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">processing fails / post issue error</text>
+</g>
+<g id="label7">
+<text x="1030.0" y="347.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">issue edited / revalidate</text>
+</g>
+<g id="label9">
+<text x="557.5" y="387.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">checks pass / create or update PR</text>
+</g>
+<g id="label11">
+<text x="1045.0" y="417.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">review event [gate false] / no merge</text>
+</g>
+<g id="label13">
+<text x="1065.0" y="632.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">new owner review or refreshed proposal</text>
+</g>
+<g id="label15">
+<text x="532.5" y="671.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">owner review [gate true]</text>
+<text x="532.5" y="689.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">/ merge exact head SHA</text>
+</g>
+<g id="label17">
+<text x="370.0" y="875.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Pages deployment succeeds</text>
+</g>
+<g id="label19">
+<text x="1050.0" y="875.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Pages build/deploy fails</text>
+</g>
+<g id="label21">
+<text x="742.5" y="1102.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">maintainer retries deployment [success]</text>
+</g>
+<g id="label22">
+<text x="725.0" y="1062.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Any unmerged PR can be closed by a maintainer (not shown). A changed proposal invalidates an old approval; edits trigger fresh validation.</text>
+</g>
+</svg>

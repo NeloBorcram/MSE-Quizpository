@@ -1,54 +1,47 @@
-# Quizpository architecture and model integration
+# Quizpository architecture evolution
 
-Current-state baseline: application commit `bca4f91`, inspected 2026-12-01. This package describes the deployed static study app and GitHub-only contribution route. It does not introduce a database, custom login, new review rules or a new course catalogue.
+Two model baselines describe the same software at two stages. **v01 is the MVP**: anonymous studying, local catalogue import, browser-local progress, and maintainer-operated static publication. **v02 adds reviewed public contributions**, keeping the study experience lightweight.
 
-The system boundary includes Quizpository's browser modules and repository-owned workflow code. GitHub's platform APIs, authentication, persistence and hosting are external services. Therefore **GitHub platform** is a supporting actor in the small use case view; an owned Actions workflow is an internal component, not another user. Student, Contributor and Maintainer are roles; the same person can perform several roles.
+| Version | Scope | Implementation evidence | Models |
+| --- | --- | --- | --- |
+| v01 / MVP | Minimal static learning application before public contributions | Git commit `a46264382bc62746e51668def80bde75c28f5000` | [v01 package](v01/README.md) |
+| v02 | Current application with contribution preparation, safe deltas, GitHub intake/review and publication | App baseline `bca4f91`; contribution introduced in `50e5554` | [v02 package](v02/README.md) |
 
-## Read the models
+These are **retrospectively reconstructed models**, not a claim that the original implementation was generated from them. For the exercise, use v01 as the starting point and the completed v02 change requests as the design brief. Generation performed now is real: the diagrams produce previews, acceptance specifications and executable test source. The existing production code remains handwritten.
 
-| View | Question it answers | Editable source |
+## Registers and exercise narrative
+
+- [Use case register](use-cases.md): stable UC001 identifiers, roles, MVP and v02 coverage.
+- [Change request register](change-requests.md): CR001 identifiers, completed v02 changes and explicitly unimplemented future ideas.
+- [v01 → v02 development exercise](evolution.md): creation/update order, consistency, code impacts and the genuine generation demonstration.
+- [Lecture evidence and page references](v02/lecture-basis.md).
+- [Detailed model-integration method](v02/model-integration.md).
+
+## Matching diagram types
+
+| View | v01 / MVP | v02 |
 | --- | --- | --- |
-| [01 Use cases](diagrams/01-use-cases.svg) | Which user goals are supported? | [draw.io](diagrams/01-use-cases.drawio) |
-| [02 Context](diagrams/02-context.svg) | What crosses the system boundary? | [draw.io](diagrams/02-context.drawio) |
-| [03 Data flow](diagrams/03-data-flow.svg) | How do data move between responsibilities and stores? | [draw.io](diagrams/03-data-flow.drawio) |
-| [04 Domain classes](diagrams/04-domain.svg) | What do course, question, option and study progress mean? | [draw.io](diagrams/04-domain.drawio) |
-| [05 Contribution interface classes](diagrams/05-contribution-contract.svg) | What information is exchanged in an export or delta? | [draw.io](diagrams/05-contribution-contract.drawio) |
-| [06 Components](diagrams/06-components.svg) | Which modules provide and use which interfaces? | [draw.io](diagrams/06-components.drawio) |
-| [07 Study activity](diagrams/07-study-activity.svg) | How does practice differ from taking an exam? | [draw.io](diagrams/07-study-activity.drawio) |
-| [08 Contribution activity](diagrams/08-contribution-activity.svg) | What happens through validation, correction, review and publication? | [draw.io](diagrams/08-contribution-activity.drawio) |
-| [09 Contribution states](diagrams/09-contribution-states.svg) | How do events affect proposal/publication status? | [draw.io](diagrams/09-contribution-states.drawio) |
-| [10 Submission sequence](diagrams/10-submission-sequence.svg) | Which participant sends which message on the successful path? | [draw.io](diagrams/10-submission-sequence.drawio) |
-| [11 Deployment](diagrams/11-deployment.svg) | Where do code, files and stored data run/live? | [draw.io](diagrams/11-deployment.drawio) |
+| Use cases | Study, private import, maintainer publication | Adds contributor and review goals |
+| Context | Student, maintainer, GitHub hosting | Adds public contribution/review exchanges |
+| Data flow | Catalogue delivery, local import/progress, static build | Adds safe delta preparation, issue/PR stores and approval flow |
+| Domain classes | Course as a title, question, option, sources, session, attempts | Adds registry chapter definitions; shared study concepts retained |
+| Interface classes | Manifest, catalogue, local progress | Contribution envelope, correction hash, export baseline/history |
+| Components | Study UI, pure scoring rules, static build, browser APIs | Adds separate contribution UI/core, planning and platform adapters |
+| Study activity | Practice/exam behaviour | Same study behaviour retained |
+| Second activity | Private catalogue import | Contribution preparation/review/publication |
+| State machine | Study session states | Contribution/revision/deployment states |
+| Sequence | Answering in practice | Successful contribution submission |
+| Deployment | Browser + manually dispatched static publication | Adds contribution modules and trusted submission/review jobs |
 
-![Small use case overview](diagrams/01-use-cases.svg)
+The second activity, state machine and sequence focus on the important use case for each version; a contribution lifecycle is not invented for the MVP. v01 models remain available when reviewing retained study behaviour in v02.
 
-The use case diagram deliberately stays small: study, propose additions, propose corrections, and review/publish. It is not a happy-path flowchart; the successful scenario is the sequence diagram. Detailed conditions and alternatives belong in the activities and state machine.
-
-![Context and external information flows](diagrams/02-context.svg)
-
-![Domain concepts and multiplicities](diagrams/04-domain.svg)
-
-![Contribution activity with responsibility partitions](diagrams/08-contribution-activity.svg)
-
-## Documentation map
-
-- [Lecture basis and diagram selection](lecture-basis.md): what the PDFs support, with exact PDF page numbers.
-- [Notation, boundaries and interpretation](model-guide.md): metamodel conventions and deliberate simplifications.
-- [Use cases and requirements](requirements.md): scenarios, acceptance rules and quality concerns.
-- [Creation, update, consistency and generation method](model-integration.md): answers to the six homework questions.
-- [Traceability to code and tests](traceability.md): model-to-implementation links and QA limits.
-- [Generated acceptance cases](generated/acceptance-cases.md): an actual model-to-artifact example.
-- [Diagram editing instructions](diagrams/README.md): editable files, regeneration and review.
-
-The `.drawio` files are checked-in **concrete models**, and can also be copied as starting points for a new view. They are separate from Markdown; READMEs embed their generated SVG previews and link to the editable source. There are no duplicate Mermaid versions to maintain. Full lecture PDFs and private lecture notes are not copied into this repository.
-
-## Reproduce the generated artifacts
-
-From the repository root, using Python 3.10+ and its standard library:
+## Generate and verify
 
 ```sh
 python scripts/architecture.py
 python scripts/architecture.py --check
+python scripts/architecture.py --version v01 --check
+node --test docs/architecture/v01/generated/model.generated.test.mjs docs/architecture/v02/generated/model.generated.test.mjs
 ```
 
-The generator reads native uncompressed `.drawio` XML and emits SVGs plus acceptance case specifications from annotated state transitions. It supports the deliberately small drawing subset documented in the editing guide. It does not implement a full UML semantic validator or a general draw.io renderer.
+Each version checks in native editable `.drawio` files, generated SVG previews, and generated test artifacts. READMEs embed previews and link to the native sources. Regeneration changes derived outputs only; it never replaces handwritten application code or question banks.

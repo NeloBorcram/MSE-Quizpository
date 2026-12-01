@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="09-study-states" name="Quizpository v01 | study session states">
+    <mxGraphModel dx="1450" dy="1120" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1450" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Quizpository v01 | study session states" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1390" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Derived UI states from mode, current-question checked flag and submitted flag. No persisted state enum is introduced." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1390" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="setup" value="Setup" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="200" width="320" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="practice" value="Practice: answering" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="550" y="200" width="350" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" value="Practice: feedback" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="200" width="350" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="exam" value="Exam: answering" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="550" y="600" width="350" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="results" value="Results" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="600" width="350" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="initial" value="" style="ellipse;fillColor=#243247;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;fillColor=#243247;" vertex="1" parent="1">
+          <mxGeometry x="80" y="135" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0.1;entryY=0;" edge="1" parent="1" source="initial" target="setup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.3;entryX=0;entryY=0.3;" edge="1" parent="1" source="setup" target="practice">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label3" value="start [practice; non-empty pool]" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="350" y="130" width="400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="setup" target="exam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="start [exam; non-empty pool]" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="480" width="350" height="40" as="geometry" />
+        </mxCell>
+        <object id="edge6" label="" testId="V1-MT-01" requirement="R-02" testPrecondition="Correct answer IDs are A and C; student selected C and A." testAction="Evaluate exact-set scoring when checking the answer." testExpected="Answer is correct; practice feedback follows checking." modelTestKind="scoring" testInput="{&quot;question&quot;:{&quot;correctAnswers&quot;:[&quot;A&quot;,&quot;C&quot;]},&quot;selected&quot;:[&quot;C&quot;,&quot;A&quot;]}" testExpectedBoolean="true">
+          <mxCell style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="practice" target="feedback">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="label7" value="Check [selection non-empty]&#10;/ score + record local attempt" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="850" y="125" width="420" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;edgeStyle=none;exitX=0;exitY=0.8;entryX=0.75;entryY=1;" edge="1" parent="1" source="feedback" target="practice">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="272" />
+              <mxPoint x="980" y="385" />
+              <mxPoint x="812.5" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label9" value="Next [more unchecked questions]" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="865" y="385" width="400" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="feedback" target="results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label11" value="Finish [last question]" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="420" width="230" height="40" as="geometry" />
+        </mxCell>
+        <object id="edge12" label="" testId="V1-MT-02" requirement="R-02" testPrecondition="Correct answer IDs are A and C; student selected only A." testAction="Evaluate exact-set scoring during exam submission." testExpected="Answer is incorrect because the selected set is incomplete." modelTestKind="scoring" testInput="{&quot;question&quot;:{&quot;correctAnswers&quot;:[&quot;A&quot;,&quot;C&quot;]},&quot;selected&quot;:[&quot;A&quot;]}" testExpectedBoolean="false">
+          <mxCell style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="exam" target="results">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="label13" value="Finish / score all + save attempts" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="860" y="555" width="420" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0;entryY=0.7;" edge="1" parent="1" source="results" target="setup">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1215" y="895" />
+              <mxPoint x="40" y="895" />
+              <mxPoint x="40" y="263" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label15" value="New round / clear in-memory session" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="480" y="900" width="450" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="label16" value="Exam Next/Previous keeps answers in memory without revealing the key. Practice back navigation may return to already checked feedback. Confirmed Leave returns to Setup." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="55" y="1000" width="1340" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

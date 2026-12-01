@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+<title id="title">05-catalogue-contract</title><desc id="desc">Architecture diagram. Editable source: 05-catalogue-contract.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="410,220 480,220 480,222.5 560,222.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<polyline points="735,285 735,430" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="910,515 1030,514" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<polyline points="450,730 500,730 500,741 560,741" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<g id="title">
+<text x="700.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository v01 | catalogue interface classes</text>
+</g>
+<g id="subtitle">
+<text x="700.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Read-only published catalogue data and browser-local progress. No delta envelope or export baseline.</text>
+</g>
+<g id="manifest">
+<rect x="60.0" y="160.0" width="350.0" height="150.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="72.0" y="209.5" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">CatalogueManifest</text>
+<line x1="60.0" y1="223.95" x2="410.0" y2="223.95" stroke="#40536b"/>
+<text x="72.0" y="252.0" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">title: String</text>
+<text x="72.0" y="273.25" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">catalogues: BankLocation[1..*]</text>
+</g>
+<g id="location">
+<rect x="560.0" y="160.0" width="350.0" height="125.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="572.0" y="207.625" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">BankLocation</text>
+<line x1="560.0" y1="222.075" x2="910.0" y2="222.075" stroke="#40536b"/>
+<text x="572.0" y="250.125" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">file: relative JSON path</text>
+</g>
+<g id="catalogue">
+<rect x="560.0" y="430.0" width="350.0" height="170.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="572.0" y="478.875" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Catalogue</text>
+<line x1="560.0" y1="493.325" x2="910.0" y2="493.325" stroke="#40536b"/>
+<text x="572.0" y="521.375" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">course: String</text>
+<text x="572.0" y="542.625" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">questions: Question[1..*]</text>
+<text x="572.0" y="563.875" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">schemaVersion: String [0..1]</text>
+</g>
+<g id="question">
+<rect x="1030.0" y="430.0" width="320.0" height="150.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1042.0" y="479.5" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Question</text>
+<line x1="1030.0" y1="493.95" x2="1350.0" y2="493.95" stroke="#40536b"/>
+<text x="1042.0" y="522.0" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">See domain model</text>
+<text x="1042.0" y="543.25" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Stable ID and answer IDs</text>
+</g>
+<g id="progress">
+<rect x="60.0" y="650.0" width="390.0" height="160.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="72.0" y="704.5" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">LocalProgress</text>
+<line x1="60.0" y1="718.95" x2="450.0" y2="718.95" stroke="#40536b"/>
+<text x="72.0" y="747.0" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">version: 1</text>
+<text x="72.0" y="768.25" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">history: Map&lt;QuestionKey, AttemptRecord&gt;</text>
+</g>
+<g id="attempt">
+<rect x="560.0" y="690.0" width="350.0" height="170.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="572.0" y="738.875" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">AttemptRecord</text>
+<line x1="560.0" y1="753.325" x2="910.0" y2="753.325" stroke="#40536b"/>
+<text x="572.0" y="781.375" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">attempts: Integer</text>
+<text x="572.0" y="802.625" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">correct: Integer</text>
+<text x="572.0" y="823.875" text-anchor="start" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">lastCorrect: Boolean</text>
+</g>
+<g id="label2">
+<text x="437.5" y="195.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label3">
+<text x="517.5" y="195.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1..*</text>
+</g>
+<g id="label5">
+<text x="860.0" y="352.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">resolves to one bank</text>
+</g>
+<g id="label7">
+<text x="932.5" y="490.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label8">
+<text x="992.5" y="490.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1..*</text>
+</g>
+<g id="label10">
+<text x="472.5" y="700.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label11">
+<text x="527.5" y="700.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..*</text>
+</g>
+<g id="label12">
+<text x="700.0" y="910.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">QuestionKey = course title + separator + stable question ID. Local import uses normalizeCatalogue / mergeCatalogues; it accepts supported legacy formats.</text>
+</g>
+</svg>

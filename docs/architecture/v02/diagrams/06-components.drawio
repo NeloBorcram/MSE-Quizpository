@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="06-components" name="Quizpository v02 | components and interfaces">
+    <mxGraphModel dx="1500" dy="1030" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1840" pageHeight="1210" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Quizpository v02 | components and interfaces" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1780" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Logical components map to modules/workflows. Dashed open arrows = uses; dashed hollow triangles = provides/realizes." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1780" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="study" value="«component» Study UI&#10;app.js + index.html" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="190" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="contribute" value="«component» Contribution UI&#10;contribute.mjs + contribute.html" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="650" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="core" value="«component» Quiz Core&#10;quiz-core.mjs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="360" width="400" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="delta" value="«component» Contribution Core&#10;contribution-core.mjs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="820" width="450" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="prepare" value="«component» Prepare Workflow&#10;process-submission.mjs&#10;contribution-store.mjs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="650" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="approve" value="«component» Approval Workflow&#10;approval-policy.mjs&#10;merge-approved-contribution.mjs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="650" width="350" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="build" value="«component» Build + Publish&#10;build.mjs + pages.yml" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="190" width="350" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="«interface» GitHub REST API&#10;issues / git / PRs / statuses / dispatch" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="360" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="host" value="«external component» GitHub&#10;REST platform + Pages hosting" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#f3f5f8;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="360" width="350" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="iQuiz" value="«interface» IQuizRules&#10;normalizeCatalogue / isCorrect&#10;filterQuestions / scoreSession" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="190" width="400" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="iDelta" value="«interface» IDeltaRules&#10;previewContribution / packageContribution&#10;fingerprint / validateCourse" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="650" width="450" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="files" value="«interface» IStaticCatalogue&#10;data/catalogues.json + source-bank JSON" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="190" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="rounded=0;html=0;endArrow=block;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="core" target="iQuiz">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="study" target="iQuiz">
+          <mxGeometry relative="1" as="geometry">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="rounded=0;html=0;endArrow=block;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="delta" target="iDelta">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="contribute" target="iDelta">
+          <mxGeometry relative="1" as="geometry">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="delta" target="quiz-contribute">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0;exitY=0.4;entryX=1;entryY=0.5;" edge="1" parent="1" source="prepare" target="iDelta">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="698" />
+              <mxPoint x="980" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="prepare" target="api">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0;exitY=0.4;entryX=1;entryY=0.85;" edge="1" parent="1" source="approve" target="api">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1430" y="698" />
+              <mxPoint x="1430" y="453.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge9" value="" style="rounded=0;html=0;endArrow=block;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="host" target="api">
+          <mxGeometry relative="1" as="geometry">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="edge10" value="" style="rounded=0;html=0;endArrow=block;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=0;entryX=1;entryY=0.8;" edge="1" parent="1" source="host" target="files">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1635" y="325" />
+              <mxPoint x="1420" y="325" />
+              <mxPoint x="1420" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="study" target="files-study">
+          <mxGeometry relative="1" as="geometry">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="edge12" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="contribute" target="files-contribute">
+          <mxGeometry relative="1" as="geometry">
+            </mxGeometry>
+        </mxCell>
+        <mxCell id="edge13" value="" style="rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;dashed=1;edgeStyle=none;exitX=0;exitY=0.5;entryX=1;entryY=0.2;" edge="1" parent="1" source="build" target="files">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="240" />
+              <mxPoint x="1440" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label14" value="Build generates the deployed catalogue files" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="495" width="350" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="label15" value="Platform adapters&#10;GitHub events trigger preparation and approval.&#10;Prepare and Approval use the platform REST API.&#10;Build produces the static publication artifact." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="835" width="780" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="label16" value="Repeated interface boxes denote the SAME classifier, not extra services.&#10;They keep the study and contribution dependencies local.&#10;Study UI does not load Contribution UI." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="1000" width="780" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="files-study" value="«interface» IStaticCatalogue&#10;data/catalogues.json + source-bank JSON&#10;(same interface)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="360" width="330" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="files-contribute" value="«interface» IStaticCatalogue&#10;data/catalogues.json + source-bank JSON&#10;(same interface)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="820" width="330" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="quiz-contribute" value="«interface» IQuizRules&#10;normalizeCatalogue / isCorrect&#10;filterQuestions / scoreSession&#10;(same interface)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#fff5dc;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="470" y="1000" width="450" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

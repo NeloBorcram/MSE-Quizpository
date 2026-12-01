@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="05-catalogue-contract" name="Quizpository v01 | catalogue interface classes">
+    <mxGraphModel dx="1400" dy="950" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Quizpository v01 | catalogue interface classes" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1340" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Read-only published catalogue data and browser-local progress. No delta envelope or export baseline." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1340" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="manifest" value="CatalogueManifest&#10;---------------------------&#10;title: String&#10;catalogues: BankLocation[1..*]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="160" width="350" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="location" value="BankLocation&#10;---------------------------&#10;file: relative JSON path" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="160" width="350" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="catalogue" value="Catalogue&#10;---------------------------&#10;course: String&#10;questions: Question[1..*]&#10;schemaVersion: String [0..1]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="430" width="350" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="question" value="Question&#10;---------------------------&#10;See domain model&#10;Stable ID and answer IDs" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="430" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="progress" value="LocalProgress&#10;---------------------------&#10;version: 1&#10;history: Map&lt;QuestionKey, AttemptRecord&gt;" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="650" width="390" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="attempt" value="AttemptRecord&#10;---------------------------&#10;attempts: Integer&#10;correct: Integer&#10;lastCorrect: Boolean" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="690" width="350" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.4;entryX=0;entryY=0.5;" edge="1" parent="1" source="manifest" target="location">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="220" />
+              <mxPoint x="480" y="222.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="420" y="175" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="label3" value="1..*" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="490" y="175" width="55" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=open;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="location" target="catalogue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label5" value="resolves to one bank" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="740" y="330" width="240" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.5;entryX=0;entryY=0.56;" edge="1" parent="1" source="catalogue" target="question">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label7" value="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="915" y="470" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="label8" value="1..*" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="965" y="470" width="55" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="progress" target="attempt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="730" />
+              <mxPoint x="500" y="741" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label10" value="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="455" y="680" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="label11" value="0..*" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="680" width="55" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="label12" value="QuestionKey = course title + separator + stable question ID. Local import uses normalizeCatalogue / mergeCatalogues; it accepts supported legacy formats." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="885" width="1300" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
