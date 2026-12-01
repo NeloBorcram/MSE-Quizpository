@@ -62,7 +62,7 @@
         ]
       },
       "questionStatus": "verified",
-      "explanation": "The business layer contains domain logic, business rules, and workflows. Presentation handles interaction and the data layer handles persistence.",
+      "explanation": "The business layer contains domain logic, business rules, and workflows. Presentation handles interaction and the data layer handles persistence. Temporary integration test — do not merge.",
       "studyPriority": "core",
       "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
       "hint": {
@@ -85,7 +85,61 @@
           ]
         },
         "kind": "lecture_summary"
-      }
+      },
+      "revisionHistory": [
+        {
+          "at": "2026-12-01T12:12:23.349Z",
+          "reason": "Automated correction-path test; this is not a real teaching-content change.",
+          "evidence": "Temporary integration test only. Do not publish.",
+          "author": "NeloBorcram",
+          "previous": {
+            "id": "sa-001",
+            "question": "Which layer in layered architecture handles domain rules?",
+            "type": "single_select",
+            "options": {
+              "A": "Business layer",
+              "B": "Data layer",
+              "C": "Framework layer",
+              "D": "Presentation layer"
+            },
+            "correctAnswer": "A",
+            "source": "Actual quiz question transcribed in the user's request",
+            "class": "Class 2",
+            "classTitle": "Software Architecture Foundation",
+            "answerSource": {
+              "file": "Class 2 - SA Foundation.pdf",
+              "pages": [
+                7
+              ]
+            },
+            "questionStatus": "verified",
+            "explanation": "The business layer contains domain logic, business rules, and workflows. Presentation handles interaction and the data layer handles persistence.",
+            "studyPriority": "core",
+            "studyPriorityRationale": "An observed quiz question testing a foundational definition or distinction. This is editorial study guidance, not an exam prediction.",
+            "hint": {
+              "text": "Business layer - contains domain logic, rules, and workflows that drive system behavior.",
+              "source": {
+                "file": "Class 2 - SA Foundation.pdf",
+                "pages": [
+                  7
+                ]
+              },
+              "kind": "pdf_excerpt"
+            },
+            "conceptSummary": {
+              "text": "Layered architecture separates presentation, business logic and data access. Business rules belong in the business layer. Layers make responsibilities clear, but rigid dependency paths, shortcuts across layers and scaling whole layers together can make evolution harder.",
+              "source": {
+                "file": "Class 2 - SA Foundation.pdf",
+                "pages": [
+                  7,
+                  10
+                ]
+              },
+              "kind": "lecture_summary"
+            }
+          }
+        }
+      ]
     },
     {
       "id": "sa-002",
