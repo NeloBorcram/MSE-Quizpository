@@ -12,3 +12,5 @@
 @media(max-width:480px){.brand small{font-size:.625rem;letter-spacing:.025em}}
 
 .subtle-toggle{font-size:.75rem;color:var(--muted);gap:8px;margin-top:8px}.subtle-toggle input{width:16px;height:16px}
+
+.check-row:has(input:disabled) { opacity: .5; cursor: not-allowed; }
