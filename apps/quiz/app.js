@@ -244,6 +244,16 @@ function appendCorrectionLink(container, q) {
   if (!course) return;
   const link = node('a', t('suggestCorrection'), 'text-button correction-link');
   const url = new URL('./contribute.html', location.href);
+  if (url.protocol === 'http:' && !['localhost','127.0.0.1'].includes(url.hostname)) url.protocol = 'https:';
+  url.searchParams.set('returnTo', new URL('./', location.href).href);
   url.searchParams.set('course', course.id); url.searchParams.set('question', q.id);
   link.href = url.href; link.target = '_blank'; link.rel = 'noopener'; container.append(link);
+}
+
+const contributionHome = document.querySelector('footer a[href="./contribute.html"]');
+if (contributionHome) {
+  const url = new URL(contributionHome.href);
+  if (url.protocol === 'http:' && !['localhost','127.0.0.1'].includes(url.hostname)) url.protocol = 'https:';
+  url.searchParams.set('returnTo', new URL('./', location.href).href);
+  contributionHome.href = url.href;
 }

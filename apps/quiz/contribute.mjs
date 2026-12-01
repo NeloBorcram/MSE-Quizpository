@@ -1,5 +1,16 @@
 import { getLanguage, setLanguage, translateDocument } from './i18n.mjs';
 import { previewContribution, packageContribution, fingerprint, validateCourse } from './contribution-core.mjs';
+if (location.protocol === 'http:' && !['localhost','127.0.0.1'].includes(location.hostname)) {
+  const secure = new URL(location.href); secure.protocol = 'https:'; location.replace(secure.href);
+  await new Promise(() => {});
+}
+try {
+  const target = new URL(new URLSearchParams(location.search).get('returnTo') ?? './', location.href);
+  if (target.hostname === location.hostname && target.port === location.port && ['http:','https:'].includes(target.protocol) && target.pathname === new URL('./', location.href).pathname) {
+    target.search = ''; target.hash = '';
+    document.querySelectorAll('a[href="./"]').forEach(a => { a.href = target.href; });
+  }
+} catch {}
 const $ = id => document.getElementById(id);
 const REPO = 'NeloBorcram/MSE-Quizpository';
 const words = {

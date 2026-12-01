@@ -9,7 +9,8 @@ export function safeBankPath(id, filename) {
 export async function planContribution(readJson, payload, attribution = {}) {
   if (payload?.format !== 'peatale-contribution-v1') throw Error('Only explicit PEATALE deltas can be submitted. Use the website preview first.');
   if (JSON.stringify(payload).length > 2 * 1024 * 1024) throw Error('Submission exceeds 2 MB.');
-  const registry = structuredClone(await readJson('courses.json'));
+  const initialRegistry = await readJson('courses.json');
+  const registry = structuredClone(initialRegistry);
   let course = registry.courses.find(c => c.id === payload.courseId);
   const isNew = !course;
   if (isNew) {
@@ -43,7 +44,7 @@ export async function planContribution(readJson, payload, attribution = {}) {
     if(op.action==='correct') {
       const previous={...old};delete previous.revisionHistory;
       question.revisionHistory=[...(old.revisionHistory??[]),{at:attribution.at??new Date().toISOString(),reason:op.reason,evidence:op.evidence??'',author:attribution.author??'contributor',previous}];
-      for(const {bank} of banks.values())bank.questions=bank.questions.filter(q=>q.id!==question.id);
+      if(kind(old)!==kind(question))for(const {bank} of banks.values())bank.questions=bank.questions.filter(q=>q.id!==question.id);
     }
     const bucket=kind(question);
     if(!banks.has(bucket)) {
@@ -51,7 +52,8 @@ export async function planContribution(readJson, payload, attribution = {}) {
       const entry={kind:bucket,file};course.banks.push(entry);
       banks.set(bucket,{entry,bank:{title:`${course.title} · ${bucket}`,schemaVersion:'1.3',course:course.title,source:{scope:'Reviewed community contributions. Provenance and answer correctness are separate.'},questions:[]}});
     }
-    banks.get(bucket).bank.questions.push(question);
+    if(old&&kind(old)===bucket)banks.get(bucket).bank.questions=banks.get(bucket).bank.questions.map(q=>q.id===question.id?question:q);
+    else banks.get(bucket).bank.questions.push(question);
   }
   const union=[];
   for(const [bucket,{entry,bank}] of banks) {
@@ -66,6 +68,6 @@ export async function planContribution(readJson, payload, attribution = {}) {
   for(const entry of course.banks)comprehensive.source.derivedFrom.push({file:entry.file.split('/').at(-1),questionCount:banks.get(entry.kind).bank.questions.length,sha256:await sha256Text(files.get(entry.file))});
   comprehensive.source.lastContribution={summary:payload.summary,author:attribution.author??'contributor',issue:attribution.issue??null};
   files.set(safeBankPath(course.id,course.comprehensive),encode(comprehensive));
-  files.set('courses.json',encode(registry));
+  if(await fingerprint(registry)!==await fingerprint(initialRegistry))files.set('courses.json',encode(registry));
   return {files,course,preview,added:accepted.operations.filter(o=>o.action==='add').length,corrected:accepted.operations.filter(o=>o.action==='correct').length};
 }
