@@ -1,0 +1,35 @@
+name: Prepare catalogue submission
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Catalogue submission issue number to retry
+        required: true
+        type: string
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  statuses: write
+concurrency:
+  group: catalogue-issue-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'catalogue-submission')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate data and prepare a reviewable proposal
+        run: node scripts/process-submission.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -13,3 +13,5 @@ html,body{background:var(--page);color:var(--text)}body{transition:background-co
 @media(max-width:760px){.intro .expanded-title{font-size:clamp(1.7rem,6.8vw,2.1rem);margin:12px 0}.intro>.eyebrow{font-size:.75rem}}
 
 .brand-mark img{display:block}.brand small{display:block}.pea-tale{margin-top:7px;max-width:29rem}.pea-tale summary{display:flex;align-items:center;gap:8px;width:fit-content;cursor:pointer;list-style:none;color:var(--ink);font-size:.875rem;min-height:44px;font-weight:600}.pea-tale summary::-webkit-details-marker{display:none}.pea-tale p{padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);font-size:.875rem;line-height:1.7}.pea-spark{color:var(--accent);transition:transform .25s}.pea-tale[open] .pea-spark{transform:rotate(90deg)}.reference{white-space:pre-line}@media(prefers-reduced-motion:reduce){.pea-spark{transition:none}}
+
+.correction-link{display:inline-block;margin-top:12px;font-size:.8rem}footer{flex-wrap:wrap}

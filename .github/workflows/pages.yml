@@ -1,6 +1,14 @@
 name: Publish quiz to GitHub Pages
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'courses.json'
+      - 'question-banks/**'
+      - 'apps/quiz/**'
+      - 'docs/**'
+      - '.github/workflows/pages.yml'
 permissions:
   contents: read
   pages: write
@@ -16,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test apps/quiz/tests/quiz-core.test.mjs
+      - run: node --test apps/quiz/tests/*.test.mjs
       - run: node apps/quiz/scripts/build.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

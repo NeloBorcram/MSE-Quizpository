@@ -11,7 +11,7 @@ Current format: `schemaVersion: "1.3"`. Each bank is a UTF-8 JSON object with `t
 | `classTitle` | Human-readable chapter title; `chapterTitle` is accepted as an alias. |
 | `question` | Original question wording. |
 | `type` | `single_select` or `multi_select`. |
-| `options` | Object with exactly four string values keyed by `A`, `B`, `C`, `D`. |
+| `options` | Object with stable string IDs (usually A–D). The app supports 2–12 options; preserve authentic option sets. |
 | `correctAnswer` | One option ID for `single_select`. |
 | `correctAnswers` | Array of distinct option IDs for `multi_select`. |
 | `questionStatus` | Quiz provenance; values below. |
@@ -82,3 +82,12 @@ See [catalogue-authoring.md](catalogue-authoring.md) for the complete workflow a
 `additionalSources` may contain lecture references (`file`, `pages`, `slides`) or supplementary technical references (`title`, `url`, `scope`). It is supported at question level and inside hint/conceptSummary objects; the app displays these as text. Supplemental documentation is never labeled an actual lecture page or official exam key.
 
 Superseded generated items retain their original IDs and complete content under `archive/`. They are excluded from active source banks, app defaults and comprehensive union. See exam-update-2026-11-30.md for all replacements and comparisons.
+
+
+## Course registry and contribution envelope
+
+`courses.json` registers stable course IDs, titles, chapters, optional declared topics, source banks and a comprehensive path. Each provenance kind has at most one source bank per course. An optional `other` bank holds unknown/unverified questions. The comprehensive file is the exact current union, and is generated rather than contributed independently.
+
+Current-bank exports include `contributionBase` with `courseId`, a revision hash and `questionHashes`. Keep this metadata to allow a three-way comparison with the latest published content. Public submissions use `format: peatale-contribution-v1`, `courseId`, `summary` and `operations`. Supported operations are `add` and `correct`; corrections require `baseHash` and `reason`. A new course includes validated `newCourse` metadata. The website produces this envelope after explicit preview and publication consent. Omission is never deletion.
+
+Correction histories retain the previous question and the correction reason/evidence. Hashes detect concurrent edits; they are not signatures or evidence of answer correctness. Automated coverage reports describe representation of declared topics only.

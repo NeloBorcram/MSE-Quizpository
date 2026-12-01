@@ -1,0 +1,31 @@
+name: Publish owner-approved catalogue contribution
+on:
+  pull_request_review:
+    types: [submitted]
+  workflow_dispatch:
+    inputs:
+      pull_number:
+        description: Approved catalogue PR number to retry
+        required: true
+        type: string
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: read
+  actions: write
+jobs:
+  merge-approved:
+    if: github.event_name == 'workflow_dispatch' || github.event.review.state == 'approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/merge-approved-contribution.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

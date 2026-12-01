@@ -1,0 +1,24 @@
+name: Submit a PEATALE catalogue contribution
+description: Attach the contribution prepared on PEATALE. A bot opens a pull request for Pea review.
+title: "[Catalogue submission] "
+labels: [catalogue-submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Download the prepared **.txt contribution file** from the PEATALE contribution preview, then attach it below. This issue, file and resulting pull request will be public. The bot validates the delta and requests maintainer approval; submitting does not publish your questions.
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Contribution file
+      description: Drag the prepared peatale-…-contribution.txt file into this field. Do not attach PDFs or private materials.
+      placeholder: Attach the .txt file here.
+    validations:
+      required: true
+  - type: checkboxes
+    id: publication
+    attributes:
+      label: Publication permission
+      options:
+        - label: I may publish these questions and source notes publicly, and included no personal information or full lecture PDFs.
+          required: true

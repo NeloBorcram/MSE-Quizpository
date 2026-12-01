@@ -9,8 +9,12 @@ Read `docs/catalogue-authoring.md` before creating or extending any question ban
 - Keep verified and generated source banks separate. Build comprehensive catalogues from the exact current source entries.
 - UI defaults: English and Neon. German and other themes require an explicit user choice. Stored progress must survive UI changes.
 - Hints are available during practice. Concept summaries appear only after answer checking, or in submitted exam review. Preserve the concise answer explanation and reference.
-- Use text-safe DOM rendering for all imported content. No runtime AI service, PDF uploads, account or database is required.
-- Run `node --test apps/quiz/tests/quiz-core.test.mjs` and `node apps/quiz/scripts/build.mjs` after catalogue changes. Test affected study flows after app changes.
+- Use text-safe DOM rendering for all imported content. Studying requires no account, runtime AI service, PDF upload or database. Public contributions use the separate GitHub review workflow.
+- Run `node --test apps/quiz/tests/*.test.mjs` and `node apps/quiz/scripts/build.mjs` after catalogue changes. Test affected study flows after app changes.
 - Do not commit lecture PDFs or private materials without explicit authorization to publish them. Bundle short attributed excerpts and editorial summaries instead.
 
 To start a new independent agent session, give it this repository, the new lecture material, and the prompt at the end of `docs/catalogue-authoring.md`.
+
+- Register permanent courses in courses.json. Do not hardcode a course list into the app.
+- Contribution uploads produce explicit additions/corrections, never full replacement or implicit deletion. Keep baseline checks, revision histories and owner approval intact.
+- Public submission workflows execute trusted main-branch code on JSON data only. Do not add checkout/execution of submitted code to a job with repository-write credentials.
