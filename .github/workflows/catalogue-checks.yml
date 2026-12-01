@@ -1,16 +1,10 @@
 name: Catalogue checks
 on:
   pull_request:
-    paths:
-      - 'courses.json'
-      - 'question-banks/**'
-      - 'apps/quiz/**'
-      - 'scripts/**'
-      - '.github/workflows/**'
 permissions:
   contents: read
 jobs:
-  catalogue-validation:
+  catalogue-proposal:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

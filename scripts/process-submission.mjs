@@ -47,7 +47,7 @@ try{
  const tests=(await readdir('apps/quiz/tests')).filter(f=>f.endsWith('.test.mjs')).map(f=>'apps/quiz/tests/'+f);
  for(const args of [['--test',...tests],['apps/quiz/scripts/build.mjs']]) {
   const result=spawnSync(process.execPath,args,{encoding:'utf8',timeout:120000});
-  if(result.status!==0)throw Error('Trusted tests/build failed. Maintainer diagnostics: '+(result.stderr||result.stdout||result.error?.message||'unknown error').slice(-1000));
+  if(result.status!==0){console.error(result.stdout,result.stderr,result.error?.message??'');throw Error('Trusted tests/build failed. A maintainer can inspect the complete workflow logs.');}
  }
  const tree=[];
  for(const [path,content] of plan.files) {
@@ -63,7 +63,8 @@ try{
  const corrections=payload.operations.filter(o=>o.action==='correct').slice(0,20).map(o=>`- ${o.question.id}: ${String(o.reason).slice(0,400)}${o.evidence?' Evidence: '+String(o.evidence).slice(0,300):''}`).join('\n');
  const c=plan.preview.coverage;
  const body=`${marker}\n## Catalogue proposal\n\nCourse: ${plan.course.title}\n\n${plan.added} additions · ${plan.corrected} corrections.\n\nSubmitted by @${issue.user.login}. Closes #${number}.\n\n### Submission summary\n${payload.summary}\n\n### Corrections\n${corrections||'No corrections.'}\n\n### Coverage\n${c.chaptersRepresented}/${c.declaredChapters||'?'} chapters represented; ${c.topicsRepresented}/${c.declaredTopics||'?'} declared topics represented. ${c.note}\n\nSource content, answer correctness and sufficient depth require human review. Omitted questions were retained. Full reasons and question data are available in the diff.\n\n### Review notes\n${plan.preview.warnings.slice(0,40).map(w=>'- '+w.slice(0,300)).join('\n')}\n\nApproval by the repository owner is required before publication.`;
- if(pull)await api('PATCH',`pulls/${pull.number}`,{body});else pull=await api('POST','pulls',{title:`[Catalogue] ${plan.course.title}: ${plan.added} additions, ${plan.corrected} corrections`,head:branch,base:'main',body});
+ const title=`[Catalogue] ${plan.course.title}: ${plan.added} additions, ${plan.corrected} corrections`;
+ if(pull)await api('PATCH',`pulls/${pull.number}`,{title,body});else pull=await api('POST','pulls',{title,head:branch,base:'main',body});
  await api('POST',`statuses/${commit.sha}`,{state:'success',context:'catalogue-proposal',description:'Delta, tests and build passed; evidence/key await owner review.',target_url:`https://github.com/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}`});
  await api('POST',`issues/${number}/comments`,{body:`${marker}\n🌱 The Benevolent Pea has received your proposal.\n\n[View pull request](${pull.html_url})\n\n${plan.added} additions · ${plan.corrected} corrections. Structural checks passed; answer correctness and source evidence still require approval. Nothing has been published yet.`});
  console.log(`Created/updated PR #${pull.number} for issue #${number}.`);

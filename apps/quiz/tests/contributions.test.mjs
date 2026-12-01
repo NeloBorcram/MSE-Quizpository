@@ -7,6 +7,8 @@ import { approvalDecision } from '../../../scripts/approval-policy.mjs';
 const root=new URL('../../../',import.meta.url);
 const bank=JSON.parse(await readFile(new URL('question-banks/advanced-software-engineering/advanced_software_engineering_quiz_bank_verified.json',root),'utf8'));
 const seed=structuredClone(bank.questions[0]);
+// Independent fixtures must not inherit the published question's correction history.
+delete seed.revisionHistory;
 const q=(id,question='How does this distinct example behave?')=>({...structuredClone(seed),id,question});
 const course={id:'test-course',title:'Test course',chapters:[{id:'Class 2',title:'Architecture'}],topics:[]};
 const snapshot=()=>[q('test-1','How does the first original example behave?'),q('test-2','Why does another independent scenario change?')];
