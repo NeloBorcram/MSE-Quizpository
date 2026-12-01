@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
-import { exportCourse, previewContribution, packageContribution, fingerprint, coverage, validateCourse } from '../contribution-core.mjs';
+import { readFile, mkdtemp, mkdir, writeFile, cp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { exportCourse, previewContribution, packageContribution, fingerprint, coverage, validateCourse, newCourseMetadata, inferChapters } from '../contribution-core.mjs';
 import { planContribution } from '../../../scripts/contribution-store.mjs';
 import { approvalDecision } from '../../../scripts/approval-policy.mjs';
 const root=new URL('../../../',import.meta.url);
@@ -77,4 +81,155 @@ test('code changes, untrusted statuses and unrelated PRs never auto-merge',()=>{
  const code=approval();code.files.push({filename:'.github/workflows/evil.yml'});assert.equal(approvalDecision(code).allowed,false);
  const fake=approval();fake.statuses[0].creator.login='someone-else';assert.equal(approvalDecision(fake).allowed,false);
  const human=approval();human.pull.user.login='Owner';assert.equal(approvalDecision(human).allowed,false);
+});
+
+const chapterTitles = ['Usability foundations', 'Planning usability tests', 'Conducting usability tests', 'Evaluating results', 'Accessibility testing'];
+for (const format of ['chapter', 'class']) {
+ for (const labels of ['number', 'chapter-label', 'class-label', 'description', 'title-alias']) {
+  test(`new usat course: 67 additions cover five chapters via ${format} (${labels})`, async () => {
+   const metadata = { id: 'usat', title: 'Usability and Accessibility Testing', chapters: chapterTitles.map((title, i) => ({ id: `Class ${i + 1}`, title })), topics: [] };
+   const questions = Array.from({ length: 67 }, (_, i) => {
+    const n = i % 5 + 1;
+    const value = { number: n, 'chapter-label': ` Chapter ${n} `, 'class-label': `class ${n}`, description: chapterTitles[n - 1], 'title-alias': `external-${n}` }[labels];
+    const question = q(`usat-permanent-${i + 1}`, `Which behavior belongs to distinct catalogue scenario ${i + 1}?`);
+    delete question.chapter; delete question.class; delete question.chapterTitle; delete question.classTitle;
+    return { ...question, [format]: value, [`${format}Title`]: chapterTitles[n - 1] };
+   });
+   const original = structuredClone(questions);
+   const preview = await previewContribution(metadata, [], { schemaVersion: '1.3', course: metadata.title, questions });
+   assert.deepEqual(preview.errors, []);
+   assert.equal(preview.operations.length, 67);
+   assert.ok(preview.operations.every(op => op.action === 'add'));
+   assert.equal(preview.coverage.questionCount, 67);
+   assert.equal(preview.coverage.chaptersRepresented, 5);
+   assert.equal(preview.coverage.declaredChapters, 5);
+   assert.deepEqual(preview.coverage.undeclaredChapters, []);
+   assert.match(preview.coverage.note, /completeness cannot be estimated/);
+   const payload = { ...packageContribution(preview, 'Add sourced USAT catalogue'), newCourse: metadata };
+   const plan = await planContribution(async path => { assert.equal(path, 'courses.json'); return { schemaVersion: '1.0', courses: [] }; }, payload);
+   assert.equal(plan.added, 67); assert.equal(plan.corrected, 0);
+   assert.equal(plan.preview.coverage.chaptersRepresented, 5);
+   const registry = JSON.parse(plan.files.get('courses.json'));
+   assert.deepEqual(registry.courses[0].chapters, metadata.chapters);
+   assert.deepEqual(registry.courses[0].topics, []);
+   assert.equal(registry.courses[0].id, 'usat');
+   assert.equal(registry.courses[0].title, metadata.title);
+   const union = JSON.parse(plan.files.get(plan.course.comprehensive));
+   assert.deepEqual(union.questions, original);
+   assert.deepEqual(questions, original);
+   assert.equal(union.source.derivedFrom.reduce((sum, bank) => sum + bank.questionCount, 0), 67);
+   for (const entry of registry.courses[0].banks) {
+    const source = JSON.parse(plan.files.get(entry.file));
+    assert.equal(source.schemaVersion, '1.3');
+    assert.equal(source.course, metadata.title);
+    assert.deepEqual(source.questions, original.filter(question => question.questionStatus === entry.kind));
+   }
+  });
+ }
+}
+
+test('chapter aliases use the same precedence in import, validation and coverage', async () => {
+ const { normalizeCatalogue } = await import('../quiz-core.mjs');
+ const question = { ...q('dual'), chapter: ' Chapter 2 ', chapterTitle: 'Descriptive title', class: '', classTitle: 'Legacy title' };
+ const preview = await previewContribution(course, [], [question]);
+ assert.deepEqual(preview.errors, []);
+ assert.equal(preview.coverage.chaptersRepresented, 1);
+ assert.equal(normalizeCatalogue([question])[0].class, 'Class 2');
+ assert.equal(normalizeCatalogue([question])[0].classTitle, 'Descriptive title');
+ assert.deepEqual(preview.operations[0].question, question);
+});
+
+test('unmatched and ambiguous chapters do not inflate representation', () => {
+ const metadata = { ...course, chapters: [{ id: 'Class 1', title: 'Repeated' }, { id: 'Class 2', title: 'Repeated' }, { id: 'Class 3', title: 'Unique' }] };
+ const result = coverage(metadata, [{ chapter: 'Repeated' }, { chapter: 'Chapter 1' }, { class: 1 }, { chapter: 'Unknown' }, { chapter: 'Unique' }]);
+ assert.equal(result.chaptersRepresented, 2);
+ assert.deepEqual(result.undeclaredChapters, ['Repeated', 'Unknown']);
+ assert.throws(() => validateCourse({ ...course, chapters: [{ id: 'Class 1', title: 'A' }, { id: 'Chapter 1', title: 'B' }] }), /Duplicate chapter/);
+});
+
+test('coverage counts pending additions and corrections while retaining omitted published questions', async () => {
+ const metadata = { ...course, chapters: [1, 2, 3].map(n => ({ id: `Class ${n}`, title: `Title ${n}` })) };
+ const current = [{ ...q('retained', 'What is retained?'), chapter: 1 }, { ...q('corrected', 'What is corrected?'), chapter: 1 }];
+ const preview = await previewContribution(metadata, current, [{ ...current[1], chapter: 2 }, { ...q('added', 'What is added?'), chapter: 3 }]);
+ assert.deepEqual(preview.operations.map(op => op.action), ['correct', 'add']);
+ assert.equal(preview.coverage.chaptersRepresented, 3);
+ assert.equal(preview.coverage.questionCount, 3);
+});
+
+for (const format of ['chapter', 'class']) {
+ test(`infer new-course chapters from 67 questions using ${format} fields`, async () => {
+  const questions = Array.from({ length: 67 }, (_, i) => {
+   const question = q(`usat-inferred-${i + 1}`, `Which inferred scenario has index ${i + 1}?`);
+   delete question.class; delete question.classTitle;
+   return { ...question, [format]: `Chapter ${i % 5 + 1}`, [`${format}Title`]: chapterTitles[i % 5] };
+  });
+  const empty = { id: 'usat', title: 'Usability testing', chapters: [], topics: [] };
+  const input = { schemaVersion: '1.3', course: empty.title, questions };
+  const metadata = newCourseMetadata(empty, input);
+  assert.deepEqual(metadata.chapters, chapterTitles.map((title, i) => ({ id: `Class ${i + 1}`, title })));
+  assert.deepEqual(empty.chapters, []);
+  assert.deepEqual(metadata.topics, []);
+  const preview = await previewContribution(metadata, [], input);
+  assert.equal(preview.coverage.chaptersRepresented, 5);
+  assert.equal(preview.coverage.declaredChapters, 5);
+  assert.equal(preview.operations.length, 67);
+  const payload = { ...packageContribution(preview, 'Add a catalogue with inferred chapters'), newCourse: empty };
+  const plan = await planContribution(async () => ({ courses: [] }), payload);
+  assert.equal(plan.added, 67);
+  assert.equal(plan.preview.coverage.chaptersRepresented, 5);
+  assert.deepEqual(JSON.parse(plan.files.get('courses.json')).courses[0].chapters, metadata.chapters);
+  assert.deepEqual(JSON.parse(plan.files.get(plan.course.comprehensive)).questions, questions);
+ });
+}
+
+test('inference retains descriptive labels, rejects conflicting titles and never fills an explicit inventory', () => {
+ assert.deepEqual(inferChapters([{ chapter: 'Planning' }, { class: 'Planning' }, { chapter: 2, chapterTitle: 'Evaluation' }, { class: 'Class 2' }]), [{ id: 'Planning', title: 'Planning' }, { id: 'Class 2', title: 'Evaluation' }]);
+ assert.throws(() => inferChapters([{ chapter: 1, chapterTitle: 'First' }, { class: 'Chapter 1', classTitle: 'Other' }]), /Conflicting titles/);
+ const explicit = { ...course, chapters: [1, 2].map(n => ({ id: `Class ${n}`, title: `Title ${n}` })) };
+ const input = { questions: [{ chapter: 1 }], courseMetadata: { chapters: [{ id: 'Class 3', title: 'Uploaded' }] } };
+ assert.deepEqual(newCourseMetadata(explicit, input).chapters, explicit.chapters);
+ assert.equal(coverage(newCourseMetadata(explicit, input), input.questions).chaptersRepresented, 1);
+ assert.equal(coverage(newCourseMetadata(explicit, input), input.questions).declaredChapters, 2);
+ const uploaded = newCourseMetadata({ ...course, chapters: [] }, input);
+ assert.deepEqual(uploaded.chapters, input.courseMetadata.chapters);
+ assert.throws(() => newCourseMetadata(course, { courseMetadata: { id: 'wrong' } }), /different course ID/);
+});
+
+test('build emits correct registry metadata and downloads for an inferred 67-question new course', async () => {
+ const directory = await mkdtemp(path.join(tmpdir(), 'peatale-course-'));
+ try {
+  // Run the real build in an isolated repository; never register a fixture in production.
+  await cp(new URL('apps/quiz/', root), path.join(directory, 'apps/quiz'), { recursive: true, filter: source => !source.split(path.sep).includes('dist') });
+  await cp(new URL('docs/', root), path.join(directory, 'docs'), { recursive: true });
+  const questions = Array.from({ length: 67 }, (_, i) => {
+   const question = q(`usat-build-${i + 1}`, `Which build fixture scenario has index ${i + 1}?`);
+   delete question.class; delete question.classTitle;
+   return { ...question, chapter: i % 5 + 1, chapterTitle: chapterTitles[i % 5] };
+  });
+  const metadata = { id: 'usat', title: 'Usability and Accessibility Testing', chapters: [], topics: [] };
+  const plan = await planContribution(async () => ({ courses: [] }), {
+   format: 'peatale-contribution-v1', courseId: 'usat', newCourse: metadata,
+   summary: 'Add an inferred USAT catalogue', operations: questions.map(question => ({ action: 'add', question }))
+  });
+  for (const [file, content] of plan.files) {
+   const destination = path.join(directory, file);
+   await mkdir(path.dirname(destination), { recursive: true });
+   await writeFile(destination, content);
+  }
+  await promisify(execFile)(process.execPath, ['apps/quiz/scripts/build.mjs'], { cwd: directory });
+  const manifest = JSON.parse(await readFile(path.join(directory, 'apps/quiz/dist/data/catalogues.json'), 'utf8'));
+  const built = manifest.courses[0];
+  assert.equal(built.id, 'usat'); assert.equal(built.title, metadata.title);
+  assert.equal(built.questionCount, 67);
+  assert.deepEqual(built.chapters, chapterTitles.map((title, i) => ({ id: `Class ${i + 1}`, title })));
+  assert.equal(built.coverage.chaptersRepresented, 5);
+  assert.equal(built.coverage.declaredChapters, 5);
+  assert.equal(built.coverage.declaredTopics, 0);
+  assert.match(built.coverage.note, /completeness cannot be estimated/);
+  const download = JSON.parse(await readFile(path.join(directory, 'apps/quiz/dist/data', built.download), 'utf8'));
+  assert.deepEqual(download.questions, questions);
+  assert.deepEqual(Object.keys(download.contributionBase.questionHashes), questions.map(question => question.id));
+ } finally {
+  await rm(directory, { recursive: true, force: true });
+ }
 });

@@ -86,6 +86,9 @@
         <mxCell id="mul-base" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
           <mxGeometry x="205" y="640" width="35" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="chapter-identity" value="Chapter identity: number / Chapter N / Class N; unique declared title aliases.&#10;New courses infer chapters only without an explicit inventory.&#10;Coverage includes proposed additions; representation is not syllabus completeness.&#10;Source titles and permanent question IDs are retained." style="text;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=14;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="535" y="665" width="490" height="110" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

@@ -91,3 +91,28 @@ Superseded generated items retain their original IDs and complete content under 
 Current-bank exports include `contributionBase` with `courseId`, a revision hash and `questionHashes`. Keep this metadata to allow a three-way comparison with the latest published content. Public submissions use `format: peatale-contribution-v1`, `courseId`, `summary` and `operations`. Supported operations are `add` and `correct`; corrections require `baseHash` and `reason`. A new course includes validated `newCourse` metadata. The website produces this envelope after explicit preview and publication consent. Omission is never deletion.
 
 Correction histories retain the previous question and the correction reason/evidence. Hashes detect concurrent edits; they are not signatures or evidence of answer correctness. Automated coverage reports describe representation of declared topics only.
+
+### Chapter identity and representation
+
+Both `chapter`/`chapterTitle` and legacy `class`/`classTitle` are supported.
+When both are supplied, `chapter` and `chapterTitle` take precedence. Numeric
+values, `Chapter 1` and `Class 1` identify the same numbered chapter (ignoring
+case and surrounding whitespace). A descriptive chapter value or title can also
+match a unique declared chapter title. Ambiguous titles do not imply a match;
+use the declared chapter ID. Chapter and question IDs in submitted source data
+are preserved, as are descriptive titles in the course registry.
+
+New-course title lines create sequential `Class 1`, `Class 2`, … IDs. Use those
+IDs, equivalent numbered chapter labels, or matching descriptive titles in the
+uploaded bank. Preview coverage includes pending additions and proposed
+corrections alongside retained published questions. Chapter representation means
+at least one question maps to a chapter; it does not measure syllabus completeness,
+answer correctness or depth. Topic representation requires a declared topic inventory.
+
+When a new course has neither entered chapter titles nor a metadata chapter
+inventory, the contribution workflow infers chapters from the uploaded questions
+using the same chapter aliases. Explicit inventories are retained, including
+chapters with no questions. Inferred titles use `chapterTitle`/`classTitle` when
+present; conflicting titles for the same ID require an explicit inventory.
+An inferred 5/5 means all five observed chapters are represented, not that no
+other chapters or topics exist in the syllabus. No topic inventory is inferred.
