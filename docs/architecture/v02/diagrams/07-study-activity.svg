@@ -103,7 +103,8 @@
 </g>
 <g id="prepare-session">
 <rect x="610.0" y="250.0" width="330.0" height="60.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
-<text x="775.0" y="286.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Create shuffled session</text>
+<text x="775.0" y="275.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Order pool; limit questions;</text>
+<text x="775.0" y="297.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">shuffle answer options</text>
 </g>
 <g id="question-merge">
 <polygon points="775.0,325.0 787.0,337.0 775.0,349.0 763.0,337.0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>

@@ -35,3 +35,8 @@ The small use case diagram is a navigation map. This list holds the scenarios an
 - **Performance:** static assets and bundled JSON need no per-answer server round-trip. No measured latency/scale guarantee is claimed by these diagrams.
 
 The models do not claim to encode every UI feature or quality attribute. Requirements without a dedicated diagram are documented here and linked to code; absence of an ellipse is not absence of a requirement.
+
+
+## R-ORDER: configurable question sequence (UC001 / UC002)
+
+Learning defaults to chapter order with shuffled questions; exams default to a full shuffle. Both modes also allow fully ordered questions. Shared URLs preserve an explicit `order`; missing `order` means random for backward compatibility. Registered course/chapter order is authoritative, with natural chapter ordering for local imports. Apply the question limit after ordering. See `apps/quiz/tests/question-order.test.mjs` and `share-setup.test.mjs`.

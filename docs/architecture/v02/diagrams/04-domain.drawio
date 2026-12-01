@@ -29,7 +29,7 @@
         <mxCell id="source" value="SourceReference&#10;---------------------------&#10;file: String&#10;pages: Integer[1..*]&#10;slides: Integer[0..*]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
           <mxGeometry x="1080" y="730" width="320" height="155" as="geometry" />
         </mxCell>
-        <mxCell id="session" value="StudySession&#10;---------------------------&#10;mode: practice | exam&#10;submitted: Boolean&#10;index: Integer" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+        <mxCell id="session" value="StudySession&#10;---------------------------&#10;mode: practice | exam&#10;order: random | chapters | ordered&#10;submitted: Boolean&#10;index: Integer" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
           <mxGeometry x="60" y="140" width="330" height="155" as="geometry" />
         </mxCell>
         <mxCell id="attempt" value="AttemptRecord&#10;---------------------------&#10;attempts: Integer&#10;correct: Integer&#10;lastCorrect: Boolean" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">

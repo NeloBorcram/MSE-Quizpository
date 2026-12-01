@@ -39,3 +39,6 @@ node apps/quiz/scripts/build.mjs
 The application suite is unchanged by the architecture package. The model generator verifies its supported XML/export subset and freshness; it does not prove semantic agreement with all source code. The acceptance document is generated specification; the sibling model.generated.test.mjs provides two executable policy checks. These are separate from the unchanged application suite. Manual checks above are review instructions, not permanent CI coverage claims.
 
 Current integration evidence: new-course and correction proposal workflows were exercised with temporary data-only PRs, and an unapproved proposal was refused by the merge workflow. Test proposals were closed without merging. A real owner-approved automatic merge was not exercised with fake teaching data; the policy's allowing branch is covered by unit tests. The diagrams describe implemented behaviour and this verification limit is retained explicitly.
+
+
+R-ORDER (UC001 / UC002): domain StudySession.order; study activity prepare-session; `orderQuestions` and `defaultQuestionOrder` in quiz-core; setup selector and shared URL application in app.js; `question-order.test.mjs` and legacy-order/share round trips in `share-setup.test.mjs`.

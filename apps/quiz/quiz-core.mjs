@@ -59,6 +59,28 @@ export function shuffled(items, random = Math.random) {
   for (let i = result.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [result[i], result[j]] = [result[j], result[i]]; }
   return result;
 }
+// Order the eligible pool before applying the round limit. Never mutate catalogue order.
+export const QUESTION_ORDERS = ['random', 'chapters', 'ordered'];
+export function defaultQuestionOrder(mode) { return mode === 'exam' ? 'random' : 'chapters'; }
+export function orderQuestions(items, order = 'random', courses = [], random = Math.random) {
+  if (!QUESTION_ORDERS.includes(order)) throw new Error('Invalid question order.');
+  if (order === 'random') return shuffled(items, random);
+  const courseRank = new Map(courses.map((c, i) => [c.title, i]));
+  const chapters = new Map(courses.map(c => [c.title, new Map((c.chapters ?? []).map((ch, i) => [normalizeChapterId(ch.id), i]))]));
+  const groups = new Map();
+  for (const q of items) {
+    const chapter = normalizeChapterId(questionChapter(q));
+    const key = JSON.stringify([q.course, chapter]);
+    if (!groups.has(key)) groups.set(key, { course: q.course, chapter, questions: [] });
+    groups.get(key).questions.push(q);
+  }
+  const compare = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), 'en', { numeric: true });
+  const sorted = [...groups.values()].sort((a, b) =>
+    (courseRank.get(a.course) ?? Infinity) - (courseRank.get(b.course) ?? Infinity) || compare(a.course, b.course) ||
+    (chapters.get(a.course)?.get(a.chapter) ?? Infinity) - (chapters.get(b.course)?.get(b.chapter) ?? Infinity) || compare(a.chapter, b.chapter));
+  // Within ordered chapters retain source-bank/import order, including permanent legacy IDs.
+  return sorted.flatMap(g => order === 'chapters' ? shuffled(g.questions, random) : g.questions);
+}
 export function isCorrect(question, selected) {
   const a = [...new Set(selected)].sort();
   const b = [...question.correctAnswers].sort();

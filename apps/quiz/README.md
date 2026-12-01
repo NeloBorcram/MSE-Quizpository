@@ -96,3 +96,6 @@ settings display a message and never auto-start. Empty selections remain in setu
 Links reproduce settings, not exact questions/order; each round is randomized.
 Personal mistakes and browser-imported catalogues cannot be shared. No progress,
 answers, UI language, theme or personal history are included in the URL.
+
+
+Question order: Learn defaults to ordered chapters with random questions inside each chapter; Exam defaults to fully random. Both modes also offer fully ordered questions (source order within chapters). Registered course/chapter order is used when available; local imports use natural chapter order. The round limit applies after ordering. Answer options are still shuffled. Shared links include `order=random|chapters|ordered`; older links without `order` keep fully random behaviour. Switching modes restores that mode’s default; users can then override it.

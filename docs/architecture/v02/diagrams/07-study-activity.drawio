@@ -148,7 +148,7 @@
         <mxCell id="label20" value="Practice-only hint is optional before checking. Check with an empty selection stays on the question. Back navigation and leaving are omitted here." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="45" y="1335" width="1110" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="prepare-session" value="Create shuffled session" style="rounded=1;fillColor=#eaf2ff;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;" vertex="1" parent="1">
+        <mxCell id="prepare-session" value="Order pool; limit questions;&#10;shuffle answer options" style="rounded=1;fillColor=#eaf2ff;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;" vertex="1" parent="1">
           <mxGeometry x="610" y="250" width="330" height="60" as="geometry" />
         </mxCell>
         <mxCell id="question-merge" value="" style="rhombus;fillColor=#ffffff;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;" vertex="1" parent="1">
