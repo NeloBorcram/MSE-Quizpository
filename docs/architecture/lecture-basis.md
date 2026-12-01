@@ -13,7 +13,7 @@ Source material supplied for the Advanced Modeling homework, read on 2026-12-01.
 | Same | 54-58 (printed slides 84-90) | Use proper activity decisions/merges and event-based state transitions. The activity examples and class summary were also visually inspected. |
 | Martin Hasitschka, *Model Integration*, V251 | 6; 10-16 | Select views by questions/quality concerns, then define explicit inter-diagram consistency. Lane boundaries may identify interfaces and exchanged data. |
 | Same | 19-24; 34 | Shared facts can drift. Combined views can help, but a list of model ingredients still needs a creation/update recipe. |
-| Same | 36-38 | The actual homework: create diagrams, define order, consistency, relationships to SE artifacts, QA and generated output. PEATALE replaces the private company example. |
+| Same | 36-38 | The actual homework: create diagrams, define order, consistency, relationships to SE artifacts, QA and generated output. Quizpository replaces the private company example. |
 | Same | 41-49 | Separate domain concepts, interface data and design responsibility. Requirements-level activities can treat the system as a black box; our detailed contribution activity is explicitly a design view. |
 | Same | 56; 59; 65-74 | Relationships/attributes should serve use cases. Generation must separate generated and handwritten artifacts so regeneration cannot destroy implementation work. |
 | Same | 76-89 | Group models into cohesive concerns and avoid diagram overload. |
@@ -21,7 +21,7 @@ Source material supplied for the Advanced Modeling homework, read on 2026-12-01.
 
 ## Why these views
 
-The sources support strong attention to context/data flows, domain classes and activities. They do not establish an objective ranking of the professor's personal favourites. This package emphasizes those views because they directly answer PEATALE's questions.
+The sources support strong attention to context/data flows, domain classes and activities. They do not establish an objective ranking of the professor's personal favourites. This package emphasizes those views because they directly answer Quizpository's questions.
 
 - **Context + DFD:** distinguish anonymous learning, local data and GitHub exchanges; expose the attachment handoff.
 - **Domain class model:** clarify stable question/option identity, provenance versus correctness, and ownership without inventing JavaScript classes.
@@ -32,4 +32,4 @@ The sources support strong attention to context/data flows, domain classes and a
 - **Sequence:** illustrate the one successful contribution path without trying to carry every failure alternative.
 - **Use cases:** retain the requested lightweight overview; do not make a giant ellipse inventory.
 
-No separate ERD is added: PEATALE has no relational database. No separate communication diagram is added: the sequence and component diagrams already answer that small interaction question. A BPMN model could help a future long-running editorial process, but would duplicate the current activity/state views at this scope.
+No separate ERD is added: Quizpository has no relational database. No separate communication diagram is added: the sequence and component diagrams already answer that small interaction question. A BPMN model could help a future long-running editorial process, but would duplicate the current activity/state views at this scope.

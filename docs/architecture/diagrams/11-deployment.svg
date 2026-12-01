@@ -16,7 +16,7 @@
 <polyline points="964,580 964,485" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
 <polyline points="1330,622 1370,622 1370,270 1330,270" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
 <g id="title">
-<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | deployment</text>
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | deployment</text>
 </g>
 <g id="subtitle">
 <text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">UML deployment overview. All application hosting is static; contributions use GitHub-hosted workflows, not an always-on API.</text>

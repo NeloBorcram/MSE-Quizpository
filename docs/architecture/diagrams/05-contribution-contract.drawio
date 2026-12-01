@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
-  <diagram id="05-contribution-contract" name="PEATALE | contribution interface classes">
+  <diagram id="05-contribution-contract" name="Quizpository | contribution interface classes">
     <mxGraphModel dx="1430" dy="1010" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1430" pageHeight="1010" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="PEATALE | contribution interface classes" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="title" value="Quizpository | contribution interface classes" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="30" y="18" width="1370" height="36" as="geometry" />
         </mxCell>
         <mxCell id="subtitle" value="Data in transit, with implementation names. JSON envelope format = peatale-contribution-v1." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">

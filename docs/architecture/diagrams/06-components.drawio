@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
-  <diagram id="06-components" name="PEATALE | components and interfaces">
+  <diagram id="06-components" name="Quizpository | components and interfaces">
     <mxGraphModel dx="1500" dy="1030" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1500" pageHeight="1030" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="PEATALE | components and interfaces" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="title" value="Quizpository | components and interfaces" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="30" y="18" width="1440" height="36" as="geometry" />
         </mxCell>
         <mxCell id="subtitle" value="Logical components map to modules/workflows. Dashed open arrows = uses; dashed hollow triangles = provides/realizes." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">

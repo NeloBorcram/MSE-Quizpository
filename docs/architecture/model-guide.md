@@ -4,7 +4,7 @@
 
 There are three logical concerns: **Study**, **Catalogue**, and **Contribution/Publication**. A concept has one definition and can appear in several views; diagrams are views of these shared concepts rather than independent specifications. The package is a current-state abstraction, not a complete formal UML repository.
 
-The boundary includes browser code and PEATALE-owned workflow scripts. GitHub platform services are outside it. A runner executing owned workflow code is a deployment location for an internal component, while the platform's event/API/hosting services remain external. A supporting actor need not be a human. There is no need to draw both “GitHub” and “GitHub Action” as separate actors for this boundary.
+The boundary includes browser code and Quizpository-owned workflow scripts. GitHub platform services are outside it. A runner executing owned workflow code is a deployment location for an internal component, while the platform's event/API/hosting services remain external. A supporting actor need not be a human. There is no need to draw both “GitHub” and “GitHub Action” as separate actors for this boundary.
 
 ## Reading the notation
 

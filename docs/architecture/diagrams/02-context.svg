@@ -11,7 +11,7 @@
 <polyline points="843.366,450.948 960,466 960,581 1050,581" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <polyline points="1050,649.25 1005,649 1005,530 875,530 823.744,466.317" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <g id="title">
-<text x="700.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | context diagram</text>
+<text x="700.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | context diagram</text>
 </g>
 <g id="subtitle">
 <text x="700.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">DFD level 0. One process; arrows carry information, never control or execution order.</text>
@@ -19,7 +19,7 @@
 <g id="system">
 <ellipse cx="700.0" cy="385.0" rx="175.0" ry="115.0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
 <text x="700.0" y="370.125" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">0</text>
-<text x="700.0" y="391.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">PEATALE</text>
+<text x="700.0" y="391.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Quizpository</text>
 <text x="700.0" y="412.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">web app + owned workflows</text>
 </g>
 <g id="student">

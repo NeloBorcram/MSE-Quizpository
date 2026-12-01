@@ -14,7 +14,7 @@
 <polyline points="860,789.5 1210,790 1210,940" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <polyline points="1210,1025 1210,1085 210,1085 210,1025" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <g id="title">
-<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | derived contribution lifecycle</text>
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | derived contribution lifecycle</text>
 </g>
 <g id="subtitle">
 <text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">UML state machine. States summarize browser + issue + PR + deployment facts; there is no persisted status field with these names.</text>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
-  <diagram id="08-contribution-activity" name="PEATALE | activity: propose, review, publish">
+  <diagram id="08-contribution-activity" name="Quizpository | activity: propose, review, publish">
     <mxGraphModel dx="1640" dy="1900" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1640" pageHeight="1900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="PEATALE | activity: propose, review, publish" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="title" value="Quizpository | activity: propose, review, publish" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="30" y="18" width="1580" height="36" as="geometry" />
         </mxCell>
         <mxCell id="subtitle" value="UML activity, UC-02 / UC-03 / UC-04. Guards select alternatives; no fork implies parallel execution." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">

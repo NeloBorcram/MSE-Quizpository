@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net" version="24.7.17">
-  <diagram id="02-context" name="PEATALE | context diagram">
+  <diagram id="02-context" name="Quizpository | context diagram">
     <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="PEATALE | context diagram" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="title" value="Quizpository | context diagram" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="30" y="18" width="1340" height="36" as="geometry" />
         </mxCell>
         <mxCell id="subtitle" value="DFD level 0. One process; arrows carry information, never control or execution order." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="30" y="60" width="1340" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="system" value="0&#10;PEATALE&#10;web app + owned workflows" style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="system" value="0&#10;Quizpository&#10;web app + owned workflows" style="ellipse;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="525" y="270" width="350" height="230" as="geometry" />
         </mxCell>
         <mxCell id="student" value="Student" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">

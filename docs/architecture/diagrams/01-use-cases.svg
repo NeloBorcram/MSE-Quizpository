@@ -13,13 +13,13 @@
 <polyline points="1010,235 980,235 980,502 810,502.5" fill="none" stroke="#40536b" stroke-width="1.7"/>
 <polyline points="1010,235 980,235 980,612 810,612.5" fill="none" stroke="#40536b" stroke-width="1.7"/>
 <g id="title">
-<text x="625.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | use cases</text>
+<text x="625.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | use cases</text>
 </g>
 <g id="subtitle">
 <text x="625.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Small goal overview. Associations show participation, not ordering or data flow.</text>
 </g>
 <g id="label1">
-<text x="605.0" y="161.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="18.0" fill="#172c46">PEATALE: web app + owned automation</text>
+<text x="605.0" y="161.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="18.0" fill="#172c46">Quizpository: web app + owned automation</text>
 </g>
 <g id="student">
 <circle cx="112.5" cy="227.0" r="12" fill="white" stroke="#40536b" stroke-width="2"/><path d="M112.5 239.0 V272.0 M86.0 252.0 H139.0 M112.5 272.0 L88.0 305.0 M112.5 272.0 L137.0 305.0" fill="none" stroke="#40536b" stroke-width="2"/>

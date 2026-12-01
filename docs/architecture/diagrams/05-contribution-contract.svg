@@ -8,7 +8,7 @@
 <polyline points="250,765 250,640" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
 <polyline points="925,561 1040,562" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
 <g id="title">
-<text x="715.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | contribution interface classes</text>
+<text x="715.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | contribution interface classes</text>
 </g>
 <g id="subtitle">
 <text x="715.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Data in transit, with implementation names. JSON envelope format = peatale-contribution-v1.</text>

@@ -12,7 +12,7 @@
 <polyline points="390,721.5 455,721 455,374 555,374" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <polyline points="1380,675 1420,675 1420,400 915,400" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <g id="title">
-<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | domain class model</text>
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | domain class model</text>
 </g>
 <g id="subtitle">
 <text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Conceptual UML classes, not JavaScript constructors or database tables. Multiplicities describe one course catalogue snapshot.</text>

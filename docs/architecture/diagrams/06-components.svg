@@ -16,7 +16,7 @@
 <polyline points="149,500 149,680 1005,680 1005,625 1020,625" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
 <polyline points="1270,740 1245,650" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
 <g id="title">
-<text x="750.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | components and interfaces</text>
+<text x="750.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | components and interfaces</text>
 </g>
 <g id="subtitle">
 <text x="750.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Logical components map to modules/workflows. Dashed open arrows = uses; dashed hollow triangles = provides/realizes.</text>

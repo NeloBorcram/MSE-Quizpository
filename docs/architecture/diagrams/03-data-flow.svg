@@ -21,7 +21,7 @@
 <polyline points="895,275 898,355" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <polyline points="1030,202.5 1450,202 1450,574 1405,574" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <g id="title">
-<text x="740.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | data flow, level 1</text>
+<text x="740.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | data flow, level 1</text>
 </g>
 <g id="subtitle">
 <text x="740.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Decomposition of process 0. Numbered processes are responsibilities, not a timeline.</text>

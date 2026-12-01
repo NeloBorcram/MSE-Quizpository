@@ -20,7 +20,7 @@
 <polyline points="1210.5,1265.5 665.5,1265.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <polyline points="665.5,1370.5 1420.5,1370.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
 <g id="title">
-<text x="770.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | sequence: successful contribution</text>
+<text x="770.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">Quizpository | sequence: successful contribution</text>
 </g>
 <g id="subtitle">
 <text x="770.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">One successful scenario from the activity. Time runs downward; workflow triggers are asynchronous messages.</text>
