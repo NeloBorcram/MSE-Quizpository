@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1030" viewBox="0 0 1450 1030" role="img" aria-labelledby="title desc">
+<title id="title">04-domain</title><desc id="desc">Architecture diagram. Editable source: 04-domain.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="390,202 555,192" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="225,295 225,420" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<polyline points="915,192 1060,205" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<polyline points="915,257 990,257 990,268 1060,267.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="915,374 975,374 975,470 1060,470" fill="none" stroke="#40536b" stroke-width="1.7" marker-start="url(#diamond)"/>
+<polyline points="735,400 735,675" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="1220,545 1220,585 879,585 879,675" fill="none" stroke="#40536b" stroke-width="1.7"/>
+<polyline points="390,721.5 455,721 455,374 555,374" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1380,675 1420,675 1420,400 915,400" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | domain class model</text>
+</g>
+<g id="subtitle">
+<text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Conceptual UML classes, not JavaScript constructors or database tables. Multiplicities describe one course catalogue snapshot.</text>
+</g>
+<g id="course">
+<rect x="60.0" y="140.0" width="330.0" height="155.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="72.0" y="181.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Course</text>
+<line x1="60.0" y1="195.825" x2="390.0" y2="195.825" stroke="#40536b"/>
+<text x="72.0" y="223.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">id: CourseId</text>
+<text x="72.0" y="245.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">title: String</text>
+<text x="72.0" y="266.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">/activeQuestionCount: Integer</text>
+</g>
+<g id="chapter">
+<rect x="60.0" y="420.0" width="330.0" height="130.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="72.0" y="459.5" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">ChapterDefinition</text>
+<line x1="60.0" y1="473.95" x2="390.0" y2="473.95" stroke="#40536b"/>
+<text x="72.0" y="502.0" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">id: String</text>
+<text x="72.0" y="523.25" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">title: String</text>
+</g>
+<g id="question">
+<rect x="555.0" y="140.0" width="360.0" height="260.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="567.0" y="191.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Question</text>
+<line x1="555.0" y1="205.825" x2="915.0" y2="205.825" stroke="#40536b"/>
+<text x="567.0" y="233.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">id: QuestionId</text>
+<text x="567.0" y="255.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">question: String</text>
+<text x="567.0" y="276.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">chapterLabel: String</text>
+<text x="567.0" y="297.625" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">type: single | multi</text>
+<text x="567.0" y="318.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">provenance: Status</text>
+<text x="567.0" y="340.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">priority: core | depth</text>
+<text x="567.0" y="361.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">explanation: String</text>
+</g>
+<g id="option">
+<rect x="1060.0" y="155.0" width="320.0" height="125.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1072.0" y="192.0" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">AnswerOption</text>
+<line x1="1060.0" y1="206.45" x2="1380.0" y2="206.45" stroke="#40536b"/>
+<text x="1072.0" y="234.5" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">id: OptionId</text>
+<text x="1072.0" y="255.75" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">text: String</text>
+</g>
+<g id="learning">
+<rect x="1060.0" y="420.0" width="320.0" height="125.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1072.0" y="457.0" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">StudySupport</text>
+<line x1="1060.0" y1="471.45" x2="1380.0" y2="471.45" stroke="#40536b"/>
+<text x="1072.0" y="499.5" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">kind: hint | conceptSummary</text>
+<text x="1072.0" y="520.75" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">text: String</text>
+</g>
+<g id="source">
+<rect x="555.0" y="675.0" width="360.0" height="155.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="567.0" y="716.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">SourceReference</text>
+<line x1="555.0" y1="730.825" x2="915.0" y2="730.825" stroke="#40536b"/>
+<text x="567.0" y="758.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">file: String</text>
+<text x="567.0" y="780.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">pages: Integer[1..*]</text>
+<text x="567.0" y="801.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">slides: Integer[0..*]</text>
+</g>
+<g id="session">
+<rect x="60.0" y="675.0" width="330.0" height="155.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="72.0" y="716.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">StudySession</text>
+<line x1="60.0" y1="730.825" x2="390.0" y2="730.825" stroke="#40536b"/>
+<text x="72.0" y="758.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">mode: practice | exam</text>
+<text x="72.0" y="780.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">submitted: Boolean</text>
+<text x="72.0" y="801.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">index: Integer</text>
+</g>
+<g id="attempt">
+<rect x="1060.0" y="675.0" width="320.0" height="155.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1072.0" y="716.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">AttemptRecord</text>
+<line x1="1060.0" y1="730.825" x2="1380.0" y2="730.825" stroke="#40536b"/>
+<text x="1072.0" y="758.875" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">attempts: Integer</text>
+<text x="1072.0" y="780.125" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">correct: Integer</text>
+<text x="1072.0" y="801.375" text-anchor="start" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">lastCorrect: Boolean</text>
+</g>
+<g id="label2">
+<text x="417.5" y="160.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label3">
+<text x="517.5" y="160.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1..*</text>
+</g>
+<g id="label4">
+<text x="475.0" y="252.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">owns active entries</text>
+</g>
+<g id="label6">
+<text x="225.0" y="320.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label7">
+<text x="232.5" y="400.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..*</text>
+</g>
+<g id="label9">
+<text x="937.5" y="155.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label10">
+<text x="1027.5" y="155.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">2..12</text>
+</g>
+<g id="label12">
+<text x="1075.0" y="320.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">correctAnswer(s) {subset}</text>
+</g>
+<g id="label13">
+<text x="1027.5" y="290.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1..*</text>
+</g>
+<g id="label15">
+<text x="937.5" y="405.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="label16">
+<text x="1000.0" y="455.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">2 {shipped}</text>
+</g>
+<g id="label18">
+<text x="772.5" y="430.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..*</text>
+</g>
+<g id="label19">
+<text x="840.0" y="635.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1 answer source</text>
+</g>
+<g id="label21">
+<text x="1225.0" y="565.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1 reference</text>
+</g>
+<g id="label23">
+<text x="385.0" y="605.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">selects 1..* questions</text>
+</g>
+<g id="label25">
+<text x="1220.0" y="655.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">course title + question ID</text>
+</g>
+<g id="label26">
+<text x="725.0" y="885.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">No lifecycle dependency is asserted between Course and Question copies in exports/history. Composition is used only for owned value parts.</text>
+</g>
+<g id="label27">
+<text x="725.0" y="942.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Chapter inventory is optional; chapterLabel is not currently a validated foreign key. Hints/recaps are required for shipped contributions, optional on legacy local imports.</text>
+</g>
+<g id="label28">
+<text x="725.0" y="992.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">AttemptRecord is browser-local aggregate history. StudySession exists in memory; no server-side student account or relational database exists.</text>
+</g>
+<g id="mul-session">
+<text x="455.0" y="755.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..* sessions</text>
+</g>
+<g id="mul-attempt">
+<text x="1345.0" y="660.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..1 per browser</text>
+</g>
+<g id="mul-attempt-q">
+<text x="1387.5" y="425.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+<g id="mul-source-support">
+<text x="1237.5" y="595.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">0..*</text>
+</g>
+<g id="mul-support-source">
+<text x="917.5" y="670.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">1</text>
+</g>
+</svg>

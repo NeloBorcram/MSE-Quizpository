@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1030" viewBox="0 0 1500 1030" role="img" aria-labelledby="title desc">
+<title id="title">06-components</title><desc id="desc">Architecture diagram. Editable source: 06-components.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="745,240 745,275" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="380,190 455,190 455,304 545,303.5" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="745,500 745,550" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="380,450 465,450 465,580 520,580" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="745,400 745,370" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="410,770 470,770 470,630 520,630" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="230,740 230,695 1000,695 1000,450 1050,450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="950,800 985,800 985,450 1050,450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="1270,240 1255,400" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="1450,190 1480,190 1480,600 1470,600" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#block)"/>
+<polyline points="149,140 149,115 1015,115 1015,575 1020,575" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="149,500 149,680 1005,680 1005,625 1020,625" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="1270,740 1245,650" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<g id="title">
+<text x="750.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | components and interfaces</text>
+</g>
+<g id="subtitle">
+<text x="750.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">Logical components map to modules/workflows. Dashed open arrows = uses; dashed hollow triangles = provides/realizes.</text>
+</g>
+<g id="study">
+<rect x="50.0" y="140.0" width="330.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="215.0" y="186.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Study UI</text>
+<text x="215.0" y="206.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">app.js + index.html</text>
+</g>
+<g id="contribute">
+<rect x="50.0" y="400.0" width="330.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="215.0" y="446.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Contribution UI</text>
+<text x="215.0" y="466.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">contribute.mjs + contribute.html</text>
+</g>
+<g id="core">
+<rect x="580.0" y="140.0" width="330.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="745.0" y="186.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Quiz Core</text>
+<text x="745.0" y="206.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">quiz-core.mjs</text>
+</g>
+<g id="delta">
+<rect x="580.0" y="400.0" width="330.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="745.0" y="446.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Contribution Core</text>
+<text x="745.0" y="466.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">contribution-core.mjs</text>
+</g>
+<g id="prepare">
+<rect x="50.0" y="740.0" width="360.0" height="120.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="230.0" y="786.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Prepare Workflow</text>
+<text x="230.0" y="806.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">process-submission.mjs</text>
+<text x="230.0" y="826.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">contribution-store.mjs</text>
+</g>
+<g id="approve">
+<rect x="570.0" y="740.0" width="380.0" height="120.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="760.0" y="786.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Approval Workflow</text>
+<text x="760.0" y="806.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">approval-policy.mjs</text>
+<text x="760.0" y="826.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">merge-approved-contribution.mjs</text>
+</g>
+<g id="build">
+<rect x="1100.0" y="740.0" width="340.0" height="120.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="1270.0" y="796.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«component» Build + Publish</text>
+<text x="1270.0" y="816.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">build.mjs + pages.yml</text>
+</g>
+<g id="api">
+<rect x="1050.0" y="400.0" width="410.0" height="100.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1255.0" y="446.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» GitHub REST API</text>
+<text x="1255.0" y="466.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">issues / git / PRs / statuses / dispatch</text>
+</g>
+<g id="host">
+<rect x="1090.0" y="140.0" width="360.0" height="100.0" rx="0" fill="#f3f5f8" stroke="#40536b" stroke-width="1.6"/>
+<text x="1270.0" y="186.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«external component» GitHub</text>
+<text x="1270.0" y="206.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">REST platform + Pages hosting</text>
+</g>
+<g id="iQuiz">
+<rect x="545.0" y="275.0" width="400.0" height="95.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="745.0" y="308.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» IQuizRules</text>
+<text x="745.0" y="328.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">normalizeCatalogue / isCorrect</text>
+<text x="745.0" y="348.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">filterQuestions / scoreSession</text>
+</g>
+<g id="iDelta">
+<rect x="520.0" y="550.0" width="450.0" height="100.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="745.0" y="586.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» IDeltaRules</text>
+<text x="745.0" y="606.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">previewContribution / packageContribution</text>
+<text x="745.0" y="626.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">fingerprint / validateCourse</text>
+</g>
+<g id="files">
+<rect x="1020.0" y="550.0" width="450.0" height="100.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1245.0" y="596.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">«interface» IStaticCatalogue</text>
+<text x="1245.0" y="616.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="16.0" fill="#172c46">data/catalogues.json + source-bank JSON</text>
+</g>
+<g id="label14">
+<text x="1277.5" y="697.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">generates / deploys</text>
+</g>
+<g id="label15">
+<text x="745.0" y="947.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Repository JSON files feed Build; GitHub events trigger Prepare and Approval. The component view shows dependencies; the sequence view shows when they are used.</text>
+</g>
+<g id="label16">
+<text x="745.0" y="1000.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Browser localStorage and file imports are Web APIs, not backend components. Study UI never loads the Contribution UI.</text>
+</g>
+</svg>

@@ -64,3 +64,7 @@ Start with [the authoring workflow](docs/catalogue-authoring.md) and [the JSON c
 Use the separate Contribute page to add a course, upload additional questions or propose a correction. Download the latest course bank first if editing a complete catalogue. Uploads become explicit deltas: missing questions are kept, old unchanged copies cannot overwrite newer corrections, and conflicting edits require a fresh export. Learning remains public and account-free.
 
 The first release uses GitHub sign-in on an attachment form. A bot prepares the PR; the owner reviews and approves before the contribution is merged and published. See [the workflow and maintainer guide](docs/contributions.md) and [the design decision](docs/adr/0002-reviewed-contributions.md). Download the self-contained authoring guide from the learning/contribution pages. Course discovery is configured in courses.json.
+
+## Architecture and modeling
+
+See [the architecture documentation](docs/architecture/README.md) for the current system, editable draw.io diagrams, model-to-code traceability and the Advanced Modeling homework integration method. The native models are checked in with SVG previews; `python scripts/architecture.py --check` verifies generated artifacts.

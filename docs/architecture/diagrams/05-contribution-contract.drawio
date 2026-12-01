@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="05-contribution-contract" name="PEATALE | contribution interface classes">
+    <mxGraphModel dx="1430" dy="1010" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1430" pageHeight="1010" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="PEATALE | contribution interface classes" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=25;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="18" width="1370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Data in transit, with implementation names. JSON envelope format = peatale-contribution-v1." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=15;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="30" y="60" width="1370" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="envelope" value="ContributionEnvelope&#10;---------------------------&#10;format: constant&#10;courseId: CourseId&#10;summary: String [10..2000]&#10;newCourse: CourseMetadata [0..1]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="140" width="400" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="op" value="Operation&#10;---------------------------&#10;action: add | correct&#10;question: Question" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="575" y="140" width="350" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="correct" value="Correction fields&#10;{action = correct}&#10;---------------------------&#10;baseHash: SHA256&#10;reason: String [10..*]&#10;evidence: String [0..1]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="140" width="330" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="question" value="Question&#10;---------------------------&#10;See domain model&#10;Full proposed entry" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="575" y="470" width="350" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="base" value="ContributionBase&#10;---------------------------&#10;courseId: CourseId&#10;revision: SHA256&#10;questionHashes: Map&lt;ID, SHA256&gt;" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="470" width="400" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="export" value="CourseExport&#10;---------------------------&#10;course: String&#10;questions: Question[1..*]&#10;contributionBase: ContributionBase" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="765" width="400" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="RevisionEntry&#10;---------------------------&#10;at: ISO timestamp&#10;author: GitHub login&#10;reason: String&#10;evidence: String&#10;previous: Question snapshot" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="470" width="330" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.35;entryX=0;entryY=0.5;" edge="1" parent="1" source="envelope" target="op">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label2" value="1" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="460" y="150" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="label3" value="1..1000" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="485" y="215" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=none;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.5;entryX=0;entryY=0.35;dashed=1;" edge="1" parent="1" source="op" target="correct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label5" value="conditional fields" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="920" y="290" width="170" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="op" target="question">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label7" value="1 proposed entry" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="720" y="370" width="180" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="export" target="base">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label9" value="1 baseline" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="270" y="685" width="130" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" value="" style="edgeStyle=none;rounded=0;html=0;endArrow=none;endFill=0;startArrow=diamond;startFill=1;strokeColor=#40536b;fontFamily=Helvetica;fontSize=14;exitX=1;exitY=0.7;entryX=0;entryY=0.4;" edge="1" parent="1" source="question" target="history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label11" value="0..* revisions" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="900" y="590" width="155" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="label12" value="A full edited export is converted into explicit operations. Missing entries never become delete operations. Server-generated revision entries retain the prior question without nested history." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="535" y="785" width="830" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="label13" value="Question content is validated independently on the server. baseHash must match the latest published question; browser validation is only an early check." style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=14;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="535" y="895" width="830" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="mul-op" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="755" y="290" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mul-question" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="755" y="435" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mul-history" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="930" y="530" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mul-base-export" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="205" y="730" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mul-base" value="1" style="text;fillColor=none;strokeColor=none;fontSize=14;whiteSpace=wrap;html=0;fontFamily=Helvetica;fontSize=17;fontColor=#172c46;strokeColor=#40536b;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="205" y="640" width="35" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

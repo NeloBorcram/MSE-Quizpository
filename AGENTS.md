@@ -18,3 +18,7 @@ To start a new independent agent session, give it this repository, the new lectu
 - Register permanent courses in courses.json. Do not hardcode a course list into the app.
 - Contribution uploads produce explicit additions/corrections, never full replacement or implicit deletion. Keep baseline checks, revision histories and owner approval intact.
 - Public submission workflows execute trusted main-branch code on JSON data only. Do not add checkout/execution of submitted code to a job with repository-write credentials.
+
+## Architecture models
+
+Current-state diagrams and the modeling method live in `docs/architecture/README.md`. For changes to goals, data contracts, approval behaviour or system boundaries, follow `docs/architecture/model-integration.md` and update the affected native `.drawio` models. Regenerate SVG previews and model-based acceptance specifications with `python scripts/architecture.py`; verify freshness with `python scripts/architecture.py --check`. Generated artifacts are separate from handwritten app code. Do not copy private lecture PDFs into the repository.

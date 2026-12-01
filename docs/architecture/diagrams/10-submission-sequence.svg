@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1530" viewBox="0 0 1540 1530" role="img" aria-labelledby="title desc">
+<title id="title">10-submission-sequence</title><desc id="desc">Architecture diagram. Editable source: 10-submission-sequence.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="135,200 135.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="390,200 390.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="665,200 665.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="945,200 945.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="1210,200 1210.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="1420,200 1420.5,1450" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5"/>
+<polyline points="135.5,280.5 390.5,280.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="390.5,385.5 135.5,385.5" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="135.5,490.5 390.5,490.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="390.5,595.5 135.5,595.5" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="135.5,700.5 665.5,700.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="665.5,805.5 945.5,805.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="945.5,910.5 665.5,910.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="665.5,1015.5 945.5,1015.5" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="945.5,1160.5 665.5,1160.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="1210.5,1265.5 665.5,1265.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<polyline points="665.5,1370.5 1420.5,1370.5" fill="none" stroke="#40536b" stroke-width="1.7" marker-end="url(#open)"/>
+<g id="title">
+<text x="770.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | sequence: successful contribution</text>
+</g>
+<g id="subtitle">
+<text x="770.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">One successful scenario from the activity. Time runs downward; workflow triggers are asynchronous messages.</text>
+</g>
+<g id="person">
+<rect x="35.0" y="135.0" width="200.0" height="65.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="135.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Contributor</text>
+</g>
+<g id="browser">
+<rect x="280.0" y="135.0" width="220.0" height="65.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="390.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Contribution UI</text>
+</g>
+<g id="github">
+<rect x="545.0" y="135.0" width="240.0" height="65.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="665.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">GitHub platform</text>
+</g>
+<g id="prepare">
+<rect x="825.0" y="135.0" width="240.0" height="65.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="945.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Prepare workflow</text>
+</g>
+<g id="owner">
+<rect x="1110.0" y="135.0" width="200.0" height="65.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="1210.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Maintainer</text>
+</g>
+<g id="release">
+<rect x="1315.0" y="135.0" width="210.0" height="65.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1420.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Approval + Pages</text>
+</g>
+<g id="label8">
+<text x="262.5" y="261.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Upload / edit question bank</text>
+</g>
+<g id="label10">
+<text x="262.5" y="366.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Preview explicit delta + checks</text>
+</g>
+<g id="label12">
+<text x="262.5" y="471.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Select changes; confirm consent</text>
+</g>
+<g id="label14">
+<text x="262.5" y="576.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Download prepared .txt file</text>
+</g>
+<g id="label16">
+<text x="400.0" y="681.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Sign in; attach file; open issue</text>
+</g>
+<g id="label18">
+<text x="805.0" y="786.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Issue opened event</text>
+</g>
+<g id="label20">
+<text x="805.0" y="891.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Read latest main registry / banks</text>
+</g>
+<g id="label22">
+<text x="805.0" y="996.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Current JSON and issue attachment</text>
+</g>
+<g id="label23">
+<text x="952.5" y="1079.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Prepare: validate delta; plan JSON-only changes; run</text>
+<text x="952.5" y="1096.5" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">trusted tests and build</text>
+</g>
+<g id="label25">
+<text x="805.0" y="1141.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Create PR; post success + issue link</text>
+</g>
+<g id="label27">
+<text x="937.5" y="1246.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Approve current PR revision</text>
+</g>
+<g id="label29">
+<text x="1042.5" y="1351.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="13.0" fill="#172c46">Review event → gate → merge → Pages dispatch</text>
+</g>
+<g id="label30">
+<text x="770.0" y="1495.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Release re-reads current PR/review/status/files. Merge uses the exact approved SHA; publishing requires a successful Pages deployment.</text>
+</g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="920" viewBox="0 0 1450 920" role="img" aria-labelledby="title desc">
+<title id="title">11-deployment</title><desc id="desc">Architecture diagram. Editable source: 11-deployment.drawio. See the accompanying architecture documentation for interpretation.</desc>
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#40536b" stroke-width="1.5"/></marker><marker id="block" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="white" stroke="#40536b"/></marker><marker id="diamond" viewBox="0 0 16 12" refX="15" refY="6" markerWidth="14" markerHeight="12" orient="auto-start-reverse"><path d="M1 6 L8 1 L15 6 L8 11 Z" fill="#40536b" stroke="#40536b"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g id="browsernode">
+<rect x="40.0" y="140.0" width="520.0" height="650.0" rx="0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>
+<text x="300.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«device» Student / contributor device</text>
+</g>
+<g id="ghnode">
+<rect x="650.0" y="140.0" width="760.0" height="650.0" rx="0" fill="#ffffff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1030.0" y="173.875" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«execution environment» GitHub platform</text>
+</g>
+<polyline points="510,253 720,250" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="90,286 65,286 65,600 90,600" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="300,330 300,375" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="964,580 964,485" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<polyline points="1330,622 1370,622 1370,270 1330,270" fill="none" stroke="#40536b" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#open)"/>
+<g id="title">
+<text x="725.0" y="45.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="25.0" fill="#172c46">PEATALE | deployment</text>
+</g>
+<g id="subtitle">
+<text x="725.0" y="85.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="15.0" fill="#172c46">UML deployment overview. All application hosting is static; contributions use GitHub-hosted workflows, not an always-on API.</text>
+</g>
+<g id="browser">
+<rect x="90.0" y="220.0" width="420.0" height="110.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="300.0" y="270.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«execution environment» Browser</text>
+<text x="300.0" y="292.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Study UI / Contribution UI</text>
+</g>
+<g id="storage">
+<rect x="90.0" y="540.0" width="420.0" height="120.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="300.0" y="585.125" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«artifact» localStorage</text>
+<text x="300.0" y="606.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Progress + preferences</text>
+<text x="300.0" y="627.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">scoped to browser origin</text>
+</g>
+<g id="localfile">
+<rect x="90.0" y="375.0" width="420.0" height="100.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="300.0" y="420.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«artifact» Local JSON / prepared .txt</text>
+<text x="300.0" y="442.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">imports and downloads</text>
+</g>
+<g id="pages">
+<rect x="720.0" y="220.0" width="610.0" height="100.0" rx="0" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>
+<text x="1025.0" y="265.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«execution environment» GitHub Pages</text>
+<text x="1025.0" y="287.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Static HTML / JS / CSS / data JSON</text>
+</g>
+<g id="repo">
+<rect x="720.0" y="385.0" width="610.0" height="100.0" rx="0" fill="#fff5dc" stroke="#40536b" stroke-width="1.6"/>
+<text x="1025.0" y="430.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«artifact» Git repository</text>
+<text x="1025.0" y="452.0" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Registry / source banks / workflows / docs</text>
+</g>
+<g id="runner">
+<rect x="720.0" y="580.0" width="610.0" height="140.0" rx="0" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
+<text x="1025.0" y="635.125" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">«execution environment» Actions runner</text>
+<text x="1025.0" y="656.375" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Trusted main code + ephemeral GITHUB_TOKEN</text>
+<text x="1025.0" y="677.625" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Prepare / approval / build / deploy jobs</text>
+</g>
+<g id="label2">
+<text x="647.5" y="222.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">HTTPS: static app + JSON</text>
+</g>
+<g id="label6">
+<text x="900.0" y="537.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Checkout / GitHub REST</text>
+</g>
+<g id="label8">
+<text x="1222.5" y="542.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">Deploy static artifact</text>
+</g>
+<g id="label9">
+<text x="725.0" y="840.25" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">GitHub Issues / PR UI handles sign-in, attachments and review. GitHub platform persistence holds proposals, reviews and repository history.</text>
+</g>
+<g id="label10">
+<text x="725.0" y="887.75" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="14.0" fill="#172c46">No database, PDF-serving backend or student authentication service. Hosting origin matters: HTTP and HTTPS do not share localStorage.</text>
+</g>
+</svg>
