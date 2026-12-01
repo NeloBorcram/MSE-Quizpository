@@ -26,7 +26,7 @@
         <mxCell id="start" value="" style="ellipse;fillColor=#243247;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;fillColor=#243247;" vertex="1" parent="1">
           <mxGeometry x="185" y="195" width="24" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="choose" value="Choose filters and mode;&#10;start a non-empty session" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="choose" value="Set filters or shared URL;&#10;validate settings;&#10;start a non-empty session" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf6ef;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">
           <mxGeometry x="70" y="250" width="270" height="80" as="geometry" />
         </mxCell>
         <mxCell id="show" value="Display current question" style="rounded=1;arcSize=15;whiteSpace=wrap;html=0;fillColor=#eaf2ff;strokeColor=#40536b;fontColor=#172c46;fontFamily=Helvetica;fontSize=17;align=center;verticalAlign=middle;" vertex="1" parent="1">

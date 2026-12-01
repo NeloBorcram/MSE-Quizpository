@@ -39,7 +39,7 @@ for (const course of registry.courses) {
   courses.push({ id: course.id, title: course.title, description: course.description ?? '', chapters: course.chapters ?? [], topics: course.topics ?? [], questionCount: rows.length, download: `${course.id}/catalogue.json`, coverage: coverage(course, rows) });
 }
 const combined = mergeCatalogues(normalized);
-for (const name of ['index.html', 'styles.css', 'themes.css', 'theme.js', 'app.js', 'i18n.mjs', 'quiz-core.mjs', 'catalogue-template.json', 'pea-tale.svg', 'favicon.svg', 'staticwebapp.config.json', 'contribution-core.mjs', 'contribute.html', 'contribute.mjs', 'contribute.css']) await copyFile(path.join(app, name), path.join(output, name));
+for (const name of ['index.html', 'styles.css', 'themes.css', 'theme.js', 'app.js', 'i18n.mjs', 'quiz-core.mjs', 'share-setup.mjs', 'catalogue-template.json', 'pea-tale.svg', 'favicon.svg', 'staticwebapp.config.json', 'contribution-core.mjs', 'contribute.html', 'contribute.mjs', 'contribute.css']) await copyFile(path.join(app, name), path.join(output, name));
 let guide = await readFile(path.join(repo, 'docs/CREATE_A_COURSE.md'), 'utf8');
 for (const name of ['catalogue-authoring.md', 'question-bank-format.md']) guide += `\n\n---\n\n${await readFile(path.join(repo, 'docs', name), 'utf8')}`;
 await writeFile(path.join(output, 'CREATE_A_COURSE.md'), guide);

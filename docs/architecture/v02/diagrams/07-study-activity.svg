@@ -40,8 +40,9 @@
 </g>
 <g id="choose">
 <rect x="70.0" y="250.0" width="270.0" height="80.0" rx="12" fill="#eaf6ef" stroke="#40536b" stroke-width="1.6"/>
-<text x="205.0" y="285.75" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Choose filters and mode;</text>
-<text x="205.0" y="307.0" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">start a non-empty session</text>
+<text x="205.0" y="275.125" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">Set filters or shared URL;</text>
+<text x="205.0" y="296.375" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">validate settings;</text>
+<text x="205.0" y="317.625" text-anchor="middle" paint-order="stroke" stroke="none" stroke-width="3" stroke-linejoin="round" font-family="Arial, Helvetica, sans-serif" font-size="17.0" fill="#172c46">start a non-empty session</text>
 </g>
 <g id="show">
 <rect x="610.0" y="355.0" width="330.0" height="75.0" rx="12" fill="#eaf2ff" stroke="#40536b" stroke-width="1.6"/>

@@ -14,3 +14,7 @@
 .subtle-toggle{font-size:.75rem;color:var(--muted);gap:8px;margin-top:8px}.subtle-toggle input{width:16px;height:16px}
 
 .check-row:has(input:disabled) { opacity: .5; cursor: not-allowed; }
+
+.share-settings { margin-top: 1rem; font-size: .9rem; }
+.share-settings summary { cursor: pointer; }
+.share-settings input { width: 100%; margin-top: .75rem; }
