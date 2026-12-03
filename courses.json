@@ -78,6 +78,33 @@
         }
       ],
       "comprehensive": "question-banks/usat/usat_quiz_bank_comprehensive.json"
+    },
+    {
+      "id": "rait",
+      "title": "Rechtliche Aspekte der Informatik",
+      "description": "Digitales Urheberrecht, Datenschutzrecht und Vertragsrecht.",
+      "chapters": [
+        {
+          "id": "Digitales Urheberrecht",
+          "title": "Digitales Urheberrecht"
+        },
+        {
+          "id": "Datenschutzrecht",
+          "title": "Datenschutzrecht"
+        },
+        {
+          "id": "Vertragsrecht",
+          "title": "Vertragsrecht"
+        }
+      ],
+      "topics": [],
+      "banks": [
+        {
+          "kind": "verified",
+          "file": "question-banks/rait/rait_quiz_bank_verified.json"
+        }
+      ],
+      "comprehensive": "question-banks/rait/rait_quiz_bank_comprehensive.json"
     }
   ]
 }

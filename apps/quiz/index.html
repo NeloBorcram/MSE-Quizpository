@@ -4,7 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#142b28">
-  <meta name="description" content="Practise with your lecture questions, learn concepts and review mistakes.">
+  <meta name="description" content="A pea tale... Practise with your lecture questions, learn concepts and review mistakes.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PEATALE · Quizpository">
+  <meta property="og:description" content="A pea tale... Practise with your lecture questions, learn concepts and review mistakes.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PEATALE · Quizpository">
+  <meta name="twitter:description" content="A pea tale... Practise with your lecture questions, learn concepts and review mistakes.">
+  <style>
+    .intro-tagline { position: relative; top: -1.65rem; height: 0; color: var(--muted); font-size: .95rem; }
+  </style>
   <title>PEATALE · Quizpository</title>
   <script src="./theme.js"></script>
   <link rel="icon" href="./pea-tale.svg?v=1" type="image/svg+xml" sizes="any">
@@ -16,7 +25,7 @@
   <header class="site-header"><a class="brand" href="./" data-i18n-aria="home" aria-label="Quizpository home"><span class="brand-mark" aria-hidden="true"><img src="./pea-tale.svg" width="42" height="42" alt=""></span><span>Quizpository<small>MSE · Master Software Engineering</small></span></a><div class="header-controls"><select id="language-select" aria-label="Interface language" data-i18n-aria="language"><option value="en">EN</option><option value="de">DE</option></select><div class="theme-picker" role="group" data-i18n-aria="theme" aria-label="Theme"><button type="button" data-theme-choice="light" aria-pressed="true" data-i18n="light">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="dark">Dark</button><button type="button" data-theme-choice="neon" aria-pressed="false" data-i18n="neon">Neon</button></div></div></header>
   <main id="main">
     <section id="setup-view" class="setup-layout" aria-labelledby="welcome-title">
-      <div class="intro"><span class="eyebrow">P.E.A.T.A.L.E.</span><h1 id="welcome-title" class="expanded-title">Practice Exams And Tests Accelerate Learning Effectively</h1><p class="lead" data-i18n="intro">Choose your material. Practise at your own pace.</p><div class="stat-strip"><div><strong id="total-count">…</strong><span data-i18n="totalQuestions">questions in the catalogue</span></div><div><strong id="verified-count">…</strong><span data-i18n="verifiedQuestions">verified questions</span></div><div><strong id="class-count">…</strong><span data-i18n="chapters">chapters to explore</span></div></div><p class="privacy-note" data-i18n="privacy">Your progress stays in this browser. No account needed.</p></div>
+      <div class="intro"><p class="intro-tagline" data-i18n="introTagline">A pea tale...</p><span class="eyebrow">P.E.A.T.A.L.E.</span><h1 id="welcome-title" class="expanded-title">Practice Exams And Tests Accelerate Learning Effectively</h1><p class="lead" data-i18n="intro">Choose your material. Practise at your own pace.</p><div class="stat-strip"><div><strong id="total-count">…</strong><span data-i18n="totalQuestions">questions in the catalogue</span></div><div><strong id="verified-count">…</strong><span data-i18n="verifiedQuestions">verified questions</span></div><div><strong id="class-count">…</strong><span data-i18n="chapters">chapters to explore</span></div></div><p class="privacy-note" data-i18n="privacy">Your progress stays in this browser. No account needed.</p></div>
       <section class="setup-card" data-i18n-aria="setupLabel" aria-label="Set up a study session"><div class="card-top"><span class="eyebrow" data-i18n="nextRound">YOUR NEXT ROUND</span><span class="round-tag">01 / Start</span></div>
         <div class="mode-picker" role="group" data-i18n-aria="modeLabel" aria-label="Mode"><button type="button" class="mode-button active" data-mode="practice" aria-pressed="true"><strong data-i18n="practice">Learn</strong><span data-i18n="practiceDescription">Feedback after each answer</span></button><button type="button" class="mode-button" data-mode="exam" aria-pressed="false"><strong data-i18n="exam">Exam</strong><span data-i18n="examDescription">Results at the end</span></button></div>
         <div class="field-grid"><label><span data-i18n="lecture">Course</span><select id="course-filter"><option value="" data-i18n="allLectures">All courses</option></select></label><label><span data-i18n="chapter">Chapter</span><select id="class-filter"><option value="" data-i18n="allChapters">All chapters</option></select></label></div>

@@ -1,0 +1,961 @@
+{
+  "title": "RAIT · Rechtliche Aspekte der Informatik",
+  "schemaVersion": "1.3",
+  "course": "Rechtliche Aspekte der Informatik",
+  "bankId": "rait-verified",
+  "catalogueType": "verified",
+  "source": {
+    "description": "Alle im Chat erfassten RAIT-Quizfragen aus drei Kapiteln. Umgereihte Antworten wurden dedupliziert.",
+    "answerBasis": "Mit Vorlesungsunterlagen abgeglichen; bei einzelnen Punkten wurden Gesetz und Behördenquellen ergänzend geprüft. Kein vollständiger offizieller Lösungsschlüssel vorgelegt.",
+    "chapterCounts": {
+      "Digitales Urheberrecht": 8,
+      "Datenschutzrecht": 6,
+      "Vertragsrecht": 5
+    },
+    "scope": "Beobachtete Fragen; Umfang des gesamten Hochschul-Fragenpools unbekannt."
+  },
+  "questionStatusDefinitions": {
+    "verified": "In der RAIT-Selbstüberprüfung beobachtet. Der Status beschreibt die Herkunft der Frage."
+  },
+  "questions": [
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q001",
+      "topic": "Vermittlerhaftung",
+      "question": "Geben Sie die korrekte Variante an: Anbieter großer Online-Plattformen…",
+      "options": {
+        "a": "… unterliegen keiner besonderen behördlichen Kontrolle im Hinblick auf das Urheberrecht.",
+        "b": "… haften auch für Zurverfügungstellungen ihrer Nutzer.",
+        "c": "… betreiben zu Recht Overblocking.",
+        "d": "… müssen nur die eigenen Nutzungshandlungen lizenzieren."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "explanation": "Verschafft die Plattform öffentlichen Zugang zu geschützten Nutzer-Uploads, kann sie für diese Zurverfügungstellung haften. Es gibt eine behördliche Aufsicht, die auch systematisches Overblocking erfasst.",
+      "studyPriorityRationale": "Die Verantwortlichkeit für Nutzer-Uploads ist eine zentrale Abgrenzung bei der Vermittlerhaftung.",
+      "hint": {
+        "text": "Es gibt eine behördliche Kontrolle, die sich aber nach dem Ort der Niederlassung richtet",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            12
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Bei großen Online-Plattformen kann der öffentliche Zugang zu einem Nutzer-Upload eine urheberrechtlich relevante Handlung der Plattform selbst sein. Macht eine Videoplattform beispielsweise einen hochgeladenen Film öffentlich abrufbar, braucht sie für diese Nutzung grundsätzlich eine Erlaubnis. Bei der Entfernung rechtswidriger Inhalte können auch erlaubte Inhalte wie Parodien gesperrt werden. Ein Beschwerdeverfahren gibt Nutzern die Möglichkeit, eine solche Sperre überprüfen zu lassen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            12
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q002",
+      "topic": "Öffentliche Wiedergabe",
+      "question": "Geben Sie die korrekte Variante an: Der Begriff der öffentlichen Wiedergabe im Unionsrecht…",
+      "options": {
+        "a": "… umfasst das Verbreitungsrecht.",
+        "b": "… umfasst das Vervielfältigungsrecht.",
+        "c": "… betrifft das Urheberrecht nur am Rande.",
+        "d": "… umfasst das Zurverfügungstellungsrecht."
+      },
+      "correctAnswer": "d",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "explanation": "Öffentliche Wiedergabe erfasst das öffentliche Bereitstellen eines Werks zum Abruf an einem Ort und zu einer Zeit nach Wahl des Publikums. Vervielfältigung und Verbreitung sind eigenständige Rechte.",
+      "studyPriorityRationale": "Die Unterscheidung zwischen zeitgleicher Sendung und Abruf auf Nachfrage ist eine Grundlage für die Einordnung digitaler Nutzung.",
+      "hint": {
+        "text": "Maßgeblich ist, dass der Werkkonsum nur so lange und nur insofern möglich ist, als die Sendung gerade läuft.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            9
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Öffentliche Wiedergabe ist im EU-Urheberrecht ein Oberbegriff für Handlungen, die einem Publikum Zugang zu einem Werk verschaffen. Beim Abruf auf Nachfrage wählt jede Person Ort und Zeitpunkt selbst, etwa bei einem öffentlich angebotenen Video in einer Mediathek. Ein reiner Livestream ist an den Zeitpunkt der laufenden Übertragung gebunden. Die Frage, wer den Abrufzeitpunkt bestimmt, hilft dabei, Zurverfügungstellung und Sendung einzuordnen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            9
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q003",
+      "topic": "Schlichte Datenbanken",
+      "question": "Welche Aussage zu schlichten Datenbanken ist falsch?",
+      "options": {
+        "a": "An ihnen kann ein Schutzrecht sui generis bestehen.",
+        "b": "Ihr Schutz ist auf 15 Jahre begrenzt.",
+        "c": "Mittel, die zur Erzeugung der Daten aufgewendet wurden, sind für die Ermittlung der Schutzfähigkeit zu berücksichtigen.",
+        "d": "Voraussetzung für den Schutz als schlichte Datenbank ist eine wesentliche Investition."
+      },
+      "correctAnswer": "c",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "explanation": "Für das Schutzrecht zählen wesentliche Investitionen in die Beschaffung, Überprüfung oder Darstellung der Daten. Aufwendungen für die Erzeugung der Daten bleiben außer Betracht.",
+      "studyPriorityRationale": "Die Abgrenzung zwischen Datenerzeugung und Datenbeschaffung bestimmt, welche Investitionen den Schutz begründen können.",
+      "hint": {
+        "text": "Als Investition gelten erhebliche menschliche, technische oder finanzielle Mittel",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            19
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Das Schutzrecht eigener Art (sui generis) schützt die wesentliche Investition in eine Datenbank. Dafür können der Aufwand für das Sammeln vorhandener Daten, ihre Qualitätskontrolle und ihre systematische Aufbereitung zählen. Wer beispielsweise Kosten für das Erstellen neuer Messwerte und für das spätere Prüfen und Ordnen bereits vorhandener Messwerte hat, betrachtet diese Ausgaben getrennt. Für den Datenbankschutz können in diesem Beispiel die Prüf- und Aufbereitungskosten zählen, sofern die Investition wesentlich ist.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            19
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "answerNote": "Die Antwort zur Schutzdauer ist als Grundregel zu lesen. Eine nach Art oder Umfang wesentliche Änderung kann bei einer wesentlichen Neuinvestition eine eigene Schutzfrist auslösen.",
+      "additionalSources": [
+        {
+          "title": "§ 76d UrhG: Neuinvestition und Schutzdauer",
+          "url": "https://ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=76d"
+        }
+      ]
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "qualified_lecture_and_technical_review",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q004",
+      "topic": "Datenbankwerke",
+      "question": "Welche Aussage zu Datenbankwerken ist korrekt?",
+      "options": {
+        "a": "Sie können nicht im Rahmen der Privatkopie genutzt werden.",
+        "b": "Sie müssen auf einer methodischen Anordnung unabhängiger Elemente beruhen.",
+        "c": "Sie können bestimmungsgemäß genutzt werden, wobei der jeweilige Vertrag in diesem Fall irrelevant ist, weil dieses Recht unverzichtbar ist.",
+        "d": "Sie sind nur geschützt, wenn es eine wesentliche Investition dazu gegeben hat."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          18
+        ]
+      },
+      "explanation": "B ist die beabsichtigte Antwort. § 40f UrhG lässt eine systematische oder methodische Anordnung einzeln zugänglicher, unabhängiger Elemente zu. Der Werkschutz erfordert zusätzlich eine eigentümliche Auswahl oder Anordnung.",
+      "studyPriorityRationale": "Die gesetzlichen Voraussetzungen eines Datenbankwerks erklären die Abgrenzung zum Investitionsschutz.",
+      "hint": {
+        "text": "der Schutz des Datenbankwerks dementsprechend nur in der Auswahl/Anordnung besteht.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            18
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Eine Datenbank ordnet unabhängige, einzeln zugängliche Elemente nach einem System oder einer Methode. Für den Schutz als Datenbankwerk muss die Auswahl oder Anordnung eine eigentümliche geistige Schöpfung sein. Eine individuell kuratierte Sammlung kann diese Voraussetzung erfüllen, während eine bloß alphabetische Anordnung für sich genommen keine eigentümliche Anordnung begründet. Der Aufwand für die Erstellung spielt beim Werkschutz keine Rolle und ist für einen möglichen Investitionsschutz gesondert zu prüfen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            18
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "answerNote": "B ist verkürzt: Das Gesetz nennt ausdrücklich eine systematische oder methodische Anordnung. Ein offizieller Lösungsschlüssel liegt nicht vor."
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q005",
+      "topic": "Verwertungsrechte und Rechtsdurchsetzung",
+      "question": "Welches der folgenden ist kein Verwertungsrecht?",
+      "options": {
+        "a": "Vervielfältigungsrecht",
+        "b": "Senderecht",
+        "c": "Verbreitungsrecht",
+        "d": "Auskunftsrecht"
+      },
+      "correctAnswer": "d",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          6,
+          11
+        ]
+      },
+      "explanation": "Vervielfältigung, Sendung und Verbreitung sind dem Urheber vorbehaltene Nutzungsarten. Der Auskunftsanspruch dient der Rechtsdurchsetzung.",
+      "studyPriorityRationale": "Die Abgrenzung von Ausschließlichkeitsrechten und Ansprüchen bei Verletzungen gehört zu den Grundlagen.",
+      "hint": {
+        "text": "Ergänzend bestehen Ansprüche auf Auskunft, Rechnungslegung und Urteilsveröffentlichung.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            11
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Verwertungsrechte geben dem Urheber die Kontrolle über bestimmte Nutzungen seines Werks. Wer beispielsweise einen Roman nachdruckt, berührt das Vervielfältigungsrecht. Wird ein Ausschließlichkeitsrecht verletzt, können Ansprüche zur Rechtsdurchsetzung hinzukommen. Ein Auskunftsanspruch kann unter gesetzlichen Voraussetzungen helfen, die Herkunft oder Vertriebswege rechtsverletzender Exemplare zu ermitteln.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            6,
+            11
+          ]
+        },
+        "kind": "lecture_summary",
+        "additionalSources": [
+          {
+            "title": "§ 87b UrhG",
+            "url": "https://ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=87b",
+            "scope": "Auskunft über Ursprung und Vertriebswege"
+          }
+        ]
+      }
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q006",
+      "topic": "Schutz von Computerprogrammen",
+      "question": "Welche der folgenden Aussagen über den urheberrechtlichen Schutz von Computerprogrammen ist falsch?",
+      "options": {
+        "a": "Computerprogramme können als Werke der Literatur geschützt sein.",
+        "b": "Es besteht parallel zum Schutz als Werk auch ein Leistungsschutzrecht für Computerprogramme.",
+        "c": "Die hinter dem Programm stehende Idee ist nicht urheberrechtlich geschützt.",
+        "d": "Der Quellcode kann urheberrechtlich geschützt sein."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          4,
+          14
+        ]
+      },
+      "explanation": "Für das Computerprogramm als solches sieht das UrhG kein paralleles Leistungsschutzrecht vor. Ein originelles Programm kann als Werk der Literatur geschützt sein. Der Schutz erfasst die konkrete Ausdrucksform, etwa den Quellcode, und erstreckt sich nicht auf die zugrunde liegende Idee.",
+      "studyPriorityRationale": "Die Abgrenzung zwischen schutzfähiger Ausdrucksform und freier Idee ist für den Softwareschutz grundlegend.",
+      "hint": {
+        "text": "Ebenso wenig die Ideen und Grundsätze an sich, die irgendeinem Element des Programms zugrunde liegen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            14
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Ein Computerprogramm kann als Werk der Literatur geschützt sein, wenn es eine eigentümliche geistige Schöpfung ist. Geschützt werden konkrete Ausdrucksformen wie Quellcode und Objektcode. Entwickeln zwei Personen unabhängig voneinander Programme mit derselben Funktion, bleibt die Idee hinter der Funktion für beide nutzbar. Dagegen kann die Übernahme des konkret geschriebenen Codes das Urheberrecht berühren. Für das Computerprogramm selbst gibt es keinen zusätzlichen Leistungsschutz.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            4,
+            14
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q007",
+      "topic": "Grundlagen und europäische Richtlinien",
+      "question": "Welche Aussage über das österreichische Urheberrecht ist korrekt?",
+      "options": {
+        "a": "Es besteht für jedes Werk parallel auch ein Leistungsschutzrecht.",
+        "b": "Es ist seit 1936 unverändert.",
+        "c": "Es schützt exklusiv Werke.",
+        "d": "Es wird stark durch europäische Richtlinien beeinflusst."
+      },
+      "correctAnswer": "d",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "explanation": "Europäische Richtlinien werden in österreichisches Recht umgesetzt und haben zu Änderungen des Urheberrechtsgesetzes geführt. Es regelt sowohl den Werkschutz als auch Leistungsschutzrechte für bestimmte Schutzgegenstände.",
+      "studyPriorityRationale": "Das Zusammenspiel von österreichischem Recht und EU-Richtlinien erklärt die Herkunft vieler digitaler Schutzregeln.",
+      "hint": {
+        "text": "europäische Richtlinien gibt, die in nationales Recht umzusetzen sind",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            4
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Das österreichische Urheberrechtsgesetz regelt den Schutz von Werken und weitere Schutzrechte. EU-Richtlinien geben gemeinsame Vorgaben vor, die Österreich in nationales Recht umsetzt. Deshalb können neue europäische Vorgaben dazu führen, dass das österreichische Gesetz geändert oder ergänzt wird. Der Schutz von Computerprogrammen ist ein Beispiel für Regeln, die auf einer solchen Richtlinie beruhen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            4
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "chapter": "Digitales Urheberrecht",
+      "chapterTitle": "Digitales Urheberrecht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Selbstüberprüfung digitales Urheberrecht · Screenshot",
+      "answerVerification": "verified_against_slides",
+      "studyPriority": "core",
+      "id": "RAIT-URH-Q008",
+      "topic": "Vervielfältigungsrecht",
+      "question": "Welche der folgenden Handlungen greift in das Vervielfältigungsrecht ein?",
+      "options": {
+        "a": "Das Setzen eines Links auf einen im Internet frei abrufbaren Inhalt.",
+        "b": "Das Herunterladen einer Datei.",
+        "c": "Das Bereithalten einer Downloadmöglichkeit.",
+        "d": "Das Angebot zum Streamen eines Films."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Digitales Urheberrecht - Skript.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "explanation": "Beim Download eines geschützten Werks entsteht eine Kopie. Ein bloßer Link erzeugt keine Kopie. Das öffentliche Bereithalten per Download oder On-Demand-Stream betrifft als Angebot das Zurverfügungstellungsrecht.",
+      "studyPriorityRationale": "Die Abgrenzung von Kopie und öffentlichem Abruf ist bei digitalen Nutzungen grundlegend.",
+      "hint": {
+        "text": "Auch Zwischenspeicherungen sind Vervielfältigungen.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            7
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Das Vervielfältigungsrecht erfasst das Herstellen einer Kopie eines geschützten Werks. Lädt jemand ein geschütztes Foto herunter, entsteht eine Kopie auf dem Gerät. Bietet eine Website das Foto öffentlich zum Abruf an, betrifft dieses Angebot das Zurverfügungstellungsrecht. In demselben Vorgang können verschiedene Rechte betroffen sein, etwa wenn der Anbieter zuvor eine Kopie auf seinem Server speichert. Ob eine Kopie erlaubt ist, richtet sich nach einer Lizenz oder einer gesetzlichen Ausnahme.",
+        "source": {
+          "file": "Digitales Urheberrecht - Skript.pdf",
+          "pages": [
+            7,
+            9
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-DSR-Q001",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Einwilligung",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen zur Einwilligung in die Verarbeitung personenbezogener Daten ist richtig?",
+      "options": {
+        "a": "Eine Einwilligung kann auch durch Stillschweigen wirksam erteilt werden.",
+        "b": "Eine Einwilligung muss freiwillig, informiert und eindeutig erfolgen.",
+        "c": "Eine einmal erteilte Einwilligung kann nicht mehr widerrufen werden.",
+        "d": "Eine Einwilligung ist bei jeder Verarbeitung personenbezogener Daten zwingend erforderlich."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "explanation": "Eine wirksame Einwilligung setzt eine freiwillige, informierte und eindeutige Zustimmung voraus. Stillschweigen genügt nicht. Die Einwilligung ist jederzeit widerrufbar und ist eine von mehreren möglichen Rechtsgrundlagen.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Rechtsgrundlagen und die Anforderungen an die Einwilligung gehören zu den Grundlagen der DSGVO.",
+      "hint": {
+        "text": "Die Einwilligung muss eindeutig erfolgen, dh nicht durch Stillschweigen oder vorangekreuzte Checkboxen.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            18
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Mit einer Einwilligung erlaubt eine Person die Verarbeitung ihrer personenbezogenen Daten für einen bestimmten Zweck. Dazu muss sie vorab verstehen, worin sie einwilligt, frei entscheiden und eindeutig zustimmen. Bei einem freiwilligen Newsletter kann sie beispielsweise ein zunächst leeres Kästchen selbst ankreuzen, nachdem ihr der Zweck erklärt wurde. Sie kann die Einwilligung später widerrufen. Für Daten, die zur Vertragserfüllung erforderlich sind, kann die Vertragserfüllung eine eigene Rechtsgrundlage sein.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            17,
+            18
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-DSR-Q002",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Data Breach",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Unter welcher Voraussetzung muss ein Verantwortlicher eine Verletzung des Schutzes personenbezogener Daten der zuständigen Aufsichtsbehörde (in Österreich: Datenschutzbehörde) grundsätzlich melden?",
+      "options": {
+        "a": "Wenn die Datenschutzverletzung voraussichtlich zu einem Risiko für die Rechte und Freiheiten natürlicher Personen führt.",
+        "b": "Nur wenn die betroffenen Personen ausdrücklich eine Meldung verlangen.",
+        "c": "Nur wenn mindestens 300 Personen betroffen sind.",
+        "d": "Bei jeder Datenschutzverletzung, unabhängig davon, ob ein Risiko besteht."
+      },
+      "correctAnswer": "a",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          30
+        ]
+      },
+      "explanation": "Nach Art. 33 DSGVO ist der Vorfall grundsätzlich unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden zu melden. Die Ausnahme greift, wenn ein Risiko für die Rechte und Freiheiten natürlicher Personen voraussichtlich ausbleibt.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Risikoschwellen bestimmen, wer bei einer Datenschutzverletzung informiert werden muss.",
+      "hint": {
+        "text": "an die zuständige Aufsichtsbehörde unverzüglich ab Bekanntwerden und möglichst binnen 72 Stunden",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            30
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Nach einer Datenschutzverletzung beurteilt der Verantwortliche, welches Risiko für die betroffenen Menschen entsteht. Führt der Vorfall voraussichtlich zu einem Risiko, meldet er ihn unverzüglich und möglichst innerhalb von 72 Stunden nach Bekanntwerden an die Aufsichtsbehörde. Bei einem voraussichtlich hohen Risiko sind grundsätzlich auch die betroffenen Personen unverzüglich zu informieren. Können etwa offengelegte Daten für Identitätsdiebstahl genutzt werden, kann das ein hohes Risiko begründen.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            30
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "answerNote": "Das Skript enthält bei der Ausnahme von der Behördenmeldung auf S. 30 eine doppelte Verneinung. Maßgeblich ist Art. 33 Abs. 1 DSGVO.",
+      "additionalSources": [
+        {
+          "title": "Österreichische Datenschutzbehörde · Data-Breach-Verfahren",
+          "url": "https://dsb.gv.at/ueber-die-datenschutzbehoerde/data-breach-verfahren",
+          "scope": "Meldepflicht und Benachrichtigung nach Art. 33 und 34 DSGVO"
+        }
+      ]
+    },
+    {
+      "id": "RAIT-DSR-Q003",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Pseudonymisierung",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen zur Pseudonymisierung personenbezogener Daten ist richtig?",
+      "options": {
+        "a": "Pseudonymisierte Daten gelten grundsätzlich nicht mehr als personenbezogene Daten.",
+        "b": "Bei der Pseudonymisierung werden sämtliche personenbezogenen Daten unwiderruflich gelöscht.",
+        "c": "Pseudonymisierte Daten können ohne zusätzliche Informationen nicht mehr einer bestimmten Person zugeordnet werden.",
+        "d": "Pseudonymisierung ist nur bei Gesundheitsdaten zulässig."
+      },
+      "correctAnswer": "c",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "explanation": "Für die Zuordnung zu einer bestimmten Person sind zusätzliche Informationen nötig. Solange die Zuordnung mithilfe dieser Informationen möglich bleibt, handelt es sich für die Stelle mit Zugriff darauf weiterhin um personenbezogene Daten.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Unterscheidung zwischen Pseudonymisierung und Anonymisierung hilft zu beurteilen, wann Daten weiterhin personenbezogen sind.",
+      "hint": {
+        "text": "Dagegen Anonymisierung: Endgültige Entfernung des Personenbezugs",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            10
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Pseudonymisierung trennt einen Datensatz von den Informationen, die ihn einer Person zuordnen. In einer Befragung kann etwa eine Teilnehmernummer den Namen ersetzen, während die Zuordnungsliste getrennt und zugriffsgeschützt aufbewahrt wird. Wer über diese Liste verfügt, kann die Antworten weiterhin einer Person zuordnen und muss sie als personenbezogene Daten behandeln. Bei einer Anonymisierung wird der Personenbezug so entfernt, dass eine Zuordnung mit vernünftigerweise einsetzbaren Mitteln nicht mehr möglich ist.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            10
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-DSR-Q004",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Sachlicher Anwendungsbereich",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Datenverarbeitungen fällt grundsätzlich unter die DSGVO?",
+      "options": {
+        "a": "Eine Privatperson führt ausschließlich für persönliche Zwecke ein digitales Adressbuch.",
+        "b": "Ein Unternehmen speichert die E-Mail-Adressen seiner Kunden in einer Datenbank.",
+        "c": "Ein Gericht verarbeitet Daten ausschließlich im Rahmen der Strafverfolgung.",
+        "d": "Ein Unternehmen verarbeitet ausschließlich vollständig anonymisierte Daten."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          6,
+          10
+        ]
+      },
+      "explanation": "Das Unternehmen speichert personenbezogene Kontaktdaten automatisiert zu geschäftlichen Zwecken. Für rein persönliche Tätigkeiten und die Strafverfolgung durch zuständige Behörden gelten Ausnahmen. Vollständig anonymisierte Daten haben keinen Personenbezug.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Der sachliche Anwendungsbereich entscheidet, ob die DSGVO für einen Vorgang gilt.",
+      "hint": {
+        "text": "ganz oder teilweise automatisierte Verarbeitung personenbezogener Daten",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            6
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Für den sachlichen Anwendungsbereich der Datenschutz-Grundverordnung (DSGVO) prüft man zuerst, ob sich die Daten auf identifizierte oder identifizierbare Personen beziehen. Die Verordnung erfasst grundsätzlich die automatisierte Verarbeitung solcher Daten und auch Papierunterlagen, die in einem Dateisystem abgelegt sind oder werden sollen. Entscheidend ist zudem der Zweck: Ein ausschließlich privates Adressbuch fällt unter die Haushaltsausnahme, eine geschäftliche Kundenliste grundsätzlich unter die DSGVO. Für die Verarbeitung durch zuständige Behörden zur Strafverfolgung gelten eigene Datenschutzvorschriften.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            6,
+            10
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-DSR-Q005",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Speicherbegrenzung",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welcher der folgenden Grundsätze verlangt, dass personenbezogene Daten nur so lange gespeichert werden, wie es für den Verarbeitungszweck erforderlich ist?",
+      "options": {
+        "a": "Richtigkeit",
+        "b": "Speicherbegrenzung",
+        "c": "Zweckbindung",
+        "d": "Datenminimierung"
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "explanation": "Die Speicherbegrenzung betrifft die Dauer der identifizierbaren Speicherung. Die Zweckbindung betrifft die zulässigen Zwecke, die Datenminimierung das notwendige Maß und die Richtigkeit die Qualität der Daten.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Grundsätze lassen sich im Alltag anhand von Zweck, Umfang, Richtigkeit und Dauer unterscheiden.",
+      "hint": {
+        "text": "Speicherung nur so lange, wie es aufgrund der Verarbeitungszwecke erforderlich ist",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            14
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Speicherbegrenzung bedeutet, dass personenbezogene Daten nur so lange in identifizierbarer Form aufbewahrt werden, wie der Verarbeitungszweck es erfordert. Wer etwa eine Kontaktliste für eine einmalige Veranstaltung führt, prüft nach Abschluss der Organisation, ob die Kontaktdaten noch benötigt werden. Gibt es keinen fortbestehenden zulässigen Aufbewahrungsgrund, sind die Daten zu löschen oder wirksam zu anonymisieren. Die Datenminimierung prüft schon bei der Erhebung, welche Angaben für die Veranstaltung überhaupt benötigt werden.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            14
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-DSR-Q006",
+      "chapter": "Datenschutzrecht",
+      "chapterTitle": "Datenschutzrecht",
+      "topic": "Räumlicher Anwendungsbereich",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Datenschutzrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen zum räumlichen Anwendungsbereich der DSGVO ist richtig?",
+      "options": {
+        "a": "Die DSGVO gilt nur, wenn personenbezogene Daten auf Servern innerhalb der EU gespeichert werden.",
+        "b": "Die DSGVO kann auch auf Unternehmen außerhalb der EU anwendbar sein, wenn diese Personen in der EU Waren oder Dienstleistungen anbieten.",
+        "c": "Die DSGVO gilt für jedes Unternehmen weltweit, sobald es eine Website betreibt.",
+        "d": "Die DSGVO gilt ausschließlich für Unternehmen mit Sitz in der Europäischen Union."
+      },
+      "correctAnswer": "b",
+      "answerSource": {
+        "file": "Datenschutzrecht - Skript.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "explanation": "Nach Art. 3 Abs. 2 DSGVO kann die Verordnung für Anbieter ohne EU-Niederlassung gelten, wenn die Verarbeitung mit einem Angebot an Personen in der EU zusammenhängt. Eine bloß erreichbare Website reicht dafür nicht.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Der räumliche Anwendungsbereich bestimmt die Geltung der DSGVO bei grenzüberschreitender Verarbeitung.",
+      "hint": {
+        "text": "unabhängig davon, ob die Verarbeitung in der Union stattfindet",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            7
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Die DSGVO erfasst die Verarbeitung im Rahmen der Tätigkeit einer EU-Niederlassung unabhängig vom Serverstandort. Auch ohne EU-Niederlassung kann sie gelten, wenn die Verarbeitung mit dem gezielten Angebot von Waren oder Dienstleistungen an Personen in der EU oder mit der Beobachtung ihres Verhaltens in der EU zusammenhängt. Richtet ein Schweizer Onlineshop seinen Versand ausdrücklich an Kundinnen und Kunden in Österreich, kann die DSGVO für die Verarbeitung ihrer Bestelldaten gelten. Die bloße Abrufbarkeit des Shops in Österreich reicht dafür allein nicht aus.",
+        "source": {
+          "file": "Datenschutzrecht - Skript.pdf",
+          "pages": [
+            7
+          ]
+        },
+        "kind": "lecture_summary",
+        "additionalSources": [
+          {
+            "title": "Art. 3 DSGVO und Erwägungsgrund 23",
+            "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=celex%3A32016R0679"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RAIT-VTR-Q001",
+      "chapter": "Vertragsrecht",
+      "chapterTitle": "Vertragsrecht",
+      "topic": "Individualsoftware: Abnahme",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Vertragsrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen über die Abnahme einer Individualsoftware ist richtig?",
+      "options": {
+        "a": "Mit der Abnahme können unter anderem die Fälligkeit der Vergütung und der Beginn der Verjährungsfrist für Mängelansprüche verbunden sein.",
+        "b": "Die Abnahme hat ausschließlich technische Bedeutung und löst keine rechtlichen Folgen aus.",
+        "c": "Der Auftraggeber muss die vereinbarte Vergütung auch dann bezahlen, wenn er die Abnahme berechtigterweise verweigert.",
+        "d": "Mit der Abnahme erlöschen sämtliche Gewährleistungsansprüche des Auftraggebers."
+      },
+      "correctAnswer": "a",
+      "answerSource": {
+        "file": "Vertragsrecht - Skript.pdf",
+        "pages": [
+          24
+        ]
+      },
+      "explanation": "Die Abnahme kann den Werklohn fällig machen und für den Beginn der Fristen für Mängelansprüche maßgeblich sein. Bei berechtigter Abnahmeverweigerung ist das Entgelt grundsätzlich noch nicht zu zahlen. Die Gewährleistungsansprüche erlöschen durch die Abnahme nicht pauschal.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Abnahme erklärt den Übergang von der Erfüllung zur Gewährleistung bei Individualsoftware.",
+      "hint": {
+        "text": "Mit der Abnahme gehen insbesondere die bisherigen Erfüllungsansprüche des Auftraggebers in gewährleistungsrechtliche Mängelansprüche über.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            24
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Bei einem Werkvertrag über Individualsoftware nimmt der Auftraggeber die fertiggestellte Software als Erfüllung entgegen. Die Abnahme beeinflusst, ab wann die Vergütung verlangt werden kann und welche Ansprüche wegen Mängeln in Betracht kommen. Fehlt bei der Abnahmeprüfung zum Beispiel ein wesentliches vereinbartes Modul, kann der Auftraggeber die Abnahme berechtigterweise verweigern. Ein Abnahmeprotokoll hält fest, welchen Stand die Software hatte und welche Mängel oder Vorbehalte festgehalten wurden.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            24
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-VTR-Q002",
+      "chapter": "Vertragsrecht",
+      "chapterTitle": "Vertragsrecht",
+      "topic": "Aktualisierungspflicht",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Vertragsrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen zur Aktualisierungspflicht beim Kauf von Standardsoftware ist richtig?",
+      "options": {
+        "a": "Bei Verbraucherverträgen kann die Aktualisierungspflicht durch eine allgemeine Klausel in den AGB ausgeschlossen werden.",
+        "b": "Die Aktualisierungspflicht besteht unabhängig von den Umständen des Einzelfalls immer für genau zwei Jahre.",
+        "c": "Bei Verträgen zwischen Unternehmern kann eine Abweichung von der Aktualisierungspflicht durch einfache Vereinbarung erfolgen.",
+        "d": "Der Lieferant ist bei gekaufter Software grundsätzlich niemals zur Bereitstellung von Updates verpflichtet."
+      },
+      "correctAnswer": "c",
+      "answerSource": {
+        "file": "Vertragsrecht - Skript.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "explanation": "Zwischen Unternehmern genügt grundsätzlich eine einfache vertragliche Vereinbarung. Gegenüber Verbrauchern braucht es einen konkreten vorherigen Hinweis und eine ausdrückliche, gesonderte Zustimmung beim Vertragsabschluss. Die Dauer hängt bei einmaliger Bereitstellung von der berechtigten Erwartung im Einzelfall ab.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Aktualisierungspflicht und die unterschiedlichen Voraussetzungen für vertragliche Abweichungen sind zentral für den Kauf digitaler Leistungen.",
+      "hint": {
+        "text": "Wie lange die Aktualisierungen bereitgestellt werden müssen, richtet sich also nach dem Einzelfall.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            15
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Die Aktualisierungspflicht erfasst Updates, die nötig sind, damit die Software weiterhin dem Vertrag entspricht. Dazu kann etwa ein Sicherheitsupdate für ein einmalig gekauftes Standardprogramm gehören. Wie lange Updates dafür zu erwarten sind, hängt unter anderem von Art und Zweck der Software und den Vertragsumständen ab. Zwei Unternehmen können die Pflicht durch eine einfache Vereinbarung ändern. Bei Verbrauchern muss der Anbieter auf die konkrete Abweichung hinweisen, und der Verbraucher muss ihr beim Vertragsabschluss ausdrücklich und gesondert zustimmen.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            15
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-VTR-Q003",
+      "chapter": "Vertragsrecht",
+      "chapterTitle": "Vertragsrecht",
+      "topic": "Softwaremiete: Entgelt",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Vertragsrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen über die Entgeltgestaltung bei der Miete von Standardsoftware ist richtig?",
+      "options": {
+        "a": "Preisanpassungsklauseln in AGB unterliegen keiner rechtlichen Kontrolle.",
+        "b": "Der Mietzins muss zwingend als monatlicher Pauschalbetrag vereinbart werden.",
+        "c": "Das Entgelt kann nach der Nutzungsintensität, beispielsweise nach der Anzahl der Nutzer, bemessen werden.",
+        "d": "Der Vermieter kann die vereinbarten Preise während der Vertragslaufzeit jederzeit nach eigenem Ermessen erhöhen."
+      },
+      "correctAnswer": "c",
+      "answerSource": {
+        "file": "Vertragsrecht - Präsentation.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "explanation": "Der Mietzins kann pauschal, nutzungsabhängig oder als Kombination vereinbart werden. Preisanpassungsklauseln in AGB unterliegen rechtlicher Kontrolle.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Unterscheidung zwischen Preisberechnung und Preisanpassung gehört zu den Grundlagen der Softwaremiete.",
+      "hint": {
+        "text": "Das Entgelt kann pauschal berechnet werden oder von den Nutzungsmodalitäten abhängen; auch eine Kombination aus beidem ist möglich.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            19
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Bei der Softwaremiete können die Parteien einen Fixpreis, eine nutzungsabhängige Vergütung oder beides vereinbaren. Kostet jeder Nutzerzugang beispielsweise zehn Euro im Monat, steigt der Rechnungsbetrag bei mehr Zugängen nach der vereinbarten Formel. Der Preis pro Zugang bleibt dabei gleich. Eine spätere Änderung dieses Einheitspreises braucht eine wirksame Grundlage. Preisanpassungsklauseln in allgemeinen Geschäftsbedingungen unterliegen rechtlicher Kontrolle.",
+        "source": {
+          "file": "Vertragsrecht - Präsentation.pdf",
+          "pages": [
+            19
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-VTR-Q004",
+      "chapter": "Vertragsrecht",
+      "chapterTitle": "Vertragsrecht",
+      "topic": "Softwaremiete: Nebenleistungspflichten",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Vertragsrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen über die Pflichten des Mieters von Standardsoftware ist falsch?",
+      "options": {
+        "a": "Der Mieter darf die Software unabhängig von den vertraglichen Nutzungsbeschränkungen beliebig oft vervielfältigen und gleichzeitig verwenden.",
+        "b": "Der Mieter muss Probleme melden, die eine Erhaltungspflicht des Vermieters auslösen.",
+        "c": "Der Mieter muss Maßnahmen gegen einen unbefugten Zugriff Dritter ergreifen.",
+        "d": "Der Mieter muss die Software bei Beendigung des Mietverhältnisses grundsätzlich zurückgeben beziehungsweise löschen."
+      },
+      "correctAnswer": "a",
+      "answerSource": {
+        "file": "Vertragsrecht - Skript.pdf",
+        "pages": [
+          20
+        ]
+      },
+      "explanation": "Die Software darf im vereinbarten Umfang genutzt werden. Der Mieter muss relevante Störungen melden, den Zugriff Unbefugter verhindern und die Software bei Vertragsende grundsätzlich zurückgeben oder löschen.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Die Nebenpflichten ergänzen die Entgeltpflicht und bestimmen den Umgang mit Software während und nach der Vertragslaufzeit.",
+      "hint": {
+        "text": "Er hat die Software ausschließlich im Rahmen des vertraglich vereinbarten Verwendungszwecks zu nutzen",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            20
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Die Softwaremiete erlaubt die Nutzung im vertraglich vereinbarten Umfang. Sind beispielsweise fünf gleichzeitige Zugänge vereinbart, darf der Mieter die Software nicht ohne entsprechende Vereinbarung für zehn Personen gleichzeitig einsetzen. Er muss Zugangsdaten vor unbefugten Dritten schützen und Störungen melden, die der Vermieter im Rahmen seiner Erhaltungspflicht beheben muss. Bei Vertragsende muss der Mieter die Software grundsätzlich zurückgeben oder löschen.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            20
+          ]
+        },
+        "kind": "lecture_summary"
+      }
+    },
+    {
+      "id": "RAIT-VTR-Q005",
+      "chapter": "Vertragsrecht",
+      "chapterTitle": "Vertragsrecht",
+      "topic": "Zustandekommen eines Vertrags",
+      "type": "single_select",
+      "questionStatus": "verified",
+      "source": "RAIT · Vertragsrecht · Quiz-Screenshot",
+      "answerVerification": "verified_against_slides",
+      "question": "Welche der folgenden Aussagen über das Zustandekommen eines Vertrags ist falsch?",
+      "options": {
+        "a": "Ein zugegangenes, bindendes Angebot kann vom Anbietenden während der Bindungsdauer jederzeit einseitig widerrufen werden.",
+        "b": "Ein Angebot muss die wesentlichen Vertragspunkte enthalten.",
+        "c": "Ein Vertrag setzt grundsätzlich übereinstimmende Willenserklärungen voraus.",
+        "d": "Die Annahme eines Angebots muss innerhalb der Bindungsdauer zugehen."
+      },
+      "correctAnswer": "a",
+      "answerSource": {
+        "file": "Vertragsrecht - Skript.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "explanation": "An ein zugegangenes bindendes Angebot bleibt der Anbietende während der Annahmefrist gebunden. Ein Vertrag kommt grundsätzlich zustande, wenn ihm eine inhaltlich übereinstimmende Annahme rechtzeitig zugeht.",
+      "studyPriority": "core",
+      "studyPriorityRationale": "Angebot, Zugang und rechtzeitige Annahme sind Grundlagen des Vertragsabschlusses.",
+      "hint": {
+        "text": "Die Annahme muss außerdem innerhalb der Bindungsfrist erfolgen.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            5
+          ]
+        },
+        "kind": "pdf_excerpt"
+      },
+      "conceptSummary": {
+        "text": "Ein bindendes Angebot enthält die wesentlichen Vertragspunkte und zeigt, dass sich der Anbietende bei Annahme daran halten will. Sobald es dem Empfänger zugeht, bleibt es während der Annahmefrist verbindlich. Bietet ein Händler etwa einen bestimmten Laptop zu einem festen Preis verbindlich bis Freitag an, kann er das zugegangene Angebot während dieser Frist nicht einseitig zurücknehmen. Geht ihm die unveränderte Annahme rechtzeitig zu, kommt der Vertrag grundsätzlich zustande.",
+        "source": {
+          "file": "Vertragsrecht - Skript.pdf",
+          "pages": [
+            5
+          ]
+        },
+        "kind": "lecture_summary"
+      },
+      "answerNote": "Zum fristgerechten Zugang gibt es die Ausnahme des § 862a ABGB bei erkennbar rechtzeitig abgesandter, verspätet zugegangener Annahme, wenn der Anbietende den Rücktritt nicht unverzüglich anzeigt.",
+      "additionalSources": [
+        {
+          "title": "§ 862a ABGB: Zugang der Annahme",
+          "url": "https://ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=862a"
+        }
+      ]
+    }
+  ]
+}
